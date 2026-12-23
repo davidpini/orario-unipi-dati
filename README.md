@@ -1,0 +1,24 @@
+# orario-unipi-dati
+
+Orario delle lezioni e occupazione delle aule dell'Università di Pisa in file JSON leggeri, per l'app Orario Unipi.
+Progetto non ufficiale: i dati vengono dai calendari pubblici di University Planner (CINECA).
+
+## File pubblicati (ramo `dati`)
+
+| File | Contenuto |
+|---|---|
+| `stato.json` | Ora dell'ultimo aggiornamento riuscito |
+| `catalogo.json` | Corsi con anni, curricula e gruppi; poli |
+| `corsi/<corso>-<anno>.json` | Materie, lezioni e cambi. L'anno `0` raccoglie le materie senza anno |
+| `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
+| `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
+
+Le date sono in UTC, i giorni sono quelli di Roma.
+
+## Uso
+
+    npm test                           # test
+    npm run prova                      # verifica che CINECA risponda
+    node src/aggiorna.mjs ora uscita   # ora | notte | semestre
+
+Se CINECA risponde male, lo script si ferma e i file pubblicati restano quelli di prima.

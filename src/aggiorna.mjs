@@ -1,0 +1,92 @@
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import * as cinecaVero from './cineca.mjs';
+import { ATTESA_SECONDO_CONTROLLO, GIORNI, GIORNI_DA_CONSERVARE } from './config.mjs';
+import { confronta, controllaSoglia } from './confronta.mjs';
+import { costruisciCatalogo, costruisciCorsi, costruisciPolo } from './costruisci.mjs';
+import { riduci } from './riduci.mjs';
+import { aggiungiGiorni, giornoDi, giornoSettimana } from './tempo.mjs';
+
+const leggi = async (file, altrimenti) => {
+  try { return JSON.parse(await readFile(file, 'utf8')); } catch (e) {
+    if (e.code === 'ENOENT') return altrimenti;
+    throw e;
+  }
+};
+async function scrivi(file, dati) {
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(file, JSON.stringify(dati));
+}
+
+/** Aggiorna i file in `cartella`. Scrive solo alla fine: se qualcosa fallisce, restano quelli di prima. */
+export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), cineca = cinecaVero, attesa = ATTESA_SECONDO_CONTROLLO, registro = console.log }) {
+  if (!GIORNI[modo]) throw new Error(`Modo sconosciuto: ${modo}`);
+  const oggi = giornoDi(adesso);
+  const archivio = join(cartella, 'archivio');
+
+  // Situazione precedente
+  const giorni = new Map();
+  for (const f of await readdir(archivio).catch(() => [])) giorni.set(f.replace('.json', ''), await leggi(join(archivio, f)));
+
+  const scarica = async (g) => {
+    const visti = new Map((await cineca.impegniDelGiorno(g)).map((x) => [x.id, riduci(x)]));
+    // Un impegno a cavallo della mezzanotte appartiene al giorno in cui comincia.
+    return [...visti.values()].filter((l) => giornoDi(l.inizio) === g).sort((a, b) => a.inizio.localeCompare(b.inizio) || a.id.localeCompare(b.id));
+  };
+
+  const daFare = Array.from({ length: GIORNI[modo] }, (_, n) => aggiungiGiorni(oggi, n)).filter((g) => giornoSettimana(g) !== 0);
+  const nuovi = new Map();
+  for (const g of daFare) nuovi.set(g, await scarica(g));
+  registro(`Scaricati ${daFare.length} giorni, ${[...nuovi.values()].flat().length} impegni`);
+  if (modo !== 'ora' && ![...nuovi.values()].flat().length) throw new Error('CINECA non ha restituito nessun impegno');
+
+  // Confronto, con secondo controllo sulle lezioni sparite
+  const prima = daFare.flatMap((g) => giorni.get(g) ?? []);
+  const differenze = () => confronta(prima, daFare.flatMap((g) => nuovi.get(g)), adesso);
+  let cambi = differenze();
+  controllaSoglia(prima, cambi, adesso);
+  const sospetti = new Set(cambi.filter((c) => c.tipo === 'tolta').map((c) => giornoDi(c.prima.inizio)));
+  if (sospetti.size) {
+    registro(`Ricontrollo ${sospetti.size} giorni`);
+    await cinecaVero.attendi(attesa);
+    for (const g of sospetti) nuovi.set(g, await scarica(g));
+    cambi = differenze();
+    controllaSoglia(prima, cambi, adesso);
+  }
+  registro(`Cambi: ${cambi.length}`);
+
+  for (const [g, l] of nuovi) giorni.set(g, l);
+  const limite = aggiungiGiorni(oggi, -GIORNI_DA_CONSERVARE);
+  for (const g of giorni.keys()) if (g < limite) giorni.delete(g);
+
+  const visto = new Date(adesso).toISOString();
+  const precedenti = (await leggi(join(cartella, 'cambi.json'), [])).filter((c) => giornoDi(c.prima.inizio) >= oggi);
+  // Vale l'ultimo cambio di ogni lezione; se una lezione tolta ricompare, l'avviso decade.
+  const presenti = new Set([...giorni.values()].flat().map((l) => l.id));
+  const ultimi = new Map([...precedenti, ...cambi.map((c) => ({ ...c, visto }))].map((c) => [c.id, c]));
+  const tuttiCambi = [...ultimi.values()].filter((c) => c.tipo !== 'tolta' || !presenti.has(c.id));
+
+  const salvati = await leggi(join(cartella, 'poli.json'), null);
+  const poli = modo === 'ora' && salvati ? salvati : await cineca.poli();
+  const corsi = costruisciCorsi([...giorni.entries()].sort().flatMap(([, l]) => l), tuttiCambi);
+
+  // Scrittura
+  for (const d of ['archivio', 'corsi', 'poli']) await rm(join(cartella, d), { recursive: true, force: true });
+  for (const [g, l] of giorni) await scrivi(join(archivio, `${g}.json`), l);
+  for (const [k, f] of Object.entries(corsi)) await scrivi(join(cartella, 'corsi', `${k}.json`), f);
+  for (const p of poli) for (const [g, l] of giorni) {
+    if (g >= oggi && g < aggiungiGiorni(oggi, GIORNI.ora)) await scrivi(join(cartella, 'poli', p.id, `${g}.json`), costruisciPolo(p, g, l));
+  }
+  await scrivi(join(cartella, 'poli.json'), poli);
+  await scrivi(join(cartella, 'catalogo.json'), costruisciCatalogo(corsi, poli));
+  await scrivi(join(cartella, 'cambi.json'), tuttiCambi);
+  await scrivi(join(cartella, 'stato.json'), { versione: 1, aggiornato: visto, fino: [...giorni.keys()].sort().at(-1) });
+  return { cambi, corsi: Object.keys(corsi).length };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const [modo = 'ora', cartella = 'uscita'] = process.argv.slice(2);
+  const esito = await aggiorna({ modo, cartella });
+  console.log(`Fatto: ${esito.corsi} file di corso, ${esito.cambi.length} cambi`);
+}

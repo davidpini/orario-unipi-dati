@@ -1,0 +1,16 @@
+name: Mantieni attivo
+# GitHub ferma le operazioni programmate dopo 60 giorni senza attività nel repository.
+on:
+  schedule: [{ cron: '11 2 1,15 * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  attivo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name 'orario-unipi'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --allow-empty -m 'Repository attivo'
+          git push
