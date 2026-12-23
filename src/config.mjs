@@ -9,6 +9,7 @@ export const ATTESA_SECONDO_CONTROLLO = 180_000;
 export const PAUSA_TRA_RICHIESTE = 1_000;
 export const GIORNI = { ora: 14, notte: 42, semestre: 140 };
 export const GIORNI_DA_CONSERVARE = 7;
+export const GIORNI_CORSO_INATTIVO = 400;
 
 export const POLI = [
   { id: 'benedettine', nome: 'Benedettine', calendario: '63247fadac73c806bfa2e09a' },

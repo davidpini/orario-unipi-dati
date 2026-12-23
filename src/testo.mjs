@@ -5,15 +5,19 @@ const ROMANI = /^(I|II|III|IV|VI|VII|VIII|IX)$/;
 export function leggibile(testo) {
   const t = (testo ?? '').replace(/\s+/g, ' ').trim();
   if (!t || t !== t.toUpperCase()) return t;
-  const parole = t.split(' ').map((p, i, tutte) => p.replace(/[\p{L}]+/gu, (x) => {
+  const conAccenti = t.replace(/([AEIOU])['’](?=[\s,;:.)]|$)/g, (_, v) => ({ A: 'À', E: 'È', I: 'Ì', O: 'Ò', U: 'Ù' }[v]));
+  const parole = conAccenti.split(' ').map((p, i, tutte) => p.replace(/[\p{L}]+/gu, (x) => {
     if (ROMANI.test(x)) return x;
-    if (x.length === 1 && i === tutte.length - 1) return x;
+    if (p.length === 1 && i === tutte.length - 1) return x;
     if (x.length <= 2 && !PICCOLE.has(x.toLowerCase())) return x;
     return x.toLowerCase();
   }));
   const s = parole.join(' ');
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
+
+/** Nome del corso senza la coda "(abilitante alla professione sanitaria di ...)". */
+export const nomeCorso = (testo) => leggibile((testo ?? '').replace(/\s*\(abilitante.*$/i, ''));
 
 /** Nomi dei gruppi: "CORSO A" -> "Corso A", "A-K" resta "A-K". */
 export function gruppoLeggibile(testo) {

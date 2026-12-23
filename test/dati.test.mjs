@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { riduci } from '../src/riduci.mjs';
+import { unisciCatalogo } from '../src/catalogo.mjs';
 import { costruisciCatalogo, costruisciCorsi, costruisciPolo } from '../src/costruisci.mjs';
 import { analisiC, esame, laboratorio, terzoAnno } from './dati/campione.mjs';
 
@@ -39,6 +40,16 @@ test('vecchio e nuovo ordinamento diventano un corso solo, con i gruppi per anno
   assert.deepEqual(cat.corsi[0].anni.map((a) => a.anno), [1, 2, 3]);
   assert.deepEqual(cat.corsi[0].anni[0].gruppi, ['Corso C']);
   assert.deepEqual(cat.corsi[0].anni[2].gruppi, []);
+});
+test('un corso senza lezioni pubblicate resta in elenco, poi scade', () => {
+  const con = (x) => costruisciCatalogo(costruisciCorsi(x.map((y) => riduci(y))), []);
+  const prima = unisciCatalogo(null, con([laboratorio, analisiC, terzoAnno]), '2026-11-24');
+  const dopo = unisciCatalogo(prima, con([laboratorio]), '2027-01-10');
+  assert.deepEqual(dopo.corsi[0].anni.map((a) => [a.anno, a.attivo, a.visto]), [[1, true, '2027-01-10'], [2, true, '2027-01-10'], [3, false, '2026-11-24']]);
+  const vuoto = unisciCatalogo(prima, con([]), '2027-01-10');
+  assert.equal(vuoto.corsi[0].anni[0].attivo, false);
+  assert.deepEqual(vuoto.corsi[0].anni[0].gruppi, ['Corso C']);
+  assert.deepEqual(unisciCatalogo(prima, con([]), '2028-02-01').corsi, []);
 });
 const polo = { id: 'p', aule: [{ id: '62bef846e0ac3f03bb4d65d9', nome: 'Fib D1', posti: 137 }, { id: 'altra', nome: 'Fib A', posti: 217 }] };
 test('anche gli esami occupano le aule e le fasce contigue si uniscono', () => {

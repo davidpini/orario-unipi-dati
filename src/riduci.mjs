@@ -1,5 +1,5 @@
 import { INCLUDI_DOCENTI } from './config.mjs';
-import { leggibile, gruppoLeggibile, slug, nomePersona } from './testo.mjs';
+import { leggibile, nomeCorso, gruppoLeggibile, slug, nomePersona } from './testo.mjs';
 
 /** Dall'impegno completo di CINECA (circa 25 KB) ai soli campi che servono. */
 export function riduci(x, { docenti = INCLUDI_DOCENTI } = {}) {
@@ -7,7 +7,7 @@ export function riduci(x, { docenti = INCLUDI_DOCENTI } = {}) {
   const corsi = (x.evento?.dettagliDidattici ?? [])
     .filter((d) => d.corso?.codice)
     .map((d) => {
-      const nome = leggibile(d.corso.descrizione);
+      const nome = nomeCorso(d.corso.descrizione);
       const tipo = d.corso.tipoCorso?.codice ?? '';
       const comune = d.percorso?.flagComune === true || /^comune$/i.test(d.percorso?.descrizione ?? '') || !d.percorso;
       return {

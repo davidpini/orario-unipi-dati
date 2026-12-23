@@ -8,8 +8,10 @@ on:
     inputs:
       modo:
         type: choice
-        options: [ora, notte, semestre]
+        options: [ora, notte, semestre, storico]
         default: ora
+      da: { type: string, description: 'Solo storico: primo giorno (AAAA-MM-GG)' }
+      a: { type: string, description: 'Solo storico: ultimo giorno (AAAA-MM-GG)' }
 permissions: { contents: write }
 concurrency: { group: aggiorna, cancel-in-progress: false }
 jobs:
@@ -17,8 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - name: Riprende i dati pubblicati
         id: prima
@@ -33,7 +35,10 @@ jobs:
           PRESENTI: ${{ steps.prima.outputs.presenti }}
           SCELTA: ${{ inputs.modo }}
           CRON: ${{ github.event.schedule }}
+          DA: ${{ inputs.da }}
+          A: ${{ inputs.a }}
         run: |
+          if [ "$SCELTA" = storico ]; then node src/storico.mjs "$DA" "$A" uscita; exit; fi
           case "$CRON" in
             '43 1 * * 1-6') modo=notte ;;
             '43 1 * * 0') modo=semestre ;;

@@ -21,8 +21,9 @@
 - [x] 3. `confronta.mjs`: tolte, cambi aula e orario, soglia del 20%.
 - [x] 4. `costruisci.mjs`: catalogo, file per corso, file per polo e giorno.
 - [x] 5. `aggiorna.mjs`: sequenza completa con secondo controllo. Test con un CINECA finto.
-- [x] 6. Flussi GitHub: test, prova di collegamento, aggiornamento, mantenimento attivo. Da verificare al primo avvio.
-- [ ] 7. Prima esecuzione vera e controllo a campione contro il sito dell'ateneo.
+- [x] 6. Flussi GitHub, verificati al primo avvio (23 dicembre 2026).
+- [x] 7. Prima esecuzione vera: 18.479 impegni; Informatica 1° anno del 3 marzo identica al sito (9 lezioni su 9).
+- [x] 8. Catalogo che conserva i corsi senza lezioni pubblicate, con recupero dal primo semestre.
 
 ## Casi da non sbagliare
 

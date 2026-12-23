@@ -1,23 +1,14 @@
-import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { readdir, rm } from 'node:fs/promises';
+import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import * as cinecaVero from './cineca.mjs';
+import { corsiInattivi, unisciCatalogo } from './catalogo.mjs';
 import { ATTESA_SECONDO_CONTROLLO, GIORNI, GIORNI_DA_CONSERVARE } from './config.mjs';
 import { confronta, controllaSoglia } from './confronta.mjs';
 import { costruisciCatalogo, costruisciCorsi, costruisciPolo } from './costruisci.mjs';
+import { leggi, scrivi } from './file.mjs';
 import { riduci } from './riduci.mjs';
 import { aggiungiGiorni, giornoDi, giornoSettimana } from './tempo.mjs';
-
-const leggi = async (file, altrimenti) => {
-  try { return JSON.parse(await readFile(file, 'utf8')); } catch (e) {
-    if (e.code === 'ENOENT') return altrimenti;
-    throw e;
-  }
-};
-async function scrivi(file, dati) {
-  await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, JSON.stringify(dati));
-}
 
 /** Aggiorna i file in `cartella`. Scrive solo alla fine: se qualcosa fallisce, restano quelli di prima. */
 export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), cineca = cinecaVero, attesa = ATTESA_SECONDO_CONTROLLO, registro = console.log }) {
@@ -71,15 +62,17 @@ export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), ci
   const poli = modo === 'ora' && salvati ? salvati : await cineca.poli();
   const corsi = costruisciCorsi([...giorni.entries()].sort().flatMap(([, l]) => l), tuttiCambi);
 
+  const catalogo = unisciCatalogo(await leggi(join(cartella, 'catalogo.json'), null), costruisciCatalogo(corsi, poli), oggi);
+
   // Scrittura
   for (const d of ['archivio', 'corsi', 'poli']) await rm(join(cartella, d), { recursive: true, force: true });
   for (const [g, l] of giorni) await scrivi(join(archivio, `${g}.json`), l);
-  for (const [k, f] of Object.entries(corsi)) await scrivi(join(cartella, 'corsi', `${k}.json`), f);
+  for (const [k, f] of [...corsiInattivi(catalogo), ...Object.entries(corsi)]) await scrivi(join(cartella, 'corsi', `${k}.json`), f);
   for (const p of poli) for (const [g, l] of giorni) {
     if (g >= oggi && g < aggiungiGiorni(oggi, GIORNI.ora)) await scrivi(join(cartella, 'poli', p.id, `${g}.json`), costruisciPolo(p, g, l));
   }
   await scrivi(join(cartella, 'poli.json'), poli);
-  await scrivi(join(cartella, 'catalogo.json'), costruisciCatalogo(corsi, poli));
+  await scrivi(join(cartella, 'catalogo.json'), catalogo);
   await scrivi(join(cartella, 'cambi.json'), tuttiCambi);
   await scrivi(join(cartella, 'stato.json'), { versione: 1, aggiornato: visto, fino: [...giorni.keys()].sort().at(-1) });
   return { cambi, corsi: Object.keys(corsi).length };

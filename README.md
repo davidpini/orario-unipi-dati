@@ -8,7 +8,7 @@ Progetto non ufficiale: i dati vengono dai calendari pubblici di University Plan
 | File | Contenuto |
 |---|---|
 | `stato.json` | Ora dell'ultimo aggiornamento riuscito |
-| `catalogo.json` | Corsi con anni, curricula e gruppi; poli |
+| `catalogo.json` | Corsi con anni, curricula e gruppi; poli. `attivo: false` indica un corso senza lezioni pubblicate al momento |
 | `corsi/<corso>-<anno>.json` | Materie, lezioni e cambi. L'anno `0` raccoglie le materie senza anno |
 | `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
 | `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
@@ -20,5 +20,6 @@ Le date sono in UTC, i giorni sono quelli di Roma.
     npm test                           # test
     npm run prova                      # verifica che CINECA risponda
     node src/aggiorna.mjs ora uscita   # ora | notte | semestre
+    node src/storico.mjs 2026-10-12 2026-10-17 uscita   # recupera i corsi di un periodo passato
 
 Se CINECA risponde male, lo script si ferma e i file pubblicati restano quelli di prima.
