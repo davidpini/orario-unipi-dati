@@ -39,6 +39,16 @@ test('lezione tolta: confermata solo dal secondo controllo', async () => {
   const vero = await esegui(d, finto(martedi(trenta().slice(1))));
   assert.deepEqual(vero.cambi.map((c) => [c.id, c.tipo]), [['l0', 'tolta']]);
 });
+test('lo stato ricorda gli ultimi aggiornamenti completi', async () => {
+  const d = await cartella();
+  const c = finto((g) => (g === '2026-11-24' ? trenta() : []));
+  await esegui(d, c, { modo: 'semestre' });
+  await esegui(d, c, { adesso: ADESSO + 3600e3 });
+  const primo = new Date(ADESSO).toISOString();
+  assert.deepEqual((await leggi(d, 'stato.json')).completi, { notte: primo, semestre: primo });
+  await esegui(d, c, { modo: 'notte', adesso: ADESSO + 7200e3 });
+  assert.deepEqual((await leggi(d, 'stato.json')).completi, { notte: new Date(ADESSO + 7200e3).toISOString(), semestre: primo });
+});
 test('cambio di aula e di giorno', async () => {
   const d = await cartella();
   await esegui(d, finto(martedi(trenta())));

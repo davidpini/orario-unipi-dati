@@ -64,6 +64,10 @@ export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), ci
 
   const catalogo = unisciCatalogo(await leggi(join(cartella, 'catalogo.json'), null), costruisciCatalogo(corsi, poli), oggi);
 
+  const completi = { ...(await leggi(join(cartella, 'stato.json'), null))?.completi };
+  if (modo !== 'ora') completi.notte = visto;
+  if (modo === 'semestre') completi.semestre = visto;
+
   // Scrittura
   for (const d of ['archivio', 'corsi', 'poli']) await rm(join(cartella, d), { recursive: true, force: true });
   for (const [g, l] of giorni) await scrivi(join(archivio, `${g}.json`), l);
@@ -74,7 +78,7 @@ export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), ci
   await scrivi(join(cartella, 'poli.json'), poli);
   await scrivi(join(cartella, 'catalogo.json'), catalogo);
   await scrivi(join(cartella, 'cambi.json'), tuttiCambi);
-  await scrivi(join(cartella, 'stato.json'), { versione: 1, aggiornato: visto, fino: [...giorni.keys()].sort().at(-1) });
+  await scrivi(join(cartella, 'stato.json'), { versione: 1, aggiornato: visto, completi, fino: [...giorni.keys()].sort().at(-1) });
   return { cambi, corsi: Object.keys(corsi).length };
 }
 

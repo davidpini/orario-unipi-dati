@@ -1,15 +1,15 @@
 name: Aggiorna orario
 on:
-  schedule: # Orari in UTC
-    - cron: '17 4-21 * * *'  # ogni ora di giorno: due settimane
-    - cron: '43 1 * * 1-6'   # di notte: sei settimane e aule
-    - cron: '43 1 * * 0'     # domenica notte: tutto il semestre
+  # Orari in UTC. Tre tentativi all'ora perché GitHub può saltarne: src/scegli.mjs decide se e cosa aggiornare.
+  schedule:
+    - cron: '7,27,47 4-21 * * *'
+    - cron: '43 1 * * *'
   workflow_dispatch:
     inputs:
       modo:
         type: choice
-        options: [ora, notte, semestre, storico]
-        default: ora
+        options: [auto, ora, notte, semestre, storico]
+        default: auto
       da: { type: string, description: 'Solo storico: primo giorno (AAAA-MM-GG)' }
       a: { type: string, description: 'Solo storico: ultimo giorno (AAAA-MM-GG)' }
 permissions: { contents: write }
@@ -30,23 +30,26 @@ jobs:
             mkdir -p uscita && git archive FETCH_HEAD | tar -x -C uscita
             echo "presenti=si" >> "$GITHUB_OUTPUT"
           fi
-      - name: Scarica da CINECA e controlla
+      - name: Decide cosa aggiornare
+        id: scelta
         env:
-          PRESENTI: ${{ steps.prima.outputs.presenti }}
           SCELTA: ${{ inputs.modo }}
-          CRON: ${{ github.event.schedule }}
+          PRESENTI: ${{ steps.prima.outputs.presenti }}
+        run: |
+          if [ -z "$SCELTA" ] || [ "$SCELTA" = auto ]; then node src/scegli.mjs uscita
+          elif [ "$PRESENTI" = si ]; then echo "modo=$SCELTA" >> "$GITHUB_OUTPUT"
+          else echo "modo=semestre" >> "$GITHUB_OUTPUT"; fi
+      - name: Scarica da CINECA e controlla
+        if: steps.scelta.outputs.modo != 'niente'
+        env:
+          MODO: ${{ steps.scelta.outputs.modo }}
           DA: ${{ inputs.da }}
           A: ${{ inputs.a }}
         run: |
-          if [ "$SCELTA" = storico ]; then node src/storico.mjs "$DA" "$A" uscita; exit; fi
-          case "$CRON" in
-            '43 1 * * 1-6') modo=notte ;;
-            '43 1 * * 0') modo=semestre ;;
-            *) modo="${SCELTA:-ora}" ;;
-          esac
-          [ "$PRESENTI" = si ] || modo=semestre
-          node src/aggiorna.mjs "$modo" uscita
+          if [ "$MODO" = storico ]; then node src/storico.mjs "$DA" "$A" uscita
+          else node src/aggiorna.mjs "$MODO" uscita; fi
       - name: Pubblica
+        if: steps.scelta.outputs.modo != 'niente'
         run: |
           cd uscita
           touch .nojekyll

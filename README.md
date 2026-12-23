@@ -7,13 +7,18 @@ Progetto non ufficiale: i dati vengono dai calendari pubblici di University Plan
 
 | File | Contenuto |
 |---|---|
-| `stato.json` | Ora dell'ultimo aggiornamento riuscito |
+| `stato.json` | Ora dell'ultimo aggiornamento riuscito e degli ultimi completi |
 | `catalogo.json` | Corsi con anni, curricula e gruppi; poli. `attivo: false` indica un corso senza lezioni pubblicate al momento |
 | `corsi/<corso>-<anno>.json` | Materie, lezioni e cambi. L'anno `0` raccoglie le materie senza anno |
 | `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
 | `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
 
 Le date sono in UTC, i giorni sono quelli di Roma.
+
+## Aggiornamento
+
+GitHub avvia il controllo tre volte all'ora, ma può saltarne qualcuna. Ogni volta `src/scegli.mjs` guarda l'età dei dati:
+sotto i 50 minuti non fa nulla, altrimenti aggiorna due settimane; ogni giorno sei settimane, ogni sette giorni il semestre.
 
 ## Uso
 
