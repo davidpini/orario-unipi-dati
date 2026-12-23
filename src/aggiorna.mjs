@@ -5,7 +5,7 @@ import * as cinecaVero from './cineca.mjs';
 import { corsiInattivi, unisciCatalogo } from './catalogo.mjs';
 import { ATTESA_SECONDO_CONTROLLO, GIORNI, GIORNI_DA_CONSERVARE } from './config.mjs';
 import { confronta, controllaSoglia } from './confronta.mjs';
-import { costruisciCatalogo, costruisciCorsi, costruisciPolo } from './costruisci.mjs';
+import { costruisciCatalogo, costruisciCorsi, costruisciPolo, costruisciRicerca } from './costruisci.mjs';
 import { leggi, scrivi } from './file.mjs';
 import { riduci } from './riduci.mjs';
 import { aggiungiGiorni, giornoDi, giornoSettimana } from './tempo.mjs';
@@ -77,6 +77,7 @@ export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), ci
   }
   await scrivi(join(cartella, 'poli.json'), poli);
   await scrivi(join(cartella, 'catalogo.json'), catalogo);
+  await scrivi(join(cartella, 'ricerca.json'), costruisciRicerca(corsi));
   await scrivi(join(cartella, 'cambi.json'), tuttiCambi);
   await scrivi(join(cartella, 'stato.json'), { versione: 1, aggiornato: visto, completi, fino: [...giorni.keys()].sort().at(-1) });
   return { cambi, corsi: Object.keys(corsi).length };

@@ -40,6 +40,24 @@ export function costruisciCorsi(lezioni, cambi = []) {
   return esito;
 }
 
+/** Per la ricerca dell'app: in quali file di corso compaiono materie, docenti e aule. */
+export function costruisciRicerca(corsi) {
+  const materie = [];
+  const docenti = new Map();
+  const aule = new Map();
+  const aggiungi = (mappa, nome, file) => (mappa.get(nome) ?? mappa.set(nome, new Set()).get(nome)).add(file);
+  for (const [file, f] of Object.entries(corsi)) {
+    for (const m of f.materie) materie.push({ file, id: m.id, nome: m.nome, gruppo: m.gruppo });
+    for (const l of f.lezioni) {
+      for (const d of l.docenti) aggiungi(docenti, d, file);
+      for (const a of l.aule) aggiungi(aule, a, file);
+    }
+  }
+  const perNome = (a, b) => a.nome.localeCompare(b.nome, 'it', { numeric: true });
+  const elenco = (mappa) => [...mappa].map(([nome, file]) => ({ nome, file: ordina(file) })).sort(perNome);
+  return { materie: materie.sort((a, b) => perNome(a, b) || a.file.localeCompare(b.file)), docenti: elenco(docenti), aule: elenco(aule) };
+}
+
 export function costruisciCatalogo(corsi, poli) {
   const elenco = new Map();
   for (const f of Object.values(corsi)) {

@@ -30,6 +30,7 @@ test('prima esecuzione: scrive tutto e non segnala cambi', async () => {
   assert.equal((await leggi(d, 'corsi/informatica-l-1.json')).lezioni.length, 30);
   assert.equal((await leggi(d, 'poli/fibonacci/2026-11-24.json')).aule[0].occupata.length, 1);
   assert.equal((await leggi(d, 'stato.json')).aggiornato, new Date(ADESSO).toISOString());
+  assert.deepEqual((await leggi(d, 'ricerca.json')).aule, [{ nome: 'Fib D3', file: ['informatica-l-1'] }]);
 });
 test('lezione tolta: confermata solo dal secondo controllo', async () => {
   const d = await cartella();

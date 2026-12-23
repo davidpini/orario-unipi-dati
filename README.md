@@ -10,6 +10,7 @@ Progetto non ufficiale: i dati vengono dai calendari pubblici di University Plan
 | `stato.json` | Ora dell'ultimo aggiornamento riuscito e degli ultimi completi |
 | `catalogo.json` | Corsi con anni, curricula e gruppi; poli. `attivo: false` indica un corso senza lezioni pubblicate al momento |
 | `corsi/<corso>-<anno>.json` | Materie, lezioni e cambi. L'anno `0` raccoglie le materie senza anno |
+| `ricerca.json` | Per la ricerca nell'app: materie con il loro file, docenti e aule con i file in cui compaiono |
 | `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
 | `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
 

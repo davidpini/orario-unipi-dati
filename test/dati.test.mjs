@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { riduci } from '../src/riduci.mjs';
 import { unisciCatalogo } from '../src/catalogo.mjs';
-import { costruisciCatalogo, costruisciCorsi, costruisciPolo } from '../src/costruisci.mjs';
+import { costruisciCatalogo, costruisciCorsi, costruisciPolo, costruisciRicerca } from '../src/costruisci.mjs';
 import { analisiC, esame, laboratorio, terzoAnno } from './dati/campione.mjs';
 
 test('riduce un impegno reale', () => {
@@ -62,4 +62,14 @@ test('anche gli esami occupano le aule e le fasce contigue si uniscono', () => {
 test('a Natale e nei giorni senza impegni il polo risulta chiuso', () => {
   assert.equal(costruisciPolo(polo, '2026-12-25', [riduci(esame)]).chiuso, true);
   assert.equal(costruisciPolo(polo, '2026-12-28', []).chiuso, true);
+});
+test('la ricerca sa in quali file cercare materie, docenti e aule', () => {
+  const corsi = costruisciCorsi([laboratorio, analisiC, terzoAnno].map((x) => riduci(x)));
+  const i = costruisciRicerca(corsi);
+  const analisi = corsi['informatica-l-1'].materie.find((m) => m.nome === 'Analisi matematica');
+  assert.ok(i.materie.some((m) => m.file === 'informatica-l-1' && m.id === analisi.id && m.nome === 'Analisi matematica' && m.gruppo === 'Corso C'));
+  assert.equal(i.materie.length, Object.values(corsi).flatMap((f) => f.materie).length);
+  assert.deepEqual(i.docenti.find((d) => d.nome === 'Mario Rossi').file, ['informatica-l-1', 'informatica-l-3']);
+  assert.deepEqual(i.aule.find((a) => a.nome === 'Fib D3').file, ['informatica-l-1', 'informatica-l-3']);
+  assert.deepEqual(i.docenti.map((d) => d.nome), [...i.docenti.map((d) => d.nome)].sort((a, b) => a.localeCompare(b, 'it')));
 });
