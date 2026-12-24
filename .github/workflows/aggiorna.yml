@@ -51,6 +51,8 @@ jobs:
       - name: Pubblica
         if: steps.scelta.outputs.modo != 'niente'
         run: |
+          # Le pagine per gli store (privacy) stanno nel repository e si ricopiano a ogni pubblicazione.
+          cp -r pagine/. uscita/
           cd uscita
           touch .nojekyll
           git init -q -b dati

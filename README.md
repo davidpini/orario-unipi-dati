@@ -13,6 +13,7 @@ Progetto non ufficiale: i dati vengono dai calendari pubblici di University Plan
 | `ricerca.json` | Per la ricerca nell'app: materie con il loro file, docenti e aule con i file in cui compaiono |
 | `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
 | `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
+| `privacy.html` | Informativa sulla privacy dell'app, da `pagine/` |
 
 Le date sono in UTC, i giorni sono quelli di Roma.
 
