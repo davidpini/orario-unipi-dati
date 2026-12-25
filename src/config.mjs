@@ -27,5 +27,5 @@ export const POLI = [
   { id: 'ricci', nome: 'Ricci', calendario: '64ff2e89dd600900782c3cc3', posizione: [43.71768, 10.39695] },
   { id: 'san-rossore', nome: 'San Rossore', calendario: '63247d5f75616d04046a0779', posizione: [43.71767, 10.39262] },
   { id: 'sapienza', nome: 'Sapienza', calendario: '63247af9ac73c806bfa2def2', posizione: [43.71734, 10.39963] },
-  { id: 'vitale', nome: 'Vitale', calendario: '6501cdd3fb98af007db6d618', posizione: [43.72075, 10.38948] },
+  { id: 'vitale', nome: 'Vitale', calendario: '6501cdd3fb98af007db6d618', posizione: [43.72071, 10.38818] },
 ];
