@@ -12,6 +12,7 @@ Progetto non ufficiale: i dati vengono dai calendari pubblici di University Plan
 | `corsi/<corso>-<anno>.json` | Materie, lezioni e cambi. L'anno `0` raccoglie le materie senza anno |
 | `ricerca.json` | Per la ricerca nell'app: materie con il loro file, docenti e aule con i file in cui compaiono |
 | `poli/<polo>/<giorno>.json` | Aule, posti e fasce occupate per 14 giorni. `chiuso` indica festivi e giorni senza impegni |
+| `calendari/<corso>-<anno>/<materia>.ics` | Le lezioni di una materia, per abbonarsi dal calendario del telefono. Se la materia sparisce dall'orario il file resta, vuoto, e lo dice nel nome |
 | `archivio/<giorno>.json` | Dati di base usati per riconoscere i cambi |
 | `privacy.html` | Informativa sulla privacy dell'app, da `pagine/` |
 

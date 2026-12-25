@@ -11,3 +11,7 @@ export async function scrivi(file, dati) {
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(dati));
 }
+export async function scriviTesto(file, testo) {
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(file, testo);
+}

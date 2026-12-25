@@ -101,3 +101,17 @@ test('la lezione tolta resta visibile nel file del corso', async () => {
   const f = await leggi(d, 'corsi/informatica-l-1.json');
   assert.deepEqual(f.cambi.map((c) => c.nome), ['Analisi matematica']);
 });
+test('un calendario per materia; se la materia sparisce resta vuoto e lo dice', async () => {
+  const d = await cartella();
+  await esegui(d, finto(martedi(trenta())));
+  const [m] = (await leggi(d, 'corsi/informatica-l-1.json')).materie;
+  const percorso = join(d, 'calendari', 'informatica-l-1', `${m.id}.ics`);
+  const ics = await readFile(percorso, 'utf8');
+  assert.equal(ics.split('BEGIN:VEVENT').length - 1, 30);
+  assert.match(ics, /X-WR-CALNAME:Analisi matematica \(Corso C\)/);
+
+  await esegui(d, finto(() => []), { modo: 'ora', adesso: ADESSO + 9 * 86400e3 });
+  const vuoto = await readFile(percorso, 'utf8');
+  assert.equal(vuoto.split('BEGIN:VEVENT').length - 1, 0);
+  assert.match(vuoto, /X-WR-CALNAME:Analisi matematica \(Corso C\)\\, non più in orario/);
+});

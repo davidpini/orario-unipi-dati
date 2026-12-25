@@ -1,12 +1,13 @@
-import { readdir, rm } from 'node:fs/promises';
+import { readFile, readdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import * as cinecaVero from './cineca.mjs';
+import { calendarioMateria, calendarioSparito, nomeCalendario } from './calendario.mjs';
 import { corsiInattivi, unisciCatalogo } from './catalogo.mjs';
 import { ATTESA_SECONDO_CONTROLLO, GIORNI, GIORNI_DA_CONSERVARE } from './config.mjs';
 import { confronta, controllaSoglia } from './confronta.mjs';
 import { costruisciCatalogo, costruisciCorsi, costruisciPolo, costruisciRicerca } from './costruisci.mjs';
-import { leggi, scrivi } from './file.mjs';
+import { leggi, scrivi, scriviTesto } from './file.mjs';
 import { riduci } from './riduci.mjs';
 import { aggiungiGiorni, giornoDi, giornoSettimana } from './tempo.mjs';
 
@@ -68,12 +69,26 @@ export async function aggiorna({ cartella, modo = 'ora', adesso = Date.now(), ci
   if (modo !== 'ora') completi.notte = visto;
   if (modo === 'semestre') completi.semestre = visto;
 
+  // I calendari di prima, perché chi è abbonato a una materia sparita lo venga a sapere.
+  const calendari = new Map();
+  for (const f of await readdir(join(cartella, 'calendari'), { recursive: true }).catch(() => [])) {
+    if (f.endsWith('.ics')) calendari.set(f, nomeCalendario(await readFile(join(cartella, 'calendari', f), 'utf8')));
+  }
+
   // Scrittura
-  for (const d of ['archivio', 'corsi', 'poli']) await rm(join(cartella, d), { recursive: true, force: true });
+  for (const d of ['archivio', 'corsi', 'poli', 'calendari']) await rm(join(cartella, d), { recursive: true, force: true });
   for (const [g, l] of giorni) await scrivi(join(archivio, `${g}.json`), l);
   for (const [k, f] of [...corsiInattivi(catalogo), ...Object.entries(corsi)]) await scrivi(join(cartella, 'corsi', `${k}.json`), f);
   for (const p of poli) for (const [g, l] of giorni) {
     if (g >= oggi && g < aggiungiGiorni(oggi, GIORNI.ora)) await scrivi(join(cartella, 'poli', p.id, `${g}.json`), costruisciPolo(p, g, l));
+  }
+  for (const [k, f] of Object.entries(corsi)) for (const m of f.materie) {
+    const percorso = join(k, `${m.id}.ics`);
+    calendari.delete(percorso);
+    await scriviTesto(join(cartella, 'calendari', percorso), calendarioMateria(f, m, visto));
+  }
+  for (const [percorso, nome] of calendari) {
+    if (nome) await scriviTesto(join(cartella, 'calendari', percorso), calendarioSparito(nome, visto));
   }
   await scrivi(join(cartella, 'poli.json'), poli);
   await scrivi(join(cartella, 'catalogo.json'), catalogo);
