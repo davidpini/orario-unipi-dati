@@ -18,11 +18,18 @@ export async function storico({ cartella, da, a, adesso = Date.now(), cineca = c
   const attuale = await leggi(file, null);
   if (!attuale) throw new Error('Manca il catalogo: esegui prima un aggiornamento');
   const passato = unisciCatalogo(null, costruisciCatalogo(costruisciCorsi(lezioni), []), a);
+  // `visto` è l'ultimo giorno con lezioni, non la fine del periodo letto.
+  const ultimo = new Map();
+  for (const l of lezioni) for (const d of l.corsi) {
+    const k = `${d.corso}-${d.anno}`;
+    if (!(ultimo.get(k) >= giornoDi(l.inizio))) ultimo.set(k, giornoDi(l.inizio));
+  }
 
   // I corsi attuali hanno la precedenza; quelli passati entrano come inattivi.
   const attivi = { ...attuale, corsi: attuale.corsi.map((c) => ({ ...c, anni: c.anni.filter((x) => x.attivo) })).filter((c) => c.anni.length || c.senzaAnno) };
   const unito = unisciCatalogo(unisciCatalogo(attuale, passato, a), attivi, giornoDi(adesso));
   for (const c of unito.corsi) for (const x of c.anni) {
+    if (!x.attivo) x.visto = ultimo.get(`${c.id}-${x.anno}`) ?? x.visto;
     const v = attuale.corsi.find((k) => k.id === c.id)?.anni.find((k) => k.anno === x.anno);
     if (v && v.visto > x.visto) x.visto = v.visto;
   }

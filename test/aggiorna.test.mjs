@@ -73,13 +73,13 @@ test('risposta vuota o quasi: errore e file precedenti intatti', async () => {
   await assert.rejects(esegui(d, finto(martedi(trenta().slice(10))), { adesso: ADESSO + 1000 }), /Non pubblico/);
   assert.equal(await readFile(join(d, 'stato.json'), 'utf8'), prima);
 });
-test('storico: aggiunge i corsi al catalogo senza toccare gli orari', async () => {
+test('storico: aggiunge i corsi al catalogo, visti l\'ultimo giorno con lezioni, senza toccare gli orari', async () => {
   const d = await cartella();
   await esegui(d, finto(() => []));
   await storico({ cartella: d, da: '2026-10-05', a: '2026-10-11', adesso: ADESSO, registro: () => {},
     cineca: finto((g) => (g === '2026-10-06' ? [lezione(1, { dataInizio: '2026-10-06T10:00:00.000Z', dataFine: '2026-10-06T12:00:00.000Z' })] : [])) });
   const [c] = (await leggi(d, 'catalogo.json')).corsi;
-  assert.deepEqual([c.id, c.anni[0].attivo, c.anni[0].visto], ['informatica-l', false, '2026-10-11']);
+  assert.deepEqual([c.id, c.anni[0].attivo, c.anni[0].visto], ['informatica-l', false, '2026-10-06']);
   assert.deepEqual((await leggi(d, 'corsi/informatica-l-1.json')).lezioni, []);
   await esegui(d, finto(() => []));
   assert.equal((await leggi(d, 'catalogo.json')).corsi.length, 1);
