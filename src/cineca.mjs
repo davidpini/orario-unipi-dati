@@ -44,7 +44,7 @@ export async function poli() {
     esito.push({
       id: p.id, nome: p.nome,
       indirizzo: [edifici[0]?.via, edifici[0]?.numeroCivico].filter(Boolean).join(' '),
-      posizione: geo ? [geo.lat, geo.lng] : null,
+      posizione: geo ? [geo.lat, geo.lng] : p.posizione,
       aule: aule.filter((a) => a.abilitato !== false)
         .map((a) => ({ id: a.id, nome: a.descrizione ?? a.codice, posti: a.capienza || null }))
         .sort((a, b) => a.nome.localeCompare(b.nome, 'it', { numeric: true })),
