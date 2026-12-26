@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geologia e georisorse - georisorse
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11306744071c0019aabe7f-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1137217ab03000199740a1-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8a739e1f00a12ade07-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b7fca72f60014cc3987-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8a739e1f00a12ade09-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b7fca72f60014cc3989-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8a739e1f00a12ade0b-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b7fca72f60014cc398b-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8a739e1f00a12ade0d-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b80ca72f60014cc398d-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8a739e1f00a12ade0f-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8b739e1f00a12ade15-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b80ca72f60014cc3995-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8b739e1f00a12ade17-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b81ca72f60014cc3997-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8b739e1f00a12ade19-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b81ca72f60014cc3999-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8b739e1f00a12ade1b-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b81ca72f60014cc399b-025dd-geologia-e-georisorse-georisorse@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Geologia e georisorse - georisorse
+LOCATION:SR C
+DESCRIPTION:Docenti: Sergio Rocchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

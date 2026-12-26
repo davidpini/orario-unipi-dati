@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spectroscopy and microscopy of nanomaterials / spettroscopia e
+  microscopia dei nanomateriali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc21c3793e580177f22899-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb99d60e46e0249e35e67-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d082466d01b4eb406a-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9aaff38f7012d870698-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d082466d01b4eb406c-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9aaff38f7012d87069a-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d082466d01b4eb406e-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9aaff38f7012d87069c-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d082466d01b4eb4070-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9aaff38f7012d87069e-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d082466d01b4eb4072-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706a2-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d282466d01b4eb4076-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706a4-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d282466d01b4eb4078-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706a6-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d282466d01b4eb407a-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706a8-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d282466d01b4eb407c-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706aa-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d282466d01b4eb407e-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9acff38f7012d8706ac-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21d382466d01b4eb4080-383bb-spectroscopy-and-microscopy-of-nanomater
+ ials-spettroscopia-e-microscopia-dei-nanomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Spectroscopy and microscopy of nanomaterials / spettroscopia e micr
+ oscopia dei nanomateriali
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Francesco Fuso\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

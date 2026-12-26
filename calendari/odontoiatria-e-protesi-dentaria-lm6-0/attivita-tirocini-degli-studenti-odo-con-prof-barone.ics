@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Attività tirocini degli studenti ODO con Prof.Barone
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aabcaf498a37e00aa742804-attivita-tirocini-degli-studenti-odo-con-prof-
+ barone@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T080000Z
+DTEND:20270115T123000Z
+SUMMARY:Attività tirocini degli studenti ODO con Prof.Barone (Altro)
+LOCATION:SMed Onc
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aabe2b708aed400b49c9c7f-attivita-tirocini-degli-studenti-odo-con-prof-
+ barone@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Attività tirocini degli studenti ODO con Prof.Barone (Altro)
+LOCATION:SMed Onc
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

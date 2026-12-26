@@ -1,0 +1,480 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LABORATORIO 2 - LABORATORIO 2 b
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af302ecc17f4600ec1c16ca-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T133000Z
+DTEND:20270202T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a4abef95b00e2b0c599-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T133000Z
+DTEND:20270204T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30305c17f4600ec1c16d1-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T133000Z
+DTEND:20270209T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5b44054100192ae1f9-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T133000Z
+DTEND:20270211T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b601d60330014aec379-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T093000Z
+DTEND:20270212T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16d3-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5b44054100192ae1fb-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b70a0993300dbac9f76-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16d5-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5c44054100192ae1fd-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b70a0993300dbac9f78-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16d7-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5c44054100192ae1ff-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b70a0993300dbac9f7a-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16d9-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5c44054100192ae201-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b70a0993300dbac9f7c-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16db-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5c44054100192ae203-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b71a0993300dbac9f7e-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30306c17f4600ec1c16dd-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5c44054100192ae205-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T173000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5d44054100192ae207-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b72a0993300dbac9f82-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30307c17f4600ec1c16e1-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5d44054100192ae209-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b73a0993300dbac9f84-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30307c17f4600ec1c16e3-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5d44054100192ae20b-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b73a0993300dbac9f86-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30307c17f4600ec1c16e5-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5d44054100192ae20d-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b73a0993300dbac9f88-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30307c17f4600ec1c16e7-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5d44054100192ae20f-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b73a0993300dbac9f8a-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30307c17f4600ec1c16e9-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a5e44054100192ae211-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T163000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fis Lab II
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30b74a0993300dbac9f8d-033bb-laboratorio-2-laboratorio-2-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:LABORATORIO 2 - LABORATORIO 2 b (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Anna Driutti\, Diego Passuello\, Francesco Fuso\, Barb
+ ara Patricelli\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21
+ :47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

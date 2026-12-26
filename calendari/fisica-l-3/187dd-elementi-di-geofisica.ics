@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elementi di geofisica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af441c8a76f2e01124f8892-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44dfb201c1c00eb2366df-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d845de850119c1079a-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e074386da0101300090-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d845de850119c1079c-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e084386da0101300092-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d845de850119c1079e-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e084386da0101300094-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d845de850119c107a0-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e084386da0101300096-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d845de850119c107a2-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20071120f71d00c30fb3b7-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e094386da010130009a-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d945de850119c107a6-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e0a4386da010130009c-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d945de850119c107a8-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e0a4386da010130009e-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d945de850119c107aa-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e0a4386da01013000a0-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d945de850119c107ac-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e0a4386da01013000a2-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af441d945de850119c107ae-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e0a4386da01013000a4-187dd-elementi-di-geofisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Elementi di geofisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Mattia Aleardi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

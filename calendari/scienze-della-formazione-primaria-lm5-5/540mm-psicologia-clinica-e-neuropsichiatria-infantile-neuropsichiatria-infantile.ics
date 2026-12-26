@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Psicologia clinica e neuropsichiatria infantile - neuropsichia
+ tria infantile
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21646b5866c600e55e3610-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649a9584a2014fb6227f-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649a9584a2014fb62281-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649a9584a2014fb62283-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649b9584a2014fb62285-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649b9584a2014fb62287-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T104500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649c9584a2014fb6228d-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T094500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649c9584a2014fb6228f-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T094500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649c9584a2014fb62291-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T094500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21649c9584a2014fb62293-540mm-psicologia-clinica-e-neuropsichiatria-in
+ fantile-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T094500Z
+SUMMARY:Psicologia clinica e neuropsichiatria infantile - neuropsichiatria 
+ infantile
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Sara Calderoni\, Eugenia Conti\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi matematica (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed8f0b06e9c0141b34bd7-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T130000Z
+DTEND:20270125T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915a160025c004060b11d-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T080000Z
+DTEND:20270126T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebc2282466d01b4eb8351-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T130000Z
+DTEND:20270201T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cc6810c30014ea1394-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T080000Z
+DTEND:20270202T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f1b06e9c0141b34bd9-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cc6810c30014ea1396-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T080000Z
+DTEND:20270209T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f1b06e9c0141b34bdb-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cc6810c30014ea1398-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f1b06e9c0141b34bdd-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cc6810c30014ea139a-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f1b06e9c0141b34bdf-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cd6810c30014ea139c-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f2b06e9c0141b34be1-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cd6810c30014ea139e-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f2b06e9c0141b34be3-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cd6810c30014ea13a0-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f2b06e9c0141b34be5-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915cd6810c30014ea13a2-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f2b06e9c0141b34be7-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915d06810c30014ea13a6-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f2b06e9c0141b34be9-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915d06810c30014ea13a8-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f3b06e9c0141b34beb-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915d06810c30014ea13aa-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8f3b06e9c0141b34bee-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1915d06810c30014ea13ac-724aa-analisi-matematica-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Fabrizio Bianchi\, Mattia Talpo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

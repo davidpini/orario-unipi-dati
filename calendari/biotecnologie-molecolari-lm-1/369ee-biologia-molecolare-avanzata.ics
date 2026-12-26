@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia molecolare avanzata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112dd2f893620019def7e0-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113534b48fa20019b00ad5-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09ca72f60014cc3525-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b18287fec0014b66b5f-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09ca72f60014cc3527-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b19287fec0014b66b61-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09ca72f60014cc3529-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b19287fec0014b66b63-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09ca72f60014cc352b-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b19287fec0014b66b65-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09ca72f60014cc352d-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b19287fec0014b66b67-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0aca72f60014cc3533-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1a287fec0014b66b6d-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0aca72f60014cc3535-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1a287fec0014b66b6f-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0aca72f60014cc3537-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1a287fec0014b66b71-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0aca72f60014cc3539-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1b287fec0014b66b73-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR G1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0aca72f60014cc353b-369ee-biologia-molecolare-avanzata@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Biologia molecolare avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Vittoria Raffa\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Test in itinere del corso di Fisiopatologia Generale e Patolog
+ ia Clinica (LZ) prof.Alessandro Corti
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc37bbb06e9c0141b30a70-test-in-itinere-del-corso-di-fisiopatologia-ge
+ nerale-e-patologia-clinica-lz-prof-alessandro-corti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T183000Z
+SUMMARY:Test in itinere del corso di Fisiopatologia Generale e Patologia Cl
+ inica (LZ) prof.Alessandro Corti (Esercitazione)
+LOCATION:PN 6
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37cbff38f7012d86cd68-test-in-itinere-del-corso-di-fisiopatologia-ge
+ nerale-e-patologia-clinica-lz-prof-alessandro-corti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T183000Z
+SUMMARY:Test in itinere del corso di Fisiopatologia Generale e Patologia Cl
+ inica (LZ) prof.Alessandro Corti (Esercitazione)
+LOCATION:PN 6
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

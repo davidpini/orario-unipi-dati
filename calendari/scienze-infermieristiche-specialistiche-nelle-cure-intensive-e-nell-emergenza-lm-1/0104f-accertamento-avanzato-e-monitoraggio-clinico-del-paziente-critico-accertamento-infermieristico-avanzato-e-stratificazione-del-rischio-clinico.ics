@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accertamento avanzato e monitoraggio clinico del paziente crit
+ ico - accertamento infermieristico avanzato e stratificazione del rischio 
+ clinico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afb1c7882466d01b4eb3119-0104f-accertamento-avanzato-e-monitoraggio-cli
+ nico-del-paziente-critico-accertamento-infermieristico-avanzato-e-stratifi
+ cazione-del-rischio-clinico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Accertamento avanzato e monitoraggio clinico del paziente critico -
+  accertamento infermieristico avanzato e stratificazione del rischio clini
+ co
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Marco Maresca\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fe8790d2d84001987cc0f-0104f-accertamento-avanzato-e-monitoraggio-cli
+ nico-del-paziente-critico-accertamento-infermieristico-avanzato-e-stratifi
+ cazione-del-rischio-clinico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T100000Z
+DTEND:20270114T123000Z
+SUMMARY:Accertamento avanzato e monitoraggio clinico del paziente critico -
+  accertamento infermieristico avanzato e stratificazione del rischio clini
+ co
+LOCATION:PN 6
+DESCRIPTION:Docenti: Marco Maresca\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afb1ca9793e580177f21911-0104f-accertamento-avanzato-e-monitoraggio-cli
+ nico-del-paziente-critico-accertamento-infermieristico-avanzato-e-stratifi
+ cazione-del-rischio-clinico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Accertamento avanzato e monitoraggio clinico del paziente critico -
+  accertamento infermieristico avanzato e stratificazione del rischio clini
+ co
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Marco Maresca\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afb1cddff38f7012d86b28a-0104f-accertamento-avanzato-e-monitoraggio-cli
+ nico-del-paziente-critico-accertamento-infermieristico-avanzato-e-stratifi
+ cazione-del-rischio-clinico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Accertamento avanzato e monitoraggio clinico del paziente critico -
+  accertamento infermieristico avanzato e stratificazione del rischio clini
+ co
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Marco Maresca\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afb1d1c793e580177f21945-0104f-accertamento-avanzato-e-monitoraggio-cli
+ nico-del-paziente-critico-accertamento-infermieristico-avanzato-e-stratifi
+ cazione-del-rischio-clinico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T130000Z
+DTEND:20270129T153000Z
+SUMMARY:Accertamento avanzato e monitoraggio clinico del paziente critico -
+  accertamento infermieristico avanzato e stratificazione del rischio clini
+ co
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Marco Maresca\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

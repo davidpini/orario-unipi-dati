@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Software verification laboratory
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b040c90b06e9c0141b38897-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b040cb060e46e0249e39ec4-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b040d81b06e9c0141b388df-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T150000Z
+DTEND:20270218T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80eff53a1600aba218eb-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22ad3-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac486413cea004d53e42b-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T150000Z
+DTEND:20270225T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80eff53a1600aba218ed-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22ad5-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac486413cea004d53e42d-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f0f53a1600aba218ef-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22ad7-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac486413cea004d53e42f-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f0f53a1600aba218f1-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22ad9-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac486413cea004d53e431-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f0f53a1600aba218f3-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22adb-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac487413cea004d53e433-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T170000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38af53a1600aba22add-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac487413cea004d53e435-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba218f7-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38bf53a1600aba22adf-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac487413cea004d53e437-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba218f9-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38bf53a1600aba22ae1-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac487413cea004d53e439-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba218fb-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38bf53a1600aba22ae3-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac488413cea004d53e43b-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba218fd-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38bf53a1600aba22ae5-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac488413cea004d53e43d-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba218ff-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab38bf53a1600aba22ae7-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac488413cea004d53e43f-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T160000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80f1f53a1600aba21901-0080a-software-verification-laboratory@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T140000Z
+SUMMARY:Software verification laboratory (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Gian-Luigi Ferrari\, Chiara Bodei\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

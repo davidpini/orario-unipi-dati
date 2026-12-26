@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di odontoiatria - propedeutica clinica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aec3b1f44054100192a7727-003fp-principi-di-odontoiatria-propedeutica-cl
+ inica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T165000Z
+SUMMARY:Principi di odontoiatria - propedeutica clinica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Matteo Tonelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aec3b3bc03fd500197e817b-003fp-principi-di-odontoiatria-propedeutica-cl
+ inica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270116T082000Z
+DTEND:20270116T105000Z
+SUMMARY:Principi di odontoiatria - propedeutica clinica
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Matteo Tonelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aec3b601d60330014ae5486-003fp-principi-di-odontoiatria-propedeutica-cl
+ inica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T165000Z
+SUMMARY:Principi di odontoiatria - propedeutica clinica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Matteo Tonelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aec3b81f488cc0014c723ea-003fp-principi-di-odontoiatria-propedeutica-cl
+ inica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270123T082000Z
+DTEND:20270123T114000Z
+SUMMARY:Principi di odontoiatria - propedeutica clinica
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Matteo Tonelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

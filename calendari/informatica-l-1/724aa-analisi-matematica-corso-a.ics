@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi matematica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed93fb9218401f0067ed1-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T130000Z
+DTEND:20270125T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae460e46e0249e36808-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T130000Z
+DTEND:20270127T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb86bc5781001da2ccac4-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T130000Z
+DTEND:20270201T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebc4cadb6790233714bab-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T130000Z
+DTEND:20270203T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed93fb9218401f0067ed3-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae460e46e0249e3680a-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T130000Z
+DTEND:20270210T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed940b9218401f0067ed5-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae460e46e0249e3680c-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed940b9218401f0067ed7-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae460e46e0249e3680e-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed940b9218401f0067ed9-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e36810-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed940b9218401f0067edb-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e36812-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed940b9218401f0067edd-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e36814-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed941b9218401f0067edf-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e36816-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e36818-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed941b9218401f0067ee1-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e3681a-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed941b9218401f0067ee3-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae560e46e0249e3681c-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed941b9218401f0067ee5-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae660e46e0249e3681e-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed941b9218401f0067ee7-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedae660e46e0249e36820-724aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Carlo Romano Grisanti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto e genere
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc14c20f71d00c30f75df-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc3f76810c30014ea61f5-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T144500Z
+DTEND:20270218T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21559423129400b5e1b0c8-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T144500Z
+DTEND:20270219T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb0a-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b1f-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T144500Z
+DTEND:20270225T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a78995-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T144500Z
+DTEND:20270226T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb0c-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b21-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T144500Z
+DTEND:20270304T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f00a6da60089a78997-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T144500Z
+DTEND:20270305T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb0e-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b23-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T144500Z
+DTEND:20270311T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f00a6da60089a78999-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T144500Z
+DTEND:20270312T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb10-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b25-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T144500Z
+DTEND:20270318T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f00a6da60089a7899b-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T144500Z
+DTEND:20270319T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb12-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b27-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T144500Z
+DTEND:20270325T161500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb14-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b29-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T134500Z
+DTEND:20270401T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f00a6da60089a7899f-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T134500Z
+DTEND:20270402T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26758ebf2200881cbb16-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271584feef0019b52b2b-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T134500Z
+DTEND:20270408T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789a1-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T134500Z
+DTEND:20270409T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26768ebf2200881cbb18-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271684feef0019b52b2d-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T134500Z
+DTEND:20270415T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789a3-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T134500Z
+DTEND:20270416T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26768ebf2200881cbb1a-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271684feef0019b52b2f-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T134500Z
+DTEND:20270422T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789a5-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T134500Z
+DTEND:20270423T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26768ebf2200881cbb1c-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271684feef0019b52b31-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T134500Z
+DTEND:20270429T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789a7-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T134500Z
+DTEND:20270430T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26768ebf2200881cbb1e-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271684feef0019b52b33-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T134500Z
+DTEND:20270506T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789a9-386nn-diritto-e-genere@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T134500Z
+DTEND:20270507T151500Z
+SUMMARY:Diritto e genere
+LOCATION:Sap II
+DESCRIPTION:Docenti: Elettra Stradella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

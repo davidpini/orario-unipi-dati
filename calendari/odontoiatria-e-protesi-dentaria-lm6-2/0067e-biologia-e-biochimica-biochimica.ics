@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia e biochimica - biochimica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a5f22c3e2cf4500144cebb0-0067e-biologia-e-biochimica-biochimica@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Biologia e biochimica - biochimica
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Francesca Ronca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f2af07bf6a400143c78b2-0067e-biologia-e-biochimica-biochimica@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Biologia e biochimica - biochimica
+LOCATION:SCh PS1
+DESCRIPTION:Docenti: Francesca Ronca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3690e2cf4500144cf323-0067e-biologia-e-biochimica-biochimica@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T160000Z
+SUMMARY:Biologia e biochimica - biochimica
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Francesca Ronca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

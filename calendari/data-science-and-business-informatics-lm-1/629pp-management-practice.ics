@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Management practice
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8f491bc8320014c67f6b-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b191a14e8445400147019ff-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d1f-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe56810c30014ea6fda-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d21-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe56810c30014ea6fdc-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d23-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe56810c30014ea6fde-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d25-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe56810c30014ea6fe0-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d27-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fe4-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797a23129400b5e10d29-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fe6-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797b23129400b5e10d2b-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fe8-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797b23129400b5e10d2d-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fea-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797b23129400b5e10d2f-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fec-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797c23129400b5e10d31-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebe76810c30014ea6fee-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a797c23129400b5e10d33-629pp-management-practice@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T160000Z
+SUMMARY:Management practice
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giulio Ferrigno\, Gianluca Gionfriddo\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

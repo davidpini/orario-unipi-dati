@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astrophysics and multimessenger laboratory
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc32a57cbec00192ebe1f2-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b2ff38f7012d86c9ff-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b2ff38f7012d86ca01-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b3ff38f7012d86ca03-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b3ff38f7012d86ca05-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b3ff38f7012d86ca07-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b4ff38f7012d86ca09-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b4ff38f7012d86ca0b-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b4ff38f7012d86ca0d-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b4ff38f7012d86ca0f-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b5ff38f7012d86ca11-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32b5ff38f7012d86ca13-0010b-astrophysics-and-multimessenger-laborato
+ ry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Astrophysics and multimessenger laboratory (Laboratorio)
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Massimiliano Razzano\, Angelo Ricciardone\, Barbara Pa
+ tricelli\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

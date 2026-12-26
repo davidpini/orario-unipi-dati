@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Simmetrie discrete
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadec901804c016184ef6e-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T113000Z
+DTEND:20270215T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafc4ff38f7012d870344-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afaded9793e580177f20a8b-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T113000Z
+DTEND:20270222T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd0ff38f7012d870347-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afaded9793e580177f20a8d-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T113000Z
+DTEND:20270301T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd1ff38f7012d870349-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadeda793e580177f20a8f-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T113000Z
+DTEND:20270308T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd1ff38f7012d87034b-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadeda793e580177f20a91-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T113000Z
+DTEND:20270315T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd1ff38f7012d87034d-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadeda793e580177f20a93-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T113000Z
+DTEND:20270322T133000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd1ff38f7012d87034f-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd2ff38f7012d870351-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadeda793e580177f20a95-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T103000Z
+DTEND:20270405T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd2ff38f7012d870353-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadeda793e580177f20a97-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T103000Z
+DTEND:20270412T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd2ff38f7012d870355-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadedb793e580177f20a99-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T103000Z
+DTEND:20270419T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd2ff38f7012d870358-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadedb793e580177f20a9b-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T103000Z
+DTEND:20270426T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd3ff38f7012d87035a-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadedb793e580177f20a9d-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T103000Z
+DTEND:20270503T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeafd3ff38f7012d87035c-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadedb793e580177f20a9f-308bb-simmetrie-discrete@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T103000Z
+DTEND:20270510T123000Z
+SUMMARY:Simmetrie discrete
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Marcello Giorgi\, Stefano Bettarini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

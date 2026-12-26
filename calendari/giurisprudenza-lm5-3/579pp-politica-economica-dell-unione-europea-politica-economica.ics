@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Politica economica dell'unione europea - politica economica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1127f8e14f760014811cab-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114021ca72f60014cbcbb0-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc0accd218f0019560469-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2325173b430014c6b554-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252498d79700931febc2-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26688ebf2200881cba83-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2325173b430014c6b556-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252498d79700931febc4-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26698ebf2200881cba85-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2325173b430014c6b558-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252498d79700931febc6-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26698ebf2200881cba87-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2325173b430014c6b55a-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252598d79700931febc8-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26698ebf2200881cba89-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b55c-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252598d79700931febca-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26698ebf2200881cba8b-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26698ebf2200881cba8d-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b55e-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252698d79700931febce-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266a8ebf2200881cba8f-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b560-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252798d79700931febd0-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266a8ebf2200881cba91-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b562-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252798d79700931febd2-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266a8ebf2200881cba93-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b564-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252798d79700931febd4-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266a8ebf2200881cba95-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2326173b430014c6b566-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252798d79700931febd6-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266b8ebf2200881cba97-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap V
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2327173b430014c6b568-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252798d79700931febd8-579pp-politica-economica-dell-unione-europea-p
+ olitica-economica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Politica economica dell'unione europea - politica economica
+LOCATION:Sap III
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

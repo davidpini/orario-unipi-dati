@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agrometeorologia ed ecologia agraria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fb8f2cd218f0019563337-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc804cd218f00195638c8-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T131500Z
+DTEND:20270305T144500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc85220f71d00c30fa0dd-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T163000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90dcd218f0019563340-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df576-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T131500Z
+DTEND:20270312T144500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc871de12d700f068a193-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T163000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90dcd218f0019563342-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df578-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T131500Z
+DTEND:20270319T144500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc871de12d700f068a195-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T163000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90dcd218f0019563344-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T110000Z
+DTEND:20270324T123000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df57a-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T131500Z
+DTEND:20270326T144500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a197-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T150000Z
+DTEND:20270326T163000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90dcd218f0019563346-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T100000Z
+DTEND:20270331T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df57c-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T121500Z
+DTEND:20270402T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a199-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T140000Z
+DTEND:20270402T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90ecd218f0019563348-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df57e-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T121500Z
+DTEND:20270409T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a19b-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90ecd218f001956334a-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T100000Z
+DTEND:20270414T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df580-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T121500Z
+DTEND:20270416T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a19d-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T140000Z
+DTEND:20270416T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90ecd218f001956334c-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T100000Z
+DTEND:20270421T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df582-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T121500Z
+DTEND:20270423T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a19f-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T140000Z
+DTEND:20270423T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90ecd218f001956334e-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T100000Z
+DTEND:20270428T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8325866c600e55df584-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T121500Z
+DTEND:20270430T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a1a1-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb90ecd218f0019563350-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc8335866c600e55df586-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T121500Z
+DTEND:20270507T134500Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc872de12d700f068a1a3-0097g-agrometeorologia-ed-ecologia-agraria@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T153000Z
+SUMMARY:Agrometeorologia ed ecologia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Silvia Tavarini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

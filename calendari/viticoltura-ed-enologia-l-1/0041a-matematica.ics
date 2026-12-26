@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Matematica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bbde020f71d00c30f74fe-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbf10739e1f00a12b0ed5-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbe3fcd218f00195603a9-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbf46413cea004d53ee82-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbe3fcd218f00195603ab-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbf46413cea004d53ee84-0041a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+END:VCALENDAR

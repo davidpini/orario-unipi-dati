@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gestione dell'azienda vitivinicola
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1be3385866c600e55dce8e-0058g-gestione-dell-azienda-vitivinicola@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Gestione dell'azienda vitivinicola
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be378de12d700f0688144-0058g-gestione-dell-azienda-vitivinicola@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Gestione dell'azienda vitivinicola
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be378de12d700f0688146-0058g-gestione-dell-azienda-vitivinicola@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Gestione dell'azienda vitivinicola
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

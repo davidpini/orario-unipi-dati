@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sistemi giuridici comparati (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112421f566b50041503d31-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc7188cef0600d21e8a8a-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21514223129400b5e1b005-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ececa33e0019b97fb2-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2755173b430014c6b6e7-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b59eca33e0019b984f1-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ececa33e0019b97fb4-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2755173b430014c6b6e9-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b59eca33e0019b984f3-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ececa33e0019b97fb6-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2755173b430014c6b6eb-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b59eca33e0019b984f5-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ececa33e0019b97fb8-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2755173b430014c6b6ed-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b59eca33e0019b984f7-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fba-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2755173b430014c6b6ef-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2756173b430014c6b6f1-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5beca33e0019b984fb-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fbc-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2756173b430014c6b6f3-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5beca33e0019b984fd-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fbe-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2756173b430014c6b6f5-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5beca33e0019b984ff-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fc0-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2756173b430014c6b6f7-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5beca33e0019b98501-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fc2-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2756173b430014c6b6f9-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5ceca33e0019b98503-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T064500Z
+DTEND:20270430T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23edeca33e0019b97fc4-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2757173b430014c6b6fb-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b5ceca33e0019b98505-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eeeca33e0019b97fc6-213nn-sistemi-giuridici-comparati-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Elettra Stradella\, Paolo Passaglia\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

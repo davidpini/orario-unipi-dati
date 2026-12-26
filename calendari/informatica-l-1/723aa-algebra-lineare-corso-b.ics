@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algebra lineare (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed8ceb06e9c0141b34bb5-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T150000Z
+DTEND:20270125T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda3fff38f7012d870f90-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T100000Z
+DTEND:20270127T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecd0a759ec9020f58a97b-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecd1d759ec9020f58a97e-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T100000Z
+DTEND:20270203T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8ceb06e9c0141b34bb7-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T150000Z
+DTEND:20270208T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f92-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T100000Z
+DTEND:20270210T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8ceb06e9c0141b34bb9-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f94-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8ceb06e9c0141b34bbb-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f96-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bbd-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f98-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bbf-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f9a-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bc1-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda40ff38f7012d870f9c-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bc3-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870f9e-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870fa0-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bc5-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870fa2-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8cfb06e9c0141b34bc7-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870fa4-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8d0b06e9c0141b34bc9-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870fa6-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed8d0b06e9c0141b34bcb-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda41ff38f7012d870fa8-723aa-algebra-lineare-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Computational models for complex systems
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04166184187a026e6ae22a-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041701759ec9020f58f2a2-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba2166f-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39b6810c30014ea4862-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba21671-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39b6810c30014ea4864-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba21673-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39b6810c30014ea4866-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba21675-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39b6810c30014ea4868-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba21677-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39c6810c30014ea486a-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39c6810c30014ea486c-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aebf53a1600aba21679-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39c6810c30014ea486e-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aecf53a1600aba2167b-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39c6810c30014ea4870-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aecf53a1600aba2167d-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39c6810c30014ea4872-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aecf53a1600aba2167f-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39d6810c30014ea4874-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aecf53a1600aba21681-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac39d6810c30014ea4876-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aecf53a1600aba21683-647aa-computational-models-for-complex-systems
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T070000Z
+DTEND:20270510T090000Z
+SUMMARY:Computational models for complex systems
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

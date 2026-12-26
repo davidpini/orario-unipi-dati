@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biodiversità e funzionamento dei fondi molli - biodiversità 
+ e funzionamento D
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c650d2d84001987ed71-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11364ef586280014bffe52-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7668ba700000b05b44ef-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b28287fec0014b66bfc-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7669ba700000b05b44f1-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b28287fec0014b66bfe-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7669ba700000b05b44f3-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b29287fec0014b66c00-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7669ba700000b05b44f5-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b29287fec0014b66c02-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7669ba700000b05b44f7-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b29287fec0014b66c04-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7669ba700000b05b44fb-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b29287fec0014b66c0a-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766aba700000b05b44fd-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2a287fec0014b66c0c-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766aba700000b05b44ff-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2a287fec0014b66c0e-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766aba700000b05b4501-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2a287fec0014b66c10-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766aba700000b05b4503-406ee-biodiversita-e-funzionamento-dei-fondi-m
+ olli-biodiversita-e-funzionamento-d@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Biodiversità e funzionamento dei fondi molli - biodiversità e fun
+ zionamento D
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Claudio Lardicci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

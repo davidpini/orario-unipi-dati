@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di viticoltura generale ed ampelografia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1be1c65866c600e55dce3c-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be25b6810c30014ea6d16-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be2076810c30014ea6cf5-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be27a413cea004d53fab2-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be2076810c30014ea6cf7-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be27a413cea004d53fab4-0051g-laboratorio-di-viticoltura-generale-ed-a
+ mpelografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Laboratorio di viticoltura generale ed ampelografia (Laboratorio)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Giacomo Palai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

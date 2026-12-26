@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Psicodinamiche mente-corpo e studi contemplativi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6abfb690ad06bf008c6891b4-0082m-psicodinamiche-mente-corpo-e-studi-conte
+ mplativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T100000Z
+DTEND:20270108T123000Z
+SUMMARY:Psicodinamiche mente-corpo e studi contemplativi
+LOCATION:PN 5
+DESCRIPTION:Docenti: Valeria Bossio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec4dcb9218401f006787d-0082m-psicodinamiche-mente-corpo-e-studi-conte
+ mplativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T160000Z
+DTEND:20270108T183000Z
+SUMMARY:Psicodinamiche mente-corpo e studi contemplativi
+LOCATION:PN 1
+DESCRIPTION:Docenti: Domenico Musicco\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accd5e5206c9f007cf3b2a5-0082m-psicodinamiche-mente-corpo-e-studi-conte
+ mplativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T140000Z
+DTEND:20270114T172000Z
+SUMMARY:Psicodinamiche mente-corpo e studi contemplativi
+LOCATION:PN 8
+DESCRIPTION:Docenti: Valeria Bossio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac8b8a9d4abbc00197a8839-0082m-psicodinamiche-mente-corpo-e-studi-conte
+ mplativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T100000Z
+DTEND:20270115T123000Z
+SUMMARY:Psicodinamiche mente-corpo e studi contemplativi
+LOCATION:PN 5
+DESCRIPTION:Docenti: Valeria Bossio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac8b8afc7e7bf0028d76238-0082m-psicodinamiche-mente-corpo-e-studi-conte
+ mplativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T100000Z
+DTEND:20270122T123000Z
+SUMMARY:Psicodinamiche mente-corpo e studi contemplativi
+LOCATION:PN 5
+DESCRIPTION:Docenti: Valeria Bossio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

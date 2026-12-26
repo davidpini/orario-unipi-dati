@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Audiologia protesica e speciale - audiologia speciale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a67640f90ea4600da308202-224ff-audiologia-protesica-e-speciale-audiolog
+ ia-speciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Audiologia protesica e speciale - audiologia speciale
+LOCATION:Cis 3_3
+DESCRIPTION:Docenti: Luca Bruschini\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a67630b5c7b1000bc23fd0a-224ff-audiologia-protesica-e-speciale-audiolog
+ ia-speciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T160000Z
+DTEND:20270111T183000Z
+SUMMARY:Audiologia protesica e speciale - audiologia speciale
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Luca Bruschini\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6762bb78dd8f01105d06f0-224ff-audiologia-protesica-e-speciale-audiolog
+ ia-speciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T160000Z
+DTEND:20270113T183000Z
+SUMMARY:Audiologia protesica e speciale - audiologia speciale
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Luca Bruschini\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a706a5aac016c00196e6c29-224ff-audiologia-protesica-e-speciale-audiolog
+ ia-speciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T100000Z
+DTEND:20270118T123000Z
+SUMMARY:Audiologia protesica e speciale - audiologia speciale
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Luca Bruschini\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a706a73f92950001938d7cc-224ff-audiologia-protesica-e-speciale-audiolog
+ ia-speciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T100000Z
+DTEND:20270120T123000Z
+SUMMARY:Audiologia protesica e speciale - audiologia speciale
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Luca Bruschini\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

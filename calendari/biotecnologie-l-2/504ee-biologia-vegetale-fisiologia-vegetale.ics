@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia vegetale - fisiologia vegetale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112ae9f893620019def6ac-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1130d10d2d84001987ee73-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bdba700000b05b4823-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab8739e1f00a12ae0f7-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bdba700000b05b4825-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab8739e1f00a12ae0f9-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bdba700000b05b4827-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab8739e1f00a12ae0fb-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bdba700000b05b4829-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae0fd-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bdba700000b05b482b-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae0ff-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76beba700000b05b482f-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae105-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76beba700000b05b4831-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae107-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76beba700000b05b4833-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae109-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76beba700000b05b4835-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab9739e1f00a12ae10b-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76beba700000b05b4837-504ee-biologia-vegetale-fisiologia-vegetale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Biologia vegetale - fisiologia vegetale
+LOCATION:SR D
+DESCRIPTION:Docenti: Beatrice Giuntoli\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

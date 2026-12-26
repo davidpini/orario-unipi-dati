@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec726b9218401f006798b-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T080000Z
+DTEND:20270202T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec56eb06e9c0141b345f6-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T150000Z
+DTEND:20270205T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160624dddc0253b4b619-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T080000Z
+DTEND:20270209T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab5b22a42021b009537-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T150000Z
+DTEND:20270212T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160824dddc0253b4b61c-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab5b22a42021b009539-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T150000Z
+DTEND:20270219T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160824dddc0253b4b61e-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab5b22a42021b00953b-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T150000Z
+DTEND:20270226T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160824dddc0253b4b620-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab5b22a42021b00953d-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160824dddc0253b4b622-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab5b22a42021b00953f-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160924dddc0253b4b625-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab6b22a42021b009541-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160924dddc0253b4b627-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab7b22a42021b009545-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T140000Z
+DTEND:20270402T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160a24dddc0253b4b62b-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab8b22a42021b009547-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160a24dddc0253b4b62d-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab8b22a42021b009549-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T140000Z
+DTEND:20270416T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160a24dddc0253b4b62f-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab8b22a42021b00954b-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T140000Z
+DTEND:20270423T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160a24dddc0253b4b631-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab8b22a42021b00954d-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff160a24dddc0253b4b633-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T070000Z
+DTEND:20270504T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ab8b22a42021b00954f-732aa-laboratorio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Luca Ferrucci\, Patrizio Dazzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

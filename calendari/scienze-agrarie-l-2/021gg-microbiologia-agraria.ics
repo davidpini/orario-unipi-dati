@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiologia agraria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fccc5cd218f0019563a2e-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd05a413cea004d542309-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce85866c600e55df767-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0ae23129400b5e1741c-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce85866c600e55df769-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0ae23129400b5e1741e-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df76b-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0ae23129400b5e17420-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0ae23129400b5e17422-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df76d-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e17424-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df76f-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e17426-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df771-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e17428-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df773-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e1742a-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df775-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e1742c-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcce95866c600e55df777-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0af23129400b5e1742e-021gg-microbiologia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Microbiologia agraria
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessandra Turrini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

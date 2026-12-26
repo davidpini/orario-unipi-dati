@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto agrario e sviluppo sostenibile
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fd861de12d700f068a716-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8e6413cea004d54258d-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T163000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b2413cea004d542573-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa87d-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T163000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b2413cea004d542575-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa87f-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T163000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b2413cea004d542577-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa881-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T163000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b3413cea004d542579-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa883-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T140000Z
+DTEND:20270330T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b3413cea004d54257b-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa885-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b3413cea004d54257d-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa887-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b3413cea004d54257f-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa889-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b3413cea004d542581-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90420f71d00c30fa88b-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b4413cea004d542583-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90520f71d00c30fa88d-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd8b4413cea004d542585-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd90520f71d00c30fa88f-561nn-diritto-agrario-e-sviluppo-sostenibile@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T153000Z
+SUMMARY:Diritto agrario e sviluppo sostenibile
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Luca Leone\n\nOrario non ufficiale\, aggiornato il 26 
+ dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tirocinio pratico valutativo - 2 anno
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a19494ec3d5e500148a103f-733mm-tirocinio-pratico-valutativo-2-anno@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T130000Z
+DTEND:20270112T153000Z
+SUMMARY:Tirocinio pratico valutativo - 2 anno (Stage)
+LOCATION:PN 8
+DESCRIPTION:Docenti: Elisa Lai\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a19495ec32cf8001442e233-733mm-tirocinio-pratico-valutativo-2-anno@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T130000Z
+DTEND:20270119T153000Z
+SUMMARY:Tirocinio pratico valutativo - 2 anno (Stage)
+LOCATION:PN 8
+DESCRIPTION:Docenti: Elisa Lai\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

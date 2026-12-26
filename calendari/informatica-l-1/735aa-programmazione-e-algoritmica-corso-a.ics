@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Programmazione e algoritmica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed9d3adb679023371542c-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T130000Z
+DTEND:20270126T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacbadb679023371549b-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T080000Z
+DTEND:20270127T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c9f24dddc0253b4b3f8-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T080000Z
+DTEND:20270129T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebac2b06e9c0141b3423f-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T130000Z
+DTEND:20270202T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb1aadb6790233714b22-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T080000Z
+DTEND:20270203T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb29c5781001da2ccb47-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T080000Z
+DTEND:20270205T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb679023371542e-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T130000Z
+DTEND:20270209T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacbadb679023371549d-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c9f24dddc0253b4b3fa-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T080000Z
+DTEND:20270212T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb6790233715430-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacbadb679023371549f-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c9f24dddc0253b4b3fc-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb6790233715432-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacbadb67902337154a1-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c9f24dddc0253b4b3fe-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb6790233715434-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154a3-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c9f24dddc0253b4b400-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb6790233715436-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154a5-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca024dddc0253b4b402-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d3adb6790233715438-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154a7-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca024dddc0253b4b404-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d4adb679023371543a-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154a9-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154ab-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca024dddc0253b4b408-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d4adb679023371543f-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedaccadb67902337154ad-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca124dddc0253b4b40a-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d4adb6790233715441-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacdadb67902337154af-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca124dddc0253b4b40c-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d4adb6790233715443-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacdadb67902337154b1-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca124dddc0253b4b40e-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9d5adb6790233715445-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afedacdadb67902337154b3-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0ca124dddc0253b4b410-735aa-programmazione-e-algoritmica-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Roberta Gori\, Anna Bernasconi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

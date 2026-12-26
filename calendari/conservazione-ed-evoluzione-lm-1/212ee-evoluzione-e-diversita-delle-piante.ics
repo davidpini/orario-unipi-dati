@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Evoluzione e diversità delle piante
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1133376810c30014e9cec7-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1136756810c30014e9cfb4-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf0f-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b03287fec0014b66a84-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf11-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b04287fec0014b66a86-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf13-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b04287fec0014b66a88-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf15-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b04287fec0014b66a8a-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf17-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b04287fec0014b66a8c-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9b739e1f00a12adf1d-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b05287fec0014b66a92-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9c739e1f00a12adf1f-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b05287fec0014b66a94-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9c739e1f00a12adf21-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b05287fec0014b66a96-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9c739e1f00a12adf23-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b05287fec0014b66a98-212ee-evoluzione-e-diversita-delle-piante@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Evoluzione e diversità delle piante
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Lorenzo Peruzzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

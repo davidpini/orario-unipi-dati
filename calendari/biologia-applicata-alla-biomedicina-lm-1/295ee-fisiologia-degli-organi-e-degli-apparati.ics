@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia degli organi e degli apparati
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11327db48fa20019b009f6-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1146e7280fb1001923b9be-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a80739e1f00a12add58-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adf287fec0014b66910-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a80739e1f00a12add5a-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adf287fec0014b66912-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a80739e1f00a12add5c-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adf287fec0014b66914-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a80739e1f00a12add5e-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae0287fec0014b66916-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a80739e1f00a12add60-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae0287fec0014b66918-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a81739e1f00a12add66-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae0287fec0014b6691e-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a81739e1f00a12add68-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae0287fec0014b66920-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a81739e1f00a12add6a-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae1287fec0014b66922-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a81739e1f00a12add6c-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob B
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae1287fec0014b66924-295ee-fisiologia-degli-organi-e-degli-apparati
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Fisiologia degli organi e degli apparati
+LOCATION:Nob C
+DESCRIPTION:Docenti: Dominga Lapi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

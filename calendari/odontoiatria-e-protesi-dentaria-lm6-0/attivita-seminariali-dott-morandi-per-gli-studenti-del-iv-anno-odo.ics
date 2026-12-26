@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:attività seminariali Dott. Morandi per gli studenti del IV an
+ no ODO
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af1b80044054100192ac1c6-attivita-seminariali-dott-morandi-per-gli-stud
+ enti-del-iv-anno-odo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T170000Z
+SUMMARY:attività seminariali Dott. Morandi per gli studenti del IV anno OD
+ O (Seminario)
+LOCATION:SCh Od1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1b8081d60330014aea36a-attivita-seminariali-dott-morandi-per-gli-stud
+ enti-del-iv-anno-odo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T170000Z
+SUMMARY:attività seminariali Dott. Morandi per gli studenti del IV anno OD
+ O (Seminario)
+LOCATION:SCh Od1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

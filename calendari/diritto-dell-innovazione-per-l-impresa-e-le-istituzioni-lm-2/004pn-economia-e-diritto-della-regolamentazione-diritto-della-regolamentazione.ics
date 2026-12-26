@@ -1,0 +1,481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Economia e diritto della regolamentazione - diritto della rego
+ lamentazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112bfbc4f5d30014ad5ff5-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114339f586280014c0011e-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc05cf53a1600aba23fb1-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231a173b430014c6b4d7-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251798d79700931feb55-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26578ebf2200881cb9b3-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231a173b430014c6b4d9-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251798d79700931feb57-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26578ebf2200881cb9b5-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231a173b430014c6b4db-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251898d79700931feb59-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265a8ebf2200881cb9b7-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4dd-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251898d79700931feb5b-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265a8ebf2200881cb9b9-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4df-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251898d79700931feb5d-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265a8ebf2200881cb9bb-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265b8ebf2200881cb9bd-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4e1-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251898d79700931feb61-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265b8ebf2200881cb9bf-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4e3-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251898d79700931feb63-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265b8ebf2200881cb9c1-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4e5-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251998d79700931feb65-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265b8ebf2200881cb9c3-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231b173b430014c6b4e7-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251998d79700931feb67-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265b8ebf2200881cb9c8-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231c173b430014c6b4e9-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251998d79700931feb69-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265c8ebf2200881cb9cf-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231c173b430014c6b4eb-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251998d79700931feb6b-004pn-economia-e-diritto-della-regolamentazion
+ e-diritto-della-regolamentazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Economia e diritto della regolamentazione - diritto della regolamen
+ tazione
+LOCATION:Sap V
+DESCRIPTION:Docenti: Tamara Favaro\, Michela Passalacqua\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Istituzioni di diritto romano (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b10277af893620019dee4e9-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1130246a38870014b42bde-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb492f53a1600aba23cce-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f5ac089b0019c526b0-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c5ac089b0019c52819-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d7eca33e0019b9816b-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526b2-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c5ac089b0019c5281b-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d8eca33e0019b9816d-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526b4-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c5ac089b0019c5281d-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d8eca33e0019b9816f-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526b6-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c5ac089b0019c5281f-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d8eca33e0019b98171-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526b8-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c5ac089b0019c52821-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d8eca33e0019b98173-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d8eca33e0019b98175-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526ba-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c7ac089b0019c52825-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d9eca33e0019b98177-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f6ac089b0019c526bc-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c7ac089b0019c52827-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d9eca33e0019b98179-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f7ac089b0019c526be-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c7ac089b0019c52829-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d9eca33e0019b9817b-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f7ac089b0019c526c0-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c7ac089b0019c5282b-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d9eca33e0019b9817d-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f7ac089b0019c526c2-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c8ac089b0019c5282d-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d9eca33e0019b9817f-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 2
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f7ac089b0019c526c4-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c8ac089b0019c5282f-179nn-istituzioni-di-diritto-romano-corso-b@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Claudia Terreni\, Federico Procchi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

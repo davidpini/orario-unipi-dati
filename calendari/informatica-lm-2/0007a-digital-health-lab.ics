@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digital health lab
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b041450759ec9020f58f1c1-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0414be759ec9020f58f1d7-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0414d860e46e0249e3a1d4-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c1ba700000b05b4a0c-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f52ba700000b05b4b98-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3446810c30014ea4845-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c1ba700000b05b4a0e-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f52ba700000b05b4b9a-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3446810c30014ea4847-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c1ba700000b05b4a10-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f52ba700000b05b4b9c-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3446810c30014ea4849-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c1ba700000b05b4a12-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f52ba700000b05b4b9e-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3456810c30014ea484b-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c2ba700000b05b4a14-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f52ba700000b05b4ba0-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3456810c30014ea484d-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3456810c30014ea484f-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c2ba700000b05b4a16-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f54ba700000b05b4ba4-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3456810c30014ea4851-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c2ba700000b05b4a18-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f54ba700000b05b4ba6-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3456810c30014ea4853-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c2ba700000b05b4a1a-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f54ba700000b05b4ba8-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3466810c30014ea4855-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c3ba700000b05b4a1c-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f55ba700000b05b4baa-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3466810c30014ea4857-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c3ba700000b05b4a1e-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f55ba700000b05b4bac-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T090000Z
+DTEND:20270504T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3466810c30014ea4859-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79c3ba700000b05b4a20-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T070000Z
+DTEND:20270510T090000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f55ba700000b05b4bae-0007a-digital-health-lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T090000Z
+DTEND:20270511T110000Z
+SUMMARY:Digital health lab (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giuseppe Prencipe\, Silvia Giulia Galfre'\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+END:VCALENDAR

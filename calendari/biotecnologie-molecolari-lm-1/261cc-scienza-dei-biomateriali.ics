@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienza dei biomateriali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1131cb2881d80019b72098-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11353c280fb1001923b48a-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7a739e1f00a12add01-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b40287fec0014b66cf6-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7a739e1f00a12add03-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b41287fec0014b66cf8-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7a739e1f00a12add05-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b41287fec0014b66cfa-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add07-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b41287fec0014b66cfc-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add09-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b41287fec0014b66cfe-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add0f-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b42287fec0014b66d04-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add11-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b42287fec0014b66d06-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add13-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b42287fec0014b66d08-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7b739e1f00a12add15-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR E1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b42287fec0014b66d0a-261cc-scienza-dei-biomateriali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Scienza dei biomateriali
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Cecchini\, Dario Puppi\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

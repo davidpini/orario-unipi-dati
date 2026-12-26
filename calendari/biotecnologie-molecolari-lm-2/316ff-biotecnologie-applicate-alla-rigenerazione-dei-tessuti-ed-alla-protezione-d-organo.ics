@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotecnologie applicate alla rigenerazione dei tessuti ed alla
+  protezione d’organo
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112ca0f566b50041503eeb-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766bba700000b05b450c-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766bba700000b05b450e-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766bba700000b05b4510-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766bba700000b05b4512-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766cba700000b05b4514-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766cba700000b05b4518-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766cba700000b05b451a-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a766dba700000b05b451c-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7673ba700000b05b451e-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7673ba700000b05b4520-316ff-biotecnologie-applicate-alla-rigenerazio
+ ne-dei-tessuti-ed-alla-protezione-d-organo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Biotecnologie applicate alla rigenerazione dei tessuti ed alla prot
+ ezione d’organo
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Vincenzo Lionetti\, Valentina Casieri\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

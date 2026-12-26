@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Physio-pathology - physio
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112dabf566b50041503f26-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1131b4b48fa20019b00997-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a35ca72f60014cc37a1-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aba739e1f00a12ae114-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a35ca72f60014cc37a3-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aba739e1f00a12ae116-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a35ca72f60014cc37a5-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aba739e1f00a12ae118-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a35ca72f60014cc37a7-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aba739e1f00a12ae11a-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a35ca72f60014cc37a9-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aba739e1f00a12ae11c-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a36ca72f60014cc37af-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7abb739e1f00a12ae122-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a36ca72f60014cc37b1-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7abb739e1f00a12ae124-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a36ca72f60014cc37b3-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7abb739e1f00a12ae126-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a37ca72f60014cc37b5-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7abb739e1f00a12ae128-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a37ca72f60014cc37b7-023fe-physio-pathology-physio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Physio-pathology - physio
+LOCATION:SR D1
+DESCRIPTION:Docenti: Rosario Amato\, Laura Gragnani\, Maria Franzini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+END:VCALENDAR

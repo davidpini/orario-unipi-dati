@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia generale - biologia cellulare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11273d6a38870014b429ba-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113379f586280014bffd58-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7675ba700000b05b4529-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1287fec0014b667d4-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7675ba700000b05b452b-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1287fec0014b667d6-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7675ba700000b05b452d-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1287fec0014b667d8-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7675ba700000b05b452f-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1287fec0014b667da-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7675ba700000b05b4531-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2287fec0014b667dc-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7676ba700000b05b4535-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2287fec0014b667e2-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7676ba700000b05b4537-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2287fec0014b667e4-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7676ba700000b05b4539-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac3287fec0014b667e6-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7676ba700000b05b453b-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac3287fec0014b667e8-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7676ba700000b05b453d-311ee-biologia-generale-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Biologia generale - biologia cellulare
+LOCATION:SR A
+DESCRIPTION:Docenti: Marco Onorati\, Gabriele Colozza\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - sviluppi in medicina nucleare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec928b06e9c0141b346d9-1729z-ade-sviluppi-in-medicina-nucleare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Ade - sviluppi in medicina nucleare
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Rossella Elisei\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec963c5781001da2cd089-1729z-ade-sviluppi-in-medicina-nucleare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T151000Z
+SUMMARY:Ade - sviluppi in medicina nucleare
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Rossella Elisei\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec97f759ec9020f58a84e-1729z-ade-sviluppi-in-medicina-nucleare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T091000Z
+DTEND:20270128T105000Z
+SUMMARY:Ade - sviluppi in medicina nucleare
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Rossella Elisei\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

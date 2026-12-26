@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clinica medica (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a6b197c6cfa410014c14578-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T155000Z
+DTEND:20270107T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19b370ed9200192161c3-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T123000Z
+DTEND:20270108T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a0c1af3cb001963a189-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T150000Z
+DTEND:20270111T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a356cfa410014c145e0-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T123000Z
+DTEND:20270112T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a276bdd4f001446e003-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T150000Z
+DTEND:20270113T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19a36bdd4f001446dff0-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T155000Z
+DTEND:20270114T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19caf00ea40014e25871-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T123000Z
+DTEND:20270115T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcd46384a7b200192c6e2e-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T150000Z
+DTEND:20270118T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a446bdd4f001446e010-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T123000Z
+DTEND:20270119T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a286bdd4f001446e007-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T150000Z
+DTEND:20270120T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19a36bdd4f001446dff2-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T155000Z
+DTEND:20270121T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19cbf00ea40014e25873-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T123000Z
+DTEND:20270122T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a286bdd4f001446e009-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T150000Z
+DTEND:20270125T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a456bdd4f001446e012-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T123000Z
+DTEND:20270126T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1a286bdd4f001446e00b-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T150000Z
+DTEND:20270127T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Alessandro Antonelli\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19a36bdd4f001446dff4-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T155000Z
+DTEND:20270128T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19cbf00ea40014e25875-017ff-clinica-medica-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T123000Z
+DTEND:20270129T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Agostino Virdis\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

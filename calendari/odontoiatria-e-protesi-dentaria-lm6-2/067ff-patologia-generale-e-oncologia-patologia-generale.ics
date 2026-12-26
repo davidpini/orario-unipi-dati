@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e oncologia - patologia generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a5f3792e2cf4500144cf430-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T100000Z
+DTEND:20270108T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f379bdd7e160019f9c8a5-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T091000Z
+DTEND:20270111T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f37baef049400141bef0e-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T100000Z
+DTEND:20270115T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f37c2dd7e160019f9c8a9-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T091000Z
+DTEND:20270118T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f37c7e2cf4500144cf43c-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T100000Z
+DTEND:20270122T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f37d77bf6a400143c7d01-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T091000Z
+DTEND:20270125T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f37dd24ca5f001945fe14-067ff-patologia-generale-e-oncologia-patologia
+ -generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T123000Z
+SUMMARY:Patologia generale e oncologia - patologia generale
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

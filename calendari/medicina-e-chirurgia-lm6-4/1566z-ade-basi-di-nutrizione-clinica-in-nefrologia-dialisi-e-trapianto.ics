@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - basi di nutrizione clinica in nefrologia\, dialisi e tra
+ pianto
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b225b8b45a46e00e578448c-1566z-ade-basi-di-nutrizione-clinica-in-nefrol
+ ogia-dialisi-e-trapianto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T174000Z
+SUMMARY:Ade - basi di nutrizione clinica in nefrologia\, dialisi e trapiant
+ o
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Adamasco Cupisti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225b4bd17f8a00ad972455-1566z-ade-basi-di-nutrizione-clinica-in-nefrol
+ ogia-dialisi-e-trapianto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T133000Z
+DTEND:20270310T174000Z
+SUMMARY:Ade - basi di nutrizione clinica in nefrologia\, dialisi e trapiant
+ o
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Adamasco Cupisti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225b4cd17f8a00ad97245a-1566z-ade-basi-di-nutrizione-clinica-in-nefrol
+ ogia-dialisi-e-trapianto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T174000Z
+SUMMARY:Ade - basi di nutrizione clinica in nefrologia\, dialisi e trapiant
+ o
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Adamasco Cupisti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225b4cd17f8a00ad97245d-1566z-ade-basi-di-nutrizione-clinica-in-nefrol
+ ogia-dialisi-e-trapianto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T133000Z
+DTEND:20270317T174000Z
+SUMMARY:Ade - basi di nutrizione clinica in nefrologia\, dialisi e trapiant
+ o
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Adamasco Cupisti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225b4cd17f8a00ad972463-1566z-ade-basi-di-nutrizione-clinica-in-nefrol
+ ogia-dialisi-e-trapianto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T174000Z
+SUMMARY:Ade - basi di nutrizione clinica in nefrologia\, dialisi e trapiant
+ o
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Adamasco Cupisti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

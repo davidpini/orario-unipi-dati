@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia chirurgica e dietetica applicata - patologia chirurg
+ ica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6accc5d4b3e74d00864c0976-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T100000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Andrea Natali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc68e6196c10028402130-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T100000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Andrea Natali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc6940dcb60008e2ef960-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T100000Z
+DTEND:20270111T123000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Leonardo Rossi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc67c206c9f007cf3addd-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Andrea Natali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc682b98f74003c09ea11-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T100000Z
+DTEND:20270115T123000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Leonardo Rossi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc4ea6196c1002840204a-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T100000Z
+DTEND:20270118T123000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Leonardo Rossi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc74d2ade260028f0abb1-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T091000Z
+DTEND:20270119T114000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Andrea Natali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc752b98f74003c09ea3b-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T091000Z
+DTEND:20270121T114000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Leonardo Rossi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc5db6196c10028402071-269ff-patologia-chirurgica-e-dietetica-applica
+ ta-patologia-chirurgica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T100000Z
+DTEND:20270122T123000Z
+SUMMARY:Patologia chirurgica e dietetica applicata - patologia chirurgica
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Leonardo Rossi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

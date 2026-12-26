@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum machine learning
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afeb917759ec9020f58a273-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T153000Z
+DTEND:20270219T173000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb923ff38f7012d870666-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T153000Z
+DTEND:20270226T173000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb923ff38f7012d870668-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T153000Z
+DTEND:20270305T173000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb924ff38f7012d87066a-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T153000Z
+DTEND:20270312T173000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb924ff38f7012d87066c-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb925ff38f7012d870670-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T143000Z
+DTEND:20270402T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb926ff38f7012d870672-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T143000Z
+DTEND:20270409T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb926ff38f7012d870674-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T143000Z
+DTEND:20270416T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb926ff38f7012d870676-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T143000Z
+DTEND:20270423T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb926ff38f7012d870678-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T143000Z
+DTEND:20270430T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb926ff38f7012d87067a-0019b-quantum-machine-learning@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T143000Z
+DTEND:20270507T163000Z
+SUMMARY:Quantum machine learning
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Roberto Cappuccio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

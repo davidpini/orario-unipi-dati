@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia e patologia generale - fisiologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a3a25b6f11f41005636cc5f-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T151000Z
+DTEND:20270107T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a260df11f41005636cc63-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T151000Z
+DTEND:20270113T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a2602fd718d0061068f3d-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T151000Z
+DTEND:20270115T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a261af11f41005636cc65-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T151000Z
+DTEND:20270118T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a262966217d0056ae42df-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T151000Z
+DTEND:20270120T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a26404b9cf0001912fca4-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T151000Z
+DTEND:20270125T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a264cfd718d0061068f45-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T151000Z
+DTEND:20270127T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

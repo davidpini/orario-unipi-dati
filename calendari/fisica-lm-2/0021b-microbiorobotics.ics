@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiorobotics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc1f89793e580177f227ba-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6d6b9218401f0067461-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f96793e580177f227c4-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e3adb67902337148fa-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f97793e580177f227c8-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e3adb67902337148fc-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f97793e580177f227ca-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e3adb67902337148fe-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f97793e580177f227cc-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e3adb6790233714900-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f97793e580177f227ce-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e4adb6790233714904-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f99793e580177f227d2-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e4adb6790233714906-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f9a793e580177f227d4-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e4adb6790233714908-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f9a793e580177f227d6-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e4adb679023371490a-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f9a793e580177f227d8-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e4adb679023371490c-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f9a793e580177f227da-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb6e5adb679023371490e-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1f9a793e580177f227de-0021b-microbiorobotics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Microbiorobotics
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Stefano Palagi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

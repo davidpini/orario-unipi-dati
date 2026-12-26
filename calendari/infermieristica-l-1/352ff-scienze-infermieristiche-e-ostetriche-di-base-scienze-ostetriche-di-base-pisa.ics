@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze infermieristiche e ostetriche di base - scienze ostetr
+ iche di base (Pisa)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a732e1e11ef0b00197b649c-352ff-scienze-infermieristiche-e-ostetriche-di
+ -base-scienze-ostetriche-di-base-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T151000Z
+DTEND:20270120T165000Z
+SUMMARY:Scienze infermieristiche e ostetriche di base - scienze ostetriche 
+ di base
+LOCATION:PN 1
+DESCRIPTION:Docenti: Federica Pancetti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732e1e11ef0b00197b6492-352ff-scienze-infermieristiche-e-ostetriche-di
+ -base-scienze-ostetriche-di-base-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T165000Z
+DTEND:20270120T183000Z
+SUMMARY:Scienze infermieristiche e ostetriche di base - scienze ostetriche 
+ di base
+LOCATION:PN 1
+DESCRIPTION:Docenti: Federica Pancetti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af303c5bef95b00e2b0c478-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T133000Z
+DTEND:20270203T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30abca0993300dbac9f55-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T133000Z
+DTEND:20270205T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d2c17f4600ec1c1720-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T133000Z
+DTEND:20270210T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acc44054100192ae21d-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T133000Z
+DTEND:20270212T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d2c17f4600ec1c1722-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T133000Z
+DTEND:20270217T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acc44054100192ae21f-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d2c17f4600ec1c1724-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T133000Z
+DTEND:20270224T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acc44054100192ae221-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1726-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T133000Z
+DTEND:20270303T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acd44054100192ae223-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1728-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T133000Z
+DTEND:20270310T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acd44054100192ae225-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c172a-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T133000Z
+DTEND:20270317T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acd44054100192ae227-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c172c-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T133000Z
+DTEND:20270324T153000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c172e-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T123000Z
+DTEND:20270331T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acf44054100192ae22b-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1730-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T123000Z
+DTEND:20270407T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acf44054100192ae22d-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1732-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T123000Z
+DTEND:20270414T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acf44054100192ae22f-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1734-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T123000Z
+DTEND:20270421T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acf44054100192ae231-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d3c17f4600ec1c1736-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T123000Z
+DTEND:20270428T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30acf44054100192ae233-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af303d4c17f4600ec1c1738-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T123000Z
+DTEND:20270505T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30ad044054100192ae235-056cc-chimica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Chimica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Christian Silvio Pomelli\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

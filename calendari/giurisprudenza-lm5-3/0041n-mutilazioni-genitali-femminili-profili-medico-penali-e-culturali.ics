@@ -1,0 +1,409 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mutilazioni genitali femminili: profili medico-penali e cultur
+ ali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11263f0d2d84001987ec06-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1140607ab0300019974278-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb72c413cea004d53ec70-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2305173b430014c6b40f-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254198d79700931fecb5-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262e8ebf2200881cb803-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2306173b430014c6b411-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254198d79700931fecb7-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262e8ebf2200881cb805-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2306173b430014c6b413-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254198d79700931fecb9-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262e8ebf2200881cb807-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2306173b430014c6b415-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254298d79700931fecbb-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262e8ebf2200881cb809-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2306173b430014c6b417-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254298d79700931fecbd-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T180000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb80b-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb80d-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2306173b430014c6b419-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254398d79700931fecc1-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T153000Z
+DTEND:20270406T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb80f-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2307173b430014c6b41b-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254398d79700931fecc3-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb811-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2307173b430014c6b41d-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254498d79700931fecc5-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb813-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2307173b430014c6b41f-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254498d79700931fecc7-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a262f8ebf2200881cb815-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2307173b430014c6b421-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254498d79700931fecc9-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26308ebf2200881cb817-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2307173b430014c6b423-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254498d79700931feccb-0041n-mutilazioni-genitali-femminili-profili-m
+ edico-penali-e-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T170000Z
+SUMMARY:Mutilazioni genitali femminili: profili medico-penali e culturali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

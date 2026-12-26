@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecniche avanzate di radiodiagnostica e medicina nucleare - te
+ cniche avanzate in medicina nucleare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ace01a673d4e20092594b00-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-tecniche-avanzate-in-medicina-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T082000Z
+DTEND:20270113T100000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - tecnich
+ e avanzate in medicina nucleare
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gianpiero Manca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace02a30dcb60008e2f1bea-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-tecniche-avanzate-in-medicina-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T082000Z
+DTEND:20270120T100000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - tecnich
+ e avanzate in medicina nucleare
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gianpiero Manca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0302206c9f007cf3ce47-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-tecniche-avanzate-in-medicina-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T100000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - tecnich
+ e avanzate in medicina nucleare
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gianpiero Manca\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

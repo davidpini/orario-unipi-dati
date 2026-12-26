@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecniche avanzate TC e radiologia interventistica - tecniche d
+ i radiologia interventista e sala operatoria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ace0729206c9f007cf3d010-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-di-radiologia-interventista-e-sala-operatoria@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T151000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche di rad
+ iologia interventista e sala operatoria
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acf5f50b3e74d00864c55e9-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-di-radiologia-interventista-e-sala-operatoria@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T091000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche di rad
+ iologia interventista e sala operatoria
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace07420dcb60008e2f1d5d-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-di-radiologia-interventista-e-sala-operatoria@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T100000Z
+DTEND:20270127T114000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche di rad
+ iologia interventista e sala operatoria
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

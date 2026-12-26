@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biochimica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112ad1e14f760014811d3c-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767fba700000b05b45a0-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7680ba700000b05b45a2-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7680ba700000b05b45a4-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7680ba700000b05b45a6-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7680ba700000b05b45a8-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7681ba700000b05b45ac-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7681ba700000b05b45ae-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7681ba700000b05b45b0-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7681ba700000b05b45b2-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7681ba700000b05b45b4-113ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Biochimica
+LOCATION:SR D
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

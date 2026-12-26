@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metaboliti secondari di origine vegetale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22a04ad17f8a00ad973721-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a4ea45a46e00e5785ad5-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T163000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0656810c30014eaf0fb-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a512d17f8a00ad973976-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T163000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0656810c30014eaf0fd-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a512d17f8a00ad973978-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T163000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0656810c30014eaf0ff-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0656810c30014eaf101-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0656810c30014eaf103-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a515d17f8a00ad97397e-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T153000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0666810c30014eaf105-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0666810c30014eaf107-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0666810c30014eaf109-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a516d17f8a00ad973984-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T153000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a0666810c30014eaf10b-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a516d17f8a00ad973986-556gg-metaboliti-secondari-di-origine-vegetale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T153000Z
+SUMMARY:Metaboliti secondari di origine vegetale
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agroforestry
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22ac4a1caebb01595fa157-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22aca39584a2014fb6488b-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ade745a46e00e5785c50-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2d1-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3320f71d00c310117d-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22adff6810c30014eaf307-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2d3-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3320f71d00c310117f-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22adff6810c30014eaf309-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2d5-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T090000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c3101181-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22adff6810c30014eaf30b-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T110000Z
+DTEND:20270322T123000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2d7-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c3101183-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22adff6810c30014eaf30d-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2d9-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c3101185-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ae006810c30014eaf30f-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5d6810c30014eaf2db-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c3101187-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ae006810c30014eaf311-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5e6810c30014eaf2dd-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c3101189-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ae006810c30014eaf313-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5e6810c30014eaf2df-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c310118b-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ae006810c30014eaf315-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ac5e6810c30014eaf2e2-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ad3420f71d00c310118d-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ae006810c30014eaf317-537gg-agroforestry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Agroforestry
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Daniele Antichi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto tributario (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112273e14f760014811b79-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113ab3e8445400146fd65e-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb13e20f71d00c30f7154-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e4eca33e0019b97f67-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c098d79700931fef56-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26abeca33e0019b9830f-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e4eca33e0019b97f69-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c098d79700931fef58-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26abeca33e0019b98311-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e4eca33e0019b97f6b-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c198d79700931fef5a-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26abeca33e0019b98313-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e5eca33e0019b97f6d-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c198d79700931fef5c-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aceca33e0019b98315-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e5eca33e0019b97f6f-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c198d79700931fef5e-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aceca33e0019b98317-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aceca33e0019b98319-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e5eca33e0019b97f71-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c398d79700931fef62-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26adeca33e0019b9831b-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e6eca33e0019b97f73-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c398d79700931fef64-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26adeca33e0019b9831d-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e6eca33e0019b97f75-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c398d79700931fef66-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26adeca33e0019b9831f-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e6eca33e0019b97f77-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c498d79700931fef68-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26adeca33e0019b98321-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e7eca33e0019b97f79-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c498d79700931fef6a-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aeeca33e0019b98323-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e7eca33e0019b97f7b-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c498d79700931fef6c-234nn-diritto-tributario-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Diritto tributario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Brunella Belle'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

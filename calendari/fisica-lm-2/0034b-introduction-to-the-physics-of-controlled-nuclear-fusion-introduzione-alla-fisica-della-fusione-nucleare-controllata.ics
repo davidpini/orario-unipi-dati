@@ -1,0 +1,335 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduction to the physics of controlled nuclear fusion / int
+ roduzione alla fisica della fusione nucleare controllata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2001d323129400b5e180a4-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb661b06e9c0141b340d3-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e5413cea004d542d5d-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb66f759ec9020f58a113-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e5413cea004d542d5f-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb66f759ec9020f58a115-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e5413cea004d542d61-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb66f759ec9020f58a117-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e5413cea004d542d63-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb66f759ec9020f58a119-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e6413cea004d542d65-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb671759ec9020f58a11d-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e6413cea004d542d67-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb671759ec9020f58a11f-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e6413cea004d542d69-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb671759ec9020f58a121-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e6413cea004d542d6b-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb671759ec9020f58a123-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e6413cea004d542d6d-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb671759ec9020f58a125-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e7413cea004d542d6f-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb672759ec9020f58a127-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2001e7413cea004d542d71-0034b-introduction-to-the-physics-of-controlle
+ d-nuclear-fusion-introduzione-alla-fisica-della-fusione-nucleare-controlla
+ ta@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Introduction to the physics of controlled nuclear fusion / introduz
+ ione alla fisica della fusione nucleare controllata
+LOCATION:Fib O
+DESCRIPTION:Docenti: Andrea Macchi\, Francesco Pegoraro\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e meccanismi patogenetici dei batteri - pat
+ ologia generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112e740d2d84001987edfb-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1132882881d80019b720bc-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113610b48fa20019b00af8-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0dca72f60014cc3564-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a95739e1f00a12adeb8-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afd287fec0014b66a46-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3566-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a95739e1f00a12adeba-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afd287fec0014b66a48-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3568-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a95739e1f00a12adebc-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afe287fec0014b66a4a-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc356a-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adebe-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afe287fec0014b66a4c-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc356c-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adec0-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afe287fec0014b66a4e-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3572-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adec6-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aff287fec0014b66a54-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3574-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adec8-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aff287fec0014b66a56-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3576-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adeca-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aff287fec0014b66a58-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0eca72f60014cc3578-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a96739e1f00a12adecc-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aff287fec0014b66a5a-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0fca72f60014cc357a-116ff-patologia-generale-e-meccanismi-patogene
+ tici-dei-batteri-patologia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Patologia generale e meccanismi patogenetici dei batteri - patologi
+ a generale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Corti\, Giovanna Batoni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

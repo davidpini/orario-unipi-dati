@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tappeti erbosi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21312dd5c31400c375b9c5-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133bb6810c30014eac3d6-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133fcb4062f01310e8ec4-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131625866c600e55e24c0-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d223129400b5e1a62e-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213428d17f8a00ad970337-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131625866c600e55e24c2-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d223129400b5e1a630-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213428d17f8a00ad970339-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131635866c600e55e24c4-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d223129400b5e1a632-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T090000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213428d17f8a00ad97033b-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131635866c600e55e24c6-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d223129400b5e1a634-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213429d17f8a00ad97033e-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131635866c600e55e24c8-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d323129400b5e1a636-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213429d17f8a00ad970343-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131635866c600e55e24ca-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d323129400b5e1a638-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213429d17f8a00ad970348-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131645866c600e55e24cc-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d323129400b5e1a63a-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213429d17f8a00ad97034d-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131645866c600e55e24ce-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d323129400b5e1a63c-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213429d17f8a00ad970352-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131645866c600e55e24d0-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2133d323129400b5e1a63e-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T080000Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21342ad17f8a00ad970357-048gg-tappeti-erbosi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Tappeti erbosi
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Marco Volterrani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

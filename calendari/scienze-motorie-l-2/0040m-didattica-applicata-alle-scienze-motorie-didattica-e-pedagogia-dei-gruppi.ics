@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Didattica applicata alle scienze motorie - didattica e pedagog
+ ia dei gruppi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a671f1ab0e7470014a66188-0040m-didattica-applicata-alle-scienze-motorie
+ -didattica-e-pedagogia-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T123000Z
+SUMMARY:Didattica applicata alle scienze motorie - didattica e pedagogia de
+ i gruppi
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Ida Nicolini\, Cristina Ricci\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9fed3305c3670014c85e6c-0040m-didattica-applicata-alle-scienze-motorie
+ -didattica-e-pedagogia-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T100000Z
+DTEND:20270120T123000Z
+SUMMARY:Didattica applicata alle scienze motorie - didattica e pedagogia de
+ i gruppi
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Ida Nicolini\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9fed6a0c671100348ccd9d-0040m-didattica-applicata-alle-scienze-motorie
+ -didattica-e-pedagogia-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T100000Z
+DTEND:20270125T123000Z
+SUMMARY:Didattica applicata alle scienze motorie - didattica e pedagogia de
+ i gruppi
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Ida Nicolini\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a671f1ab0e7470014a6618a-0040m-didattica-applicata-alle-scienze-motorie
+ -didattica-e-pedagogia-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T091000Z
+SUMMARY:Didattica applicata alle scienze motorie - didattica e pedagogia de
+ i gruppi
+LOCATION:CUS Palacus
+DESCRIPTION:Docenti: Ida Nicolini\, Cristina Ricci\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9fed9225ec890053b17966-0040m-didattica-applicata-alle-scienze-motorie
+ -didattica-e-pedagogia-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T105000Z
+DTEND:20270127T123000Z
+SUMMARY:Didattica applicata alle scienze motorie - didattica e pedagogia de
+ i gruppi
+LOCATION:CUS Palacus
+DESCRIPTION:Docenti: Ida Nicolini\, Cristina Ricci\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

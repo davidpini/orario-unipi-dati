@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di biologia e biochimica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ff86e5866c600e55e027e-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffc985866c600e55e039b-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88b8cef0600d21eba43-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcba5866c600e55e03a9-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88c8cef0600d21eba45-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcba5866c600e55e03ab-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88c8cef0600d21eba47-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcba5866c600e55e03ae-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T090000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88c8cef0600d21eba49-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03b0-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88c8cef0600d21eba4b-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03b2-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88d8cef0600d21eba4d-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03b4-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88d8cef0600d21eba4f-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03b6-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88d8cef0600d21eba51-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03b8-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff88d8cef0600d21eba53-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcbb5866c600e55e03ba-0029g-principi-di-biologia-e-biochimica@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T080000Z
+SUMMARY:Principi di biologia e biochimica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Giovanni Benelli\, Chiara Giacomelli\, Tiziana Lombard
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

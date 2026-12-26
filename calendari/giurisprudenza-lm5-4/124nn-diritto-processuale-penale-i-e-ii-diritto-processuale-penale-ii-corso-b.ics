@@ -1,0 +1,398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto processuale penale I e II - diritto processuale penale
+  II (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1133c4280fb1001923b1fe-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcb4c413cea004d53f198-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b215a1120f71d00c30fe63e-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258898d79700931fedc8-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ff84feef0019b52a0b-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d80a6da60089a78885-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258898d79700931fedca-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a11-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d80a6da60089a78887-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258898d79700931fedcc-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a15-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d80a6da60089a78889-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258898d79700931fedce-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a17-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d80a6da60089a7888b-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258998d79700931fedd0-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a19-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a1b-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a7888f-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258a98d79700931fedd4-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a1d-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a78891-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258a98d79700931fedd6-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270084feef0019b52a1f-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a78893-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258b98d79700931fedd8-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270184feef0019b52a21-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a78895-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258b98d79700931fedda-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270184feef0019b52a23-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a78897-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258b98d79700931feddc-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270184feef0019b52a25-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d90a6da60089a78899-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258b98d79700931fedde-124nn-diritto-processuale-penale-i-e-ii-diritt
+ o-processuale-penale-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto processuale penale I e II - diritto processuale penale II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Valentina Bonini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

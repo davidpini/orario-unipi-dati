@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto penale I e II - diritto penale II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1132286810c30014e9ce8e-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259698d79700931fee25-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259698d79700931fee27-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259698d79700931fee29-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259698d79700931fee2b-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259798d79700931fee2d-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259898d79700931fee34-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259998d79700931fee36-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259998d79700931fee38-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259998d79700931fee3a-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259998d79700931fee3c-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259998d79700931fee3e-484nn-diritto-penale-i-e-ii-diritto-penale-ii-
+ corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto penale I e II - diritto penale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Antonio Vallini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

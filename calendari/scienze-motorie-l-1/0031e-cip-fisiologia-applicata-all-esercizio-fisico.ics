@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cip - fisiologia applicata all’esercizio fisico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a61e5237bf6a400143cd336-0031e-cip-fisiologia-applicata-all-esercizio-f
+ isico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Cip - fisiologia applicata all’esercizio fisico (Seminario)
+LOCATION:PN 7
+DESCRIPTION:Docenti: Luisa Lo Iacono\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e5247bf6a400143cd338-0031e-cip-fisiologia-applicata-all-esercizio-f
+ isico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T160000Z
+SUMMARY:Cip - fisiologia applicata all’esercizio fisico (Seminario)
+LOCATION:PN 7
+DESCRIPTION:Docenti: Luisa Lo Iacono\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aabc0de42279700bb3a49fa-0031e-cip-fisiologia-applicata-all-esercizio-f
+ isico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Cip - fisiologia applicata all’esercizio fisico (Seminario)
+LOCATION:PN 7
+DESCRIPTION:Docenti: Luisa Lo Iacono\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aabc0ed98a37e00aa742393-0031e-cip-fisiologia-applicata-all-esercizio-f
+ isico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T160000Z
+SUMMARY:Cip - fisiologia applicata all’esercizio fisico (Seminario)
+LOCATION:PN 7
+DESCRIPTION:Docenti: Luisa Lo Iacono\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

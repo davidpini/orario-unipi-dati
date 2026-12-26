@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bioinformatics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b040998b06e9c0141b387c1-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0409ae4899b002084dc113-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806c739e1f00a12ae818-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86b9cd218f001955e6a3-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806c739e1f00a12ae81a-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86b9cd218f001955e6a5-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806c739e1f00a12ae81c-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bacd218f001955e6a7-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806c739e1f00a12ae81e-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bacd218f001955e6a9-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806d739e1f00a12ae820-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bacd218f001955e6ab-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bacd218f001955e6ad-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806d739e1f00a12ae824-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bacd218f001955e6af-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806e739e1f00a12ae826-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bbcd218f001955e6b1-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806e739e1f00a12ae828-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bbcd218f001955e6b3-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806e739e1f00a12ae82a-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bbcd218f001955e6b5-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806e739e1f00a12ae82c-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T090000Z
+DTEND:20270504T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a86bbcd218f001955e6b7-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a806f739e1f00a12ae82e-644aa-bioinformatics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T090000Z
+DTEND:20270511T110000Z
+SUMMARY:Bioinformatics
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Nadia Pisanti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

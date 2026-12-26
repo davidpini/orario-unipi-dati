@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Photonics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afeae67c5781001da2cc7e9-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb862c5781001da2ccac2-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae74b06e9c0141b33e62-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb870ff38f7012d87062f-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e64-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb870ff38f7012d870631-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e66-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb870ff38f7012d870633-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e68-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb870ff38f7012d870635-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e6a-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e6c-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb872ff38f7012d870639-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae75b06e9c0141b33e6e-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb872ff38f7012d87063b-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae76b06e9c0141b33e70-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb873ff38f7012d87063d-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae76b06e9c0141b33e72-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb873ff38f7012d87063f-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae76b06e9c0141b33e74-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb873ff38f7012d870641-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae76b06e9c0141b33e76-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Photonics
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb873ff38f7012d870643-267bb-photonics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Photonics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Marco Galimberti\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Antitrust e regolazione dei servizi pubblici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc90e23129400b5e14055-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T144500Z
+DTEND:20270218T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2772173b430014c6b7f6-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T144500Z
+DTEND:20270225T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2772173b430014c6b7f8-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T144500Z
+DTEND:20270304T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2772173b430014c6b7fa-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T144500Z
+DTEND:20270311T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2772173b430014c6b7fc-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T144500Z
+DTEND:20270318T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2772173b430014c6b7fe-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T144500Z
+DTEND:20270325T161500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b800-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T134500Z
+DTEND:20270401T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b802-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T134500Z
+DTEND:20270408T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b804-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T134500Z
+DTEND:20270415T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b806-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T134500Z
+DTEND:20270422T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b808-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T134500Z
+DTEND:20270429T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2773173b430014c6b80a-244nn-antitrust-e-regolazione-dei-servizi-pubb
+ lici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T134500Z
+DTEND:20270506T151500Z
+SUMMARY:Antitrust e regolazione dei servizi pubblici
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

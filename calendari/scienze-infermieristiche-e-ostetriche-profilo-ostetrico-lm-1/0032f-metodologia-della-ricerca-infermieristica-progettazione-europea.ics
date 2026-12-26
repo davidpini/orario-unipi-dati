@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologia della ricerca infermieristica - progettazione euro
+ pea
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a72e6f96eb567001485af2e-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T100000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a46298dd16c100014859b1c-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a46292636bc520014d86d75-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae47259faf9d10019ad26df-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T160000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4629aec588470014924226-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T123000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

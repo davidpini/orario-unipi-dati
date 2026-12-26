@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mutagenesi ambientale - modulo 1
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113099512b7600142bb33a-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113522f586280014bffe03-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa2739e1f00a12adf83-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0287fec0014b6686f-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa2739e1f00a12adf85-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0287fec0014b66871-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa2739e1f00a12adf87-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0287fec0014b66873-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa2739e1f00a12adf89-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0287fec0014b66875-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa2739e1f00a12adf8b-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad1287fec0014b66877-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa3739e1f00a12adf91-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad1287fec0014b6687d-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa3739e1f00a12adf93-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad1287fec0014b6687f-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa3739e1f00a12adf95-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad2287fec0014b66881-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa3739e1f00a12adf97-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR C1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad2287fec0014b66883-109ee-mutagenesi-ambientale-modulo-1@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Mutagenesi ambientale - modulo 1
+LOCATION:SR G1
+DESCRIPTION:Docenti: Manuel Gentiluomo\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio II (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec72db9218401f006798d-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T080000Z
+DTEND:20270202T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec561ff38f7012d870aeb-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T150000Z
+DTEND:20270205T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b00944e-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T080000Z
+DTEND:20270209T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1af982466d01b4eb9911-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T150000Z
+DTEND:20270212T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b009450-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1af982466d01b4eb9913-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T150000Z
+DTEND:20270219T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b009452-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afa82466d01b4eb9915-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T150000Z
+DTEND:20270226T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b009454-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afa82466d01b4eb9917-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b009456-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afa82466d01b4eb9919-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15efb22a42021b009458-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afa82466d01b4eb991b-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T170000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f0b22a42021b00945a-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afc82466d01b4eb991f-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T140000Z
+DTEND:20270402T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f1b22a42021b00945e-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afc82466d01b4eb9921-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f1b22a42021b009460-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afc82466d01b4eb9923-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T140000Z
+DTEND:20270416T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f1b22a42021b009462-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afc82466d01b4eb9925-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T140000Z
+DTEND:20270423T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f2b22a42021b009464-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afc82466d01b4eb9927-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15f2b22a42021b009466-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T070000Z
+DTEND:20270504T090000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1afd82466d01b4eb9929-732aa-laboratorio-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T160000Z
+SUMMARY:Laboratorio II
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Giovanni Manzini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

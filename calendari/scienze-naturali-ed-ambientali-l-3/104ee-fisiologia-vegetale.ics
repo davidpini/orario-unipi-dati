@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia vegetale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c58512b7600142bb240-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T163000Z
+DTEND:20270215T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112f41f893620019def83d-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d5ba700000b05b4929-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T163000Z
+DTEND:20270222T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0fca72f60014cc3583-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d5ba700000b05b492b-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T163000Z
+DTEND:20270301T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0fca72f60014cc3585-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d6ba700000b05b492d-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T163000Z
+DTEND:20270308T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0fca72f60014cc3587-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d6ba700000b05b492f-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T163000Z
+DTEND:20270315T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0fca72f60014cc3589-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d6ba700000b05b4931-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T163000Z
+DTEND:20270322T183000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a10ca72f60014cc358b-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d6ba700000b05b4935-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T153000Z
+DTEND:20270412T173000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a10ca72f60014cc3591-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d6ba700000b05b4937-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T153000Z
+DTEND:20270419T173000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a10ca72f60014cc3593-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d7ba700000b05b4939-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T153000Z
+DTEND:20270426T173000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a10ca72f60014cc3595-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d7ba700000b05b493b-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T153000Z
+DTEND:20270503T173000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a10ca72f60014cc3597-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d7ba700000b05b493d-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T153000Z
+DTEND:20270510T173000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a11ca72f60014cc3599-104ee-fisiologia-vegetale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Fisiologia vegetale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Carmelina Spano'\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

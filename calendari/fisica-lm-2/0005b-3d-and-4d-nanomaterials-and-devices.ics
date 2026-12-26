@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:3d and 4d nanomaterials and devices
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac3bb4e4dd70157f1dafd-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc224682466d01b4eb40d6-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb16cadb67902337147a1-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ccff38f7012d869795-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225601804c0161850f87-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb179adb67902337147a9-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3cdff38f7012d869797-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225601804c0161850f89-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb179adb67902337147ab-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3cdff38f7012d869799-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225601804c0161850f8b-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb179adb67902337147ad-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3cdff38f7012d86979b-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225601804c0161850f8d-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb179adb67902337147af-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3cdff38f7012d86979d-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225601804c0161850f8f-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225701804c0161850f91-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17aadb67902337147b3-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ceff38f7012d86979f-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225701804c0161850f93-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17aadb67902337147b5-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ceff38f7012d8697a1-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225701804c0161850f95-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17aadb67902337147b7-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ceff38f7012d8697a7-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225701804c0161850f97-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17aadb67902337147b9-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ceff38f7012d8697ab-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225801804c0161850f99-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17badb67902337147bb-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3ceff38f7012d8697ad-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc225801804c0161850f9b-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb17badb67902337147bd-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac3cfff38f7012d8697af-0005b-3d-and-4d-nanomaterials-and-devices@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:3d and 4d nanomaterials and devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Armando Genco\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

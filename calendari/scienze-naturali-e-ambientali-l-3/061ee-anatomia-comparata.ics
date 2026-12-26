@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia comparata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11283df893620019def630-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1139d47ab0300019974107-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T163000Z
+DTEND:20270217T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135702881d80019b722ac-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767aba700000b05b4563-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acf739e1f00a12ae271-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T163000Z
+DTEND:20270224T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1e287fec0014b66b9e-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767aba700000b05b4565-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acf739e1f00a12ae273-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T163000Z
+DTEND:20270303T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1e287fec0014b66ba0-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767aba700000b05b4567-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae275-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T163000Z
+DTEND:20270310T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1f287fec0014b66ba2-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767bba700000b05b4569-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae277-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T163000Z
+DTEND:20270317T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1f287fec0014b66ba4-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767bba700000b05b456b-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae279-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T163000Z
+DTEND:20270324T183000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b1f287fec0014b66ba6-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767bba700000b05b456f-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae27f-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T153000Z
+DTEND:20270414T173000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b20287fec0014b66bac-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767bba700000b05b4571-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae281-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T153000Z
+DTEND:20270421T173000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b20287fec0014b66bae-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767bba700000b05b4573-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad0739e1f00a12ae283-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T153000Z
+DTEND:20270428T173000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b20287fec0014b66bb0-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767cba700000b05b4575-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad1739e1f00a12ae285-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T153000Z
+DTEND:20270505T173000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b20287fec0014b66bb2-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Anatomia comparata
+LOCATION:Nob A
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a767cba700000b05b4577-061ee-anatomia-comparata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Anatomia comparata
+LOCATION:SR C
+DESCRIPTION:Docenti: Noemi Barsotti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

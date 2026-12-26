@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Emergenze medico-chirurgiche - chirurgia d'urgenza (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a6b1936f00ea40014e2581d-019ff-emergenze-medico-chirurgiche-chirurgia-d
+ -urgenza-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T123000Z
+DTEND:20270107T155000Z
+SUMMARY:Emergenze medico-chirurgiche - chirurgia d'urgenza
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Dario Tartaglia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19566bdd4f001446dfcc-019ff-emergenze-medico-chirurgiche-chirurgia-d
+ -urgenza-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T123000Z
+DTEND:20270114T155000Z
+SUMMARY:Emergenze medico-chirurgiche - chirurgia d'urgenza
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Dario Tartaglia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19576bdd4f001446dfce-019ff-emergenze-medico-chirurgiche-chirurgia-d
+ -urgenza-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T123000Z
+DTEND:20270121T155000Z
+SUMMARY:Emergenze medico-chirurgiche - chirurgia d'urgenza
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Dario Tartaglia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b19576bdd4f001446dfd0-019ff-emergenze-medico-chirurgiche-chirurgia-d
+ -urgenza-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T123000Z
+DTEND:20270128T155000Z
+SUMMARY:Emergenze medico-chirurgiche - chirurgia d'urgenza
+LOCATION:Cis 2
+DESCRIPTION:Docenti: Dario Tartaglia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

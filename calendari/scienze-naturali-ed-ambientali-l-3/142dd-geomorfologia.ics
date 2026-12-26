@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geomorfologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11280a6a38870014b429d9-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135eab48fa20019b00af3-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7650ba700000b05b43f0-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b21287fec0014b66bbd-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7650ba700000b05b43f2-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b22287fec0014b66bbf-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7650ba700000b05b43f4-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b22287fec0014b66bc1-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7650ba700000b05b43f6-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b22287fec0014b66bc3-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7651ba700000b05b43f8-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b22287fec0014b66bc5-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7651ba700000b05b43fc-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b24287fec0014b66bcb-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7651ba700000b05b43fe-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b24287fec0014b66bcd-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7651ba700000b05b4400-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b24287fec0014b66bcf-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7651ba700000b05b4402-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b24287fec0014b66bd1-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Geomorfologia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7652ba700000b05b4404-142dd-geomorfologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Geomorfologia
+LOCATION:SR C
+DESCRIPTION:Docenti: Adriano Ribolini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

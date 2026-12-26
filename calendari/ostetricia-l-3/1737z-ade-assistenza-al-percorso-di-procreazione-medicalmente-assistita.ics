@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - assistenza al percorso di procreazione medicalmente assi
+ stita
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad7208edbce3e010b22e1d5-1737z-ade-assistenza-al-percorso-di-procreazio
+ ne-medicalmente-assistita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T151000Z
+DTEND:20270108T165000Z
+SUMMARY:Ade - assistenza al percorso di procreazione medicalmente assistita
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Valentina Steccanella\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad633b1a13b340115f12c9d-1737z-ade-assistenza-al-percorso-di-procreazio
+ ne-medicalmente-assistita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T091000Z
+SUMMARY:Ade - assistenza al percorso di procreazione medicalmente assistita
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Valentina Steccanella\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

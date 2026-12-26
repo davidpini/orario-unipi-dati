@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio professionalizzante - laboratorio professionalizza
+ nte: la complessità assistenziale\; nursing: principi e prestazioni (Pisa
+ )
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a75ca0e11ef0b00197b9026-479zw-laboratorio-professionalizzante-laborato
+ rio-professionalizzante-la-complessita-assistenziale-nursing-principi-e-pr
+ estazioni-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T142000Z
+DTEND:20270118T174000Z
+SUMMARY:Laboratorio professionalizzante - laboratorio professionalizzante: 
+ la complessità assistenziale\; nursing: principi e prestazioni (Laborator
+ io)
+LOCATION:PN 6
+DESCRIPTION:Docenti: Elena Floriani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd600cab177d0213b519f9-479zw-laboratorio-professionalizzante-laborato
+ rio-professionalizzante-la-complessita-assistenziale-nursing-principi-e-pr
+ estazioni-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T142000Z
+DTEND:20270119T174000Z
+SUMMARY:Laboratorio professionalizzante - laboratorio professionalizzante: 
+ la complessità assistenziale\; nursing: principi e prestazioni (Laborator
+ io)
+LOCATION:PN 1
+DESCRIPTION:Docenti: Elena Floriani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a73377465934600147b2494-479zw-laboratorio-professionalizzante-laborato
+ rio-professionalizzante-la-complessita-assistenziale-nursing-principi-e-pr
+ estazioni-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T151000Z
+DTEND:20270125T174000Z
+SUMMARY:Laboratorio professionalizzante - laboratorio professionalizzante: 
+ la complessità assistenziale\; nursing: principi e prestazioni (Laborator
+ io)
+LOCATION:PN 1
+DESCRIPTION:Docenti: Elena Floriani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd607d82466d01b4eb5b14-479zw-laboratorio-professionalizzante-laborato
+ rio-professionalizzante-la-complessita-assistenziale-nursing-principi-e-pr
+ estazioni-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T142000Z
+DTEND:20270126T174000Z
+SUMMARY:Laboratorio professionalizzante - laboratorio professionalizzante: 
+ la complessità assistenziale\; nursing: principi e prestazioni (Laborator
+ io)
+LOCATION:PN 1
+DESCRIPTION:Docenti: Elena Floriani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd60b2c5e97801ef7b2b15-479zw-laboratorio-professionalizzante-laborato
+ rio-professionalizzante-la-complessita-assistenziale-nursing-principi-e-pr
+ estazioni-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T141000Z
+DTEND:20270128T164000Z
+SUMMARY:Laboratorio professionalizzante - laboratorio professionalizzante: 
+ la complessità assistenziale\; nursing: principi e prestazioni (Laborator
+ io)
+LOCATION:PN 1
+DESCRIPTION:Docenti: Elena Floriani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

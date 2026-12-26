@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biochimica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112bd844071c0019aabcc4-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c2ba700000b05b485e-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c2ba700000b05b4860-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c2ba700000b05b4862-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c3ba700000b05b4864-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c3ba700000b05b4866-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c3ba700000b05b486a-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c3ba700000b05b486c-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c4ba700000b05b486e-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c4ba700000b05b4870-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c4ba700000b05b4872-064ee-biochimica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Biochimica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

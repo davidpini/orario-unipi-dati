@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gestione di reti
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afeceebadb679023371512a-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T080000Z
+DTEND:20270201T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecec3c5781001da2cd1bd-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T150000Z
+DTEND:20270203T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdb82466d01b4eb95f9-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T080000Z
+DTEND:20270208T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c3759ec9020f58c202-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T150000Z
+DTEND:20270210T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdb82466d01b4eb95fb-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c3759ec9020f58c204-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T150000Z
+DTEND:20270217T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdb82466d01b4eb95fd-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c4759ec9020f58c206-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T150000Z
+DTEND:20270224T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdb82466d01b4eb95ff-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c4759ec9020f58c208-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdc82466d01b4eb9601-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c4759ec9020f58c20a-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdc82466d01b4eb9603-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c4759ec9020f58c20c-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdc82466d01b4eb9605-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c4759ec9020f58c20e-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T170000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c5759ec9020f58c210-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdc82466d01b4eb9607-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c5759ec9020f58c212-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdc82466d01b4eb9609-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c5759ec9020f58c214-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdd82466d01b4eb960b-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c5759ec9020f58c216-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdd82466d01b4eb960d-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c5759ec9020f58c218-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0fdd82466d01b4eb960f-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17c6759ec9020f58c21a-248aa-gestione-di-reti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T160000Z
+SUMMARY:Gestione di reti
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Luca Deri\n\nOrario non ufficiale\, aggiornato il 26 d
+ icembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

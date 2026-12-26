@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto comparato della comunicazione pubblica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112566c4f5d30014ad5edb-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc948f53a1600aba2438c-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T144500Z
+DTEND:20270218T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2152a920f71d00c30fe570-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T144500Z
+DTEND:20270219T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232c173b430014c6b59f-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2774173b430014c6b811-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T144500Z
+DTEND:20270225T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7eeca33e0019b985e6-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T144500Z
+DTEND:20270226T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5a1-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2774173b430014c6b813-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T144500Z
+DTEND:20270304T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7eeca33e0019b985e8-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T144500Z
+DTEND:20270305T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5a3-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2774173b430014c6b815-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T144500Z
+DTEND:20270311T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7eeca33e0019b985ea-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T144500Z
+DTEND:20270312T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5a5-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2775173b430014c6b817-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T144500Z
+DTEND:20270318T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7feca33e0019b985ec-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T144500Z
+DTEND:20270319T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5a7-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2775173b430014c6b819-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T144500Z
+DTEND:20270325T161500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2775173b430014c6b81b-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T134500Z
+DTEND:20270401T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b80eca33e0019b985f0-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T134500Z
+DTEND:20270402T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5a9-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2775173b430014c6b81d-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T134500Z
+DTEND:20270408T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b80eca33e0019b985f2-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T134500Z
+DTEND:20270409T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232d173b430014c6b5ab-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2775173b430014c6b81f-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T134500Z
+DTEND:20270415T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b81eca33e0019b985f4-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T134500Z
+DTEND:20270416T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232e173b430014c6b5ad-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2776173b430014c6b821-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T134500Z
+DTEND:20270422T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b81eca33e0019b985f6-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T134500Z
+DTEND:20270423T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232e173b430014c6b5af-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2776173b430014c6b823-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T134500Z
+DTEND:20270429T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b81eca33e0019b985f8-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T134500Z
+DTEND:20270430T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232e173b430014c6b5b1-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2776173b430014c6b825-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T134500Z
+DTEND:20270506T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b81eca33e0019b985fa-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T134500Z
+DTEND:20270507T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232e173b430014c6b5b3-559nn-diritto-comparato-della-comunicazione-pu
+ bblica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Diritto comparato della comunicazione pubblica
+LOCATION:Sap II
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

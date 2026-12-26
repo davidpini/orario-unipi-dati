@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuropsicologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1293fc7ab0300019975fe5-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T130000Z
+DTEND:20270107T162000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 2
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1294a17ab0300019976013-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T153000Z
+DTEND:20270112T171000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 8
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12957d2881d80019b744f9-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T130000Z
+DTEND:20270115T162000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 8
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac4d75a10ff51007a3af28a-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T153000Z
+DTEND:20270119T180000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Gloria Tognoni\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12980e7ab030001997607f-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T074000Z
+DTEND:20270120T110000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 6
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12965e280fb1001923d539-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T130000Z
+DTEND:20270121T153000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 6
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0a420f71d00c30fa694-361mm-neuropsicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T130000Z
+DTEND:20270126T153000Z
+SUMMARY:Neuropsicologia
+LOCATION:PN 8
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

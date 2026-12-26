@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Protesi impiantabili\, fitting e tecnologie biomediche - tecno
+ logie biomediche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a6762c16c4315011a2d2d77-010if-protesi-impiantabili-fitting-e-tecnologi
+ e-biomediche-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T100000Z
+DTEND:20270111T123000Z
+SUMMARY:Protesi impiantabili\, fitting e tecnologie biomediche - tecnologie
+  biomediche
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Paolo Piaggi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a67630490ea4600da30819f-010if-protesi-impiantabili-fitting-e-tecnologi
+ e-biomediche-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T100000Z
+DTEND:20270113T123000Z
+SUMMARY:Protesi impiantabili\, fitting e tecnologie biomediche - tecnologie
+  biomediche
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Paolo Piaggi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a706a84a158c30014159b3f-010if-protesi-impiantabili-fitting-e-tecnologi
+ e-biomediche-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T160000Z
+SUMMARY:Protesi impiantabili\, fitting e tecnologie biomediche - tecnologie
+  biomediche
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Paolo Piaggi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a676545831cd90034fa891e-010if-protesi-impiantabili-fitting-e-tecnologi
+ e-biomediche-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Protesi impiantabili\, fitting e tecnologie biomediche - tecnologie
+  biomediche
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Paolo Piaggi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

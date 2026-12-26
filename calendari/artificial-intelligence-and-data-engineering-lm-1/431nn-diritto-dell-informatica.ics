@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto dell’informatica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb93d8cef0600d21e86a4-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc414739e1f00a12b108e-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21536cd17f8a00ad97118f-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265c8ebf2200881cb9dc-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270c84feef0019b52a98-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e00a6da60089a788f1-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265d8ebf2200881cb9de-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270c84feef0019b52a9a-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e10a6da60089a788f3-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265d8ebf2200881cb9e0-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270c84feef0019b52a9c-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e20a6da60089a788f5-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265d8ebf2200881cb9e2-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270c84feef0019b52a9e-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a788f7-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265d8ebf2200881cb9e4-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270c84feef0019b52aa0-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265d8ebf2200881cb9e6-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aa2-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a788fb-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265e8ebf2200881cb9e8-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aa4-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a788fd-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265e8ebf2200881cb9ea-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aa6-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a788ff-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265e8ebf2200881cb9ec-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aa8-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a78901-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265e8ebf2200881cb9ee-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aaa-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a78903-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265e8ebf2200881cb9f0-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270d84feef0019b52aac-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e30a6da60089a78905-431nn-diritto-dell-informatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto dell’informatica
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Puleio\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

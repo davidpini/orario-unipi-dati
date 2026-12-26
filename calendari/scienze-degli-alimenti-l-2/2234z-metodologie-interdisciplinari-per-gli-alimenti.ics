@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologie interdisciplinari per gli alimenti
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2106c0b4062f01310e7ab8-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106ff5866c600e55e11c8-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107436810c30014eaa86a-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109fa6810c30014eaa988-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d65866c600e55e1194-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071b5866c600e55e11d0-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210766b4062f01310e7b0b-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a12b4062f01310e7bae-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e1196-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071b5866c600e55e11d2-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210767b4062f01310e7b0d-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a12b4062f01310e7bb0-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e1198-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071b5866c600e55e11d4-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210767b4062f01310e7b0f-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T110000Z
+DTEND:20270324T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a12b4062f01310e7bb2-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T110000Z
+DTEND:20270326T123000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e119a-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071c5866c600e55e11d6-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210767b4062f01310e7b11-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T100000Z
+DTEND:20270331T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a12b4062f01310e7bb4-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e119c-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071c5866c600e55e11d8-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210767b4062f01310e7b13-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a13b4062f01310e7bb6-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e119e-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071c5866c600e55e11da-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210768b4062f01310e7b15-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T100000Z
+DTEND:20270414T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a13b4062f01310e7bb8-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d75866c600e55e11a0-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071c5866c600e55e11dc-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210768b4062f01310e7b17-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T100000Z
+DTEND:20270421T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a13b4062f01310e7bba-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d85866c600e55e11a2-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071c5866c600e55e11de-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210768b4062f01310e7b19-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T100000Z
+DTEND:20270428T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a13b4062f01310e7bbc-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106d85866c600e55e11a4-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21071d5866c600e55e11e0-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210768b4062f01310e7b1b-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a13b4062f01310e7bbe-2234z-metodologie-interdisciplinari-per-gli-al
+ imenti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Metodologie interdisciplinari per gli alimenti (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Monica Agnolucci\, Isabella Taglieri\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

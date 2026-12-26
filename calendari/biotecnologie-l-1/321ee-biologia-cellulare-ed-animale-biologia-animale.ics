@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia cellulare ed animale - biologia animale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d37f566b50041503f0d-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11344f6810c30014e9cf01-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1aca72f60014cc361e-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aee287fec0014b669ab-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1aca72f60014cc3620-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aee287fec0014b669ad-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1aca72f60014cc3622-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aee287fec0014b669af-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1bca72f60014cc3624-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aee287fec0014b669b1-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1bca72f60014cc3626-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aee287fec0014b669b3-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1bca72f60014cc362c-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aef287fec0014b669b9-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc362e-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aef287fec0014b669bb-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc3630-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af0287fec0014b669bd-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc3632-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af0287fec0014b669bf-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc3634-321ee-biologia-cellulare-ed-animale-biologia-a
+ nimale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Biologia cellulare ed animale - biologia animale
+LOCATION:SR C1
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

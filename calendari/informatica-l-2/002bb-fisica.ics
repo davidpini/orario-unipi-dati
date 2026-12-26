@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afecc15adb6790233715094-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T100000Z
+DTEND:20270201T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afece56b06e9c0141b34866-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T100000Z
+DTEND:20270203T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1918b22a42021b0094ac-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T100000Z
+DTEND:20270208T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17604899b002084d9988-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T100000Z
+DTEND:20270210T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1918b22a42021b0094ae-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17604899b002084d998a-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1918b22a42021b0094b0-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17604899b002084d998c-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1918b22a42021b0094b2-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17604899b002084d998e-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094b4-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17604899b002084d9990-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094b6-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17614899b002084d9992-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094b8-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17614899b002084d9994-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17614899b002084d9996-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094ba-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17614899b002084d9998-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094bc-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17614899b002084d999a-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1919b22a42021b0094be-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17624899b002084d999c-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff191ab22a42021b0094c0-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17624899b002084d999e-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff191ab22a42021b0094c2-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Fisica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17624899b002084d99a0-002bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Fisica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Andrea Tomadin\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto del lavoro
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb37720f71d00c30f72b0-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcad9413cea004d53f17e-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21587e9584a2014fb62089-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d5eca33e0019b98150-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270f84feef0019b52ace-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e80a6da60089a78927-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d5eca33e0019b98152-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270f84feef0019b52ad0-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e80a6da60089a78929-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d5eca33e0019b98154-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270f84feef0019b52ad2-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e80a6da60089a7892b-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d5eca33e0019b98156-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270f84feef0019b52ad4-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e90a6da60089a7892d-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d5eca33e0019b98158-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270f84feef0019b52ad6-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d6eca33e0019b9815a-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52ad8-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e90a6da60089a78931-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d6eca33e0019b9815c-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52ada-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e90a6da60089a78933-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d6eca33e0019b9815e-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52adc-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27e90a6da60089a78935-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d6eca33e0019b98160-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52ade-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ea0a6da60089a78937-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d6eca33e0019b98162-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52ae0-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ea0a6da60089a78939-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d7eca33e0019b98164-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271084feef0019b52ae2-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ea0a6da60089a7893b-185nn-diritto-del-lavoro@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto del lavoro
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

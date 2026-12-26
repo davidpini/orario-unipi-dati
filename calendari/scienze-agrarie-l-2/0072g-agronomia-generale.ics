@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agronomia generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fcc3a413cea004d5421c8-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd281cd218f0019563c2c-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2c25866c600e55dfa5d-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ccd218f00195639f0-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29a5866c600e55dfa18-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e0413cea004d5423c4-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ccd218f00195639f2-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29a5866c600e55dfa1a-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e0413cea004d5423c6-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ccd218f00195639f4-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T090000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29a5866c600e55dfa1c-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e0413cea004d5423c8-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T110000Z
+DTEND:20270324T123000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa1e-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e0413cea004d5423ca-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T100000Z
+DTEND:20270331T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ccd218f00195639f6-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa20-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e0413cea004d5423cc-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5dcd218f00195639f8-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa22-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e1413cea004d5423ce-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T100000Z
+DTEND:20270414T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5dcd218f00195639fa-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa24-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e1413cea004d5423d0-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T100000Z
+DTEND:20270421T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ecd218f00195639fc-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa26-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e1413cea004d5423d2-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T100000Z
+DTEND:20270428T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ecd218f00195639fe-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd29b5866c600e55dfa28-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2e1413cea004d5423d4-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcc5ecd218f0019563a00-0072g-agronomia-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Agronomia generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Nicola Silvestri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

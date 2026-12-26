@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Organizzazione aziendale e sociologia della salute - sociologi
+ a della salute
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a67637378dd8f01105d0718-003qp-organizzazione-aziendale-e-sociologia-de
+ lla-salute-sociologia-della-salute@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T160000Z
+DTEND:20270107T183000Z
+SUMMARY:Organizzazione aziendale e sociologia della salute - sociologia del
+ la salute
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Gerardo Pastore\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a675e40831cd90034fa843c-003qp-organizzazione-aziendale-e-sociologia-de
+ lla-salute-sociologia-della-salute@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T123000Z
+SUMMARY:Organizzazione aziendale e sociologia della salute - sociologia del
+ la salute
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Gerardo Pastore\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6762f5831cd90034fa87c9-003qp-organizzazione-aziendale-e-sociologia-de
+ lla-salute-sociologia-della-salute@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T160000Z
+DTEND:20270112T183000Z
+SUMMARY:Organizzazione aziendale e sociologia della salute - sociologia del
+ la salute
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Gerardo Pastore\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6763ac78dd8f01105d071f-003qp-organizzazione-aziendale-e-sociologia-de
+ lla-salute-sociologia-della-salute@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T160000Z
+DTEND:20270114T183000Z
+SUMMARY:Organizzazione aziendale e sociologia della salute - sociologia del
+ la salute
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Gerardo Pastore\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

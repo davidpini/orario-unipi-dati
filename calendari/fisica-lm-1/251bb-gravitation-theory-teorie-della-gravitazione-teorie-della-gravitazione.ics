@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gravitation theory / teorie della gravitazione - teorie della 
+ gravitazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac8c9793e580177f20201-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe856810c30014ea9996-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabd0759ec9020f589d8b-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d73831680137c195c9-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe95413cea004d542ca0-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdd82466d01b4eb7cde-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d73831680137c195cb-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe95413cea004d542ca2-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabde82466d01b4eb7ce0-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d83831680137c195cd-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe95413cea004d542ca4-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabde82466d01b4eb7ce2-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d83831680137c195cf-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe95413cea004d542ca6-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabde82466d01b4eb7ce4-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d83831680137c195d1-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe96413cea004d542ca8-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabde82466d01b4eb7ce6-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabde82466d01b4eb7ce8-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d83831680137c195d3-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe97413cea004d542cac-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdf82466d01b4eb7cea-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d83831680137c195d5-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe98413cea004d542cae-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdf82466d01b4eb7cec-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d93831680137c195d7-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe98413cea004d542cb0-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdf82466d01b4eb7cee-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d93831680137c195d9-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe98413cea004d542cb2-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdf82466d01b4eb7cf0-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d93831680137c195db-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe98413cea004d542cb4-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeabdf82466d01b4eb7cf2-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac8d93831680137c195dd-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe99413cea004d542cb6-251bb-gravitation-theory-teorie-della-gravitaz
+ ione-teorie-della-gravitazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T143000Z
+SUMMARY:Gravitation theory / teorie della gravitazione - teorie della gravi
+ tazione
+LOCATION:Fib O
+DESCRIPTION:Docenti: Omar Zanusso\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

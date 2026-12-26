@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elementi di storia della fisica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af44078e592e301083ec57c-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4453f4386da01012ffd9d-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T103000Z
+DTEND:20270217T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44086a76f2e01124f87d1-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454c1d60330014aee111-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T103000Z
+DTEND:20270224T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44086a76f2e01124f87d3-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454c1d60330014aee113-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T103000Z
+DTEND:20270303T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87d5-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee115-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T103000Z
+DTEND:20270310T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87d7-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee117-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T103000Z
+DTEND:20270317T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87d9-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee119-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T103000Z
+DTEND:20270324T123000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee11b-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T093000Z
+DTEND:20270331T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87db-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee11d-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T093000Z
+DTEND:20270407T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87dd-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454d1d60330014aee11f-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T093000Z
+DTEND:20270414T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44087a76f2e01124f87df-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454e1d60330014aee121-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T093000Z
+DTEND:20270421T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44088a76f2e01124f87e1-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454e1d60330014aee123-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T093000Z
+DTEND:20270428T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44088a76f2e01124f87e3-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4454e1d60330014aee125-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T093000Z
+DTEND:20270505T113000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44088a76f2e01124f87e5-180bb-elementi-di-storia-della-fisica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Elementi di storia della fisica
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Francesca Lizzi\, Marco Massai\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

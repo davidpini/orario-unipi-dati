@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sicurezza di sistemi ict
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8929d1409e00198b23c8-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T080000Z
+DTEND:20270203T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e893dd1409e00198b23ce-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T130000Z
+DTEND:20270205T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a131bc8320014c67df7-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76e512b7600142b7d8e-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T130000Z
+DTEND:20270212T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a131bc8320014c67df9-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76e512b7600142b7d90-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a131bc8320014c67dfb-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76e512b7600142b7d92-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67dfd-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76e512b7600142b7d94-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67dff-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76e512b7600142b7d96-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67e01-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee76f512b7600142b7d98-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67e03-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67e05-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee770512b7600142b7d9c-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a141bc8320014c67e07-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee770512b7600142b7d9e-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a151bc8320014c67e09-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee770512b7600142b7da0-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a151bc8320014c67e0b-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee771512b7600142b7da2-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a151bc8320014c67e0d-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee771512b7600142b7da4-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8a151bc8320014c67e0f-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0ee771512b7600142b7da6-563aa-sicurezza-di-sistemi-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Sicurezza di sistemi ict
+LOCATION:Fib E
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

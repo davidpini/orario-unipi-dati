@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Letteratura italiana
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21264e23129400b5e19bb6-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T091500Z
+DTEND:20270216T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266ab4062f01310e85bf-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T091500Z
+DTEND:20270223T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266ab4062f01310e85c1-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266bb4062f01310e85c3-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266bb4062f01310e85c5-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266bb4062f01310e85c7-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T123000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266cb4062f01310e85cb-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T113000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266db4062f01310e85cf-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T113000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266db4062f01310e85d1-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T113000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266db4062f01310e85d3-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T113000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21266db4062f01310e85d5-1215l-letteratura-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T113000Z
+SUMMARY:Letteratura italiana
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Chiara Tognarelli\, Ida Campeggiani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

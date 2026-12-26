@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ecologia sperimentale e biodiversità di coste rocciose
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c78e14f760014811da4-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11363c7ab030001997404f-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b2ba700000b05b47af-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad6287fec0014b668ad-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b2ba700000b05b47b1-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad6287fec0014b668af-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b2ba700000b05b47b3-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad7287fec0014b668b1-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b2ba700000b05b47b5-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad7287fec0014b668b3-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b3ba700000b05b47b7-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad7287fec0014b668b5-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b3ba700000b05b47bb-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad7287fec0014b668bb-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b3ba700000b05b47bd-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad8287fec0014b668bd-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b3ba700000b05b47bf-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad8287fec0014b668bf-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b3ba700000b05b47c1-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ad8287fec0014b668c1-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b4ba700000b05b47c3-408ee-ecologia-sperimentale-e-biodiversita-di-
+ coste-rocciose@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Ecologia sperimentale e biodiversità di coste rocciose
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Lisandro Benedetti Cecchi\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

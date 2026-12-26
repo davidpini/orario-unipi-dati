@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica tecnica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fcf1f6810c30014ea8dc7-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T164500Z
+DTEND:20270301T181500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd24223129400b5e1748a-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4220f71d00c30fa549-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T164500Z
+DTEND:20270308T181500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2596810c30014ea8ed6-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4220f71d00c30fa54b-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T164500Z
+DTEND:20270315T181500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd2596810c30014ea8ed8-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4220f71d00c30fa54d-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T164500Z
+DTEND:20270322T181500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25a6810c30014ea8eda-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25a6810c30014ea8edc-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa54f-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T154500Z
+DTEND:20270405T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25a6810c30014ea8ede-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa551-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T154500Z
+DTEND:20270412T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25b6810c30014ea8ee0-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa553-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T154500Z
+DTEND:20270419T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25b6810c30014ea8ee2-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa555-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T154500Z
+DTEND:20270426T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25b6810c30014ea8ee4-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa557-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T154500Z
+DTEND:20270503T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd25c6810c30014ea8ee6-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcf4320f71d00c30fa559-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T154500Z
+DTEND:20270510T171500Z
+SUMMARY:Fisica tecnica
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Anna Driutti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

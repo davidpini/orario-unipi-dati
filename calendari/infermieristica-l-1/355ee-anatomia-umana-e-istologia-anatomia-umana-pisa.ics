@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia umana e istologia - anatomia umana (Pisa)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a73298b11ef0b00197b63f4-355ee-anatomia-umana-e-istologia-anatomia-uman
+ a-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T165000Z
+DTEND:20270107T183000Z
+SUMMARY:Anatomia umana e istologia - anatomia umana
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a73298b11ef0b00197b63f6-355ee-anatomia-umana-e-istologia-anatomia-uman
+ a-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T151000Z
+DTEND:20270113T165000Z
+SUMMARY:Anatomia umana e istologia - anatomia umana
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732a371d1e660014fb46c6-355ee-anatomia-umana-e-istologia-anatomia-uman
+ a-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T151000Z
+SUMMARY:Anatomia umana e istologia - anatomia umana
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a73298b11ef0b00197b63f2-355ee-anatomia-umana-e-istologia-anatomia-uman
+ a-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T151000Z
+SUMMARY:Anatomia umana e istologia - anatomia umana
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

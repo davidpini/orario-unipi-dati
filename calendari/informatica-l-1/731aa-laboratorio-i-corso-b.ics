@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio I (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed999adb67902337153f6-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e3732e-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec2b2ff38f7012d8709b5-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T150000Z
+DTEND:20270202T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec348b9218401f00677e6-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T100000Z
+DTEND:20270205T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed999adb67902337153f8-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T150000Z
+DTEND:20270209T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e37330-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T100000Z
+DTEND:20270212T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed999adb67902337153fa-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e37332-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed999adb67902337153fc-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e37334-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed999adb67902337153fe-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e37336-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed999adb6790233715400-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e37338-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99aadb6790233715402-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5a60e46e0249e3733a-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99aadb6790233715404-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5b60e46e0249e3733e-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99aadb6790233715409-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5b60e46e0249e37340-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99badb679023371540b-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5b60e46e0249e37342-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99badb679023371540d-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5c60e46e0249e37344-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed99badb679023371540f-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c5c60e46e0249e37346-731aa-laboratorio-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Barbara Guidi\, Fabio Gadducci\, Domenico Tortorella\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Italiano per il diritto
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1140b16810c30014e9d224-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250298d79700931fea96-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250298d79700931fea98-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250298d79700931fea9a-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250298d79700931fea9c-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250398d79700931fea9e-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250498d79700931feaa2-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250498d79700931feaa4-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250498d79700931feaa6-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250598d79700931feaa8-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250598d79700931feaaa-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250598d79700931feaac-1515z-italiano-per-il-diritto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Italiano per il diritto
+LOCATION:Sap I
+DESCRIPTION:Docenti: David Cerri\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

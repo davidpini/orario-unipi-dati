@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Audiologia protesica\, foniatria e riabilitazione chirurgica d
+ ella voce - riabilitazione chirurgica della voce\, semeiotica foniatrica e
+  approccio foniatrico al paziente transgender
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b06f76282466d01b4ec28af-380ff-audiologia-protesica-foniatria-e-riabili
+ tazione-chirurgica-della-voce-riabilitazione-chirurgica-della-voce-semeiot
+ ica-foniatrica-e-approccio-foniatrico-al-paziente-transgender@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T100000Z
+SUMMARY:Audiologia protesica\, foniatria e riabilitazione chirurgica della 
+ voce - riabilitazione chirurgica della voce\, semeiotica foniatrica e appr
+ occio foniatrico al paziente transgender
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Andrea Nacci\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06f75ab06e9c0141b3e25c-380ff-audiologia-protesica-foniatria-e-riabili
+ tazione-chirurgica-della-voce-riabilitazione-chirurgica-della-voce-semeiot
+ ica-foniatrica-e-approccio-foniatrico-al-paziente-transgender@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Audiologia protesica\, foniatria e riabilitazione chirurgica della 
+ voce - riabilitazione chirurgica della voce\, semeiotica foniatrica e appr
+ occio foniatrico al paziente transgender
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Andrea Nacci\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Assistive technologies
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e94cbfe9fb7007eeb5079-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T150000Z
+DTEND:20270217T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e949c0a46e8007ef72636-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d6cd218f001955e520-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T150000Z
+DTEND:20270224T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ed739e1f00a12afc4d-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d6cd218f001955e522-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ed739e1f00a12afc4f-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d6cd218f001955e524-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ed739e1f00a12afc51-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d6cd218f001955e526-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ed739e1f00a12afc53-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d6cd218f001955e528-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T170000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ed739e1f00a12afc55-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d7cd218f001955e52a-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc57-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d7cd218f001955e52c-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc59-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d7cd218f001955e52e-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc5b-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d7cd218f001955e530-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc5d-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d8cd218f001955e532-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc5f-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81d8cd218f001955e534-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T160000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac0ee739e1f00a12afc61-0011a-assistive-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Assistive technologies
+LOCATION:Fib C
+DESCRIPTION:Docenti: Susanna Pelagatti\, Barbara Leporini\, Marco Righi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

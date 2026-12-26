@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Regolazione dei mercati - analisi giuridica dell'economia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc6f4f53a1600aba242c1-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T111500Z
+DTEND:20270218T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc6ea8cef0600d21e8a7e-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21524520f71d00c30fe55f-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T111500Z
+DTEND:20270219T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2762173b430014c6b76e-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T111500Z
+DTEND:20270225T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276a173b430014c6b7bf-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b68eca33e0019b9855f-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T111500Z
+DTEND:20270226T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2762173b430014c6b770-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T111500Z
+DTEND:20270304T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276a173b430014c6b7c1-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b68eca33e0019b98561-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T111500Z
+DTEND:20270305T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2762173b430014c6b772-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T111500Z
+DTEND:20270311T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276b173b430014c6b7c3-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b69eca33e0019b98563-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T111500Z
+DTEND:20270312T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2762173b430014c6b774-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T111500Z
+DTEND:20270318T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276b173b430014c6b7c5-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b69eca33e0019b98565-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T111500Z
+DTEND:20270319T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2763173b430014c6b776-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T111500Z
+DTEND:20270325T124500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276b173b430014c6b7c7-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2763173b430014c6b778-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T101500Z
+DTEND:20270401T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276b173b430014c6b7c9-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6beca33e0019b98569-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T101500Z
+DTEND:20270402T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2763173b430014c6b77a-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T101500Z
+DTEND:20270408T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276c173b430014c6b7cb-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6beca33e0019b9856b-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T101500Z
+DTEND:20270409T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2763173b430014c6b77c-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T101500Z
+DTEND:20270415T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276c173b430014c6b7cd-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6beca33e0019b9856d-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T101500Z
+DTEND:20270416T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2764173b430014c6b77e-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T101500Z
+DTEND:20270422T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276c173b430014c6b7d0-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6ceca33e0019b9856f-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T101500Z
+DTEND:20270423T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2764173b430014c6b780-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T101500Z
+DTEND:20270429T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276d173b430014c6b7d2-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6ceca33e0019b98571-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T101500Z
+DTEND:20270430T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2764173b430014c6b782-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T101500Z
+DTEND:20270506T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276d173b430014c6b7d4-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6ceca33e0019b98573-382nn-regolazione-dei-mercati-analisi-giuridic
+ a-dell-economia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T101500Z
+DTEND:20270507T114500Z
+SUMMARY:Regolazione dei mercati - analisi giuridica dell'economia
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Donato Vese\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

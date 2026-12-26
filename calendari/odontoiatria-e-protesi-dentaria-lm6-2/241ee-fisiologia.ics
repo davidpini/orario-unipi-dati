@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a5f36314a2373001967df99-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T091000Z
+DTEND:20270107T114000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Enrica Laura Santarcangelo\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3937ef049400141befa5-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f36e1dd7e160019f9c89c-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Cecilia Steinwurzel\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac767c85456e500195c2744-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T100000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f373def049400141beef0-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T162500Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Cecilia Steinwurzel\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f366dfb8de4001499652d-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T091000Z
+DTEND:20270114T114000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Enrica Laura Santarcangelo\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f394624ca5f001945fe8a-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f374fe2cf4500144cf3d3-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Cecilia Steinwurzel\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac767d2ec113100148a84b8-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T100000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3768e2cf4500144cf3dd-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Cecilia Steinwurzel\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f36857a23630019e3592d-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T091000Z
+DTEND:20270121T114000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Enrica Laura Santarcangelo\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3971dd7e160019f9c967-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T160000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac767d8d0c312008ddd8830-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3ac3e2cf4500144cf53f-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T091000Z
+DTEND:20270127T114000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Enrica Laura Santarcangelo\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a5f3977dd7e160019f9c969-241ee-fisiologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T133000Z
+DTEND:20270129T165000Z
+SUMMARY:Fisiologia
+LOCATION:San Zeno Aula A
+DESCRIPTION:Docenti: Roberta Bianco\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

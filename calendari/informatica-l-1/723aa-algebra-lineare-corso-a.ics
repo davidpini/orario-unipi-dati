@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algebra lineare (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aff0ba260e46e0249e3730b-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T150000Z
+DTEND:20270125T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0be74899b002084d971e-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T100000Z
+DTEND:20270127T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebfc7b06e9c0141b343d0-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec2e4ff38f7012d8709ba-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T100000Z
+DTEND:20270203T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b14a1cab10212c3c8ff-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T150000Z
+DTEND:20270208T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6d24dddc0253b4b37d-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T100000Z
+DTEND:20270210T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b14a1cab10212c3c901-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6d24dddc0253b4b37f-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b14a1cab10212c3c903-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6d24dddc0253b4b381-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b15a1cab10212c3c905-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6d24dddc0253b4b383-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b15a1cab10212c3c907-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b385-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b15a1cab10212c3c909-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b387-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b15a1cab10212c3c90b-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b389-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b38b-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b16a1cab10212c3c90d-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b38d-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b16a1cab10212c3c90f-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b38f-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b16a1cab10212c3c911-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b391-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b16a1cab10212c3c913-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0b6e24dddc0253b4b393-723aa-algebra-lineare-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

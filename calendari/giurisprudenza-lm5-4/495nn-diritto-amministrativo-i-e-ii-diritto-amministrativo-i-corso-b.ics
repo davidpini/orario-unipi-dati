@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto amministrativo I e II - diritto amministrativo I (Cors
+ o B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bca3f23129400b5e14125-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b52917-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b52919-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b5291b-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b5291d-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b5291f-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b52921-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b52923-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b52925-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b52927-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b52929-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f284feef0019b5292b-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Luisa Azzena\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

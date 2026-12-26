@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fundamental interactions laboratory / laboratorio di interazio
+ ni fondamentali - modulo B
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae824637b23013c99fbac-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc342307e44401e56e2951-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83a3831680137c1a051-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc34399163c801abc22562-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83a3831680137c1a053-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343a9163c801abc22564-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83a3831680137c1a056-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343b9163c801abc22566-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83b3831680137c1a059-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343b9163c801abc2256a-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83b3831680137c1a05b-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T173000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343c9163c801abc2256c-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T113000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343c9163c801abc2256e-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83c3831680137c1a05f-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343d9163c801abc22570-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83c3831680137c1a061-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343d9163c801abc22572-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83d3831680137c1a063-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343e9163c801abc22574-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83d3831680137c1a065-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343e9163c801abc22576-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83d3831680137c1a067-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc343f9163c801abc22578-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T103000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae83e3831680137c1a069-413bb-fundamental-interactions-laboratory-labo
+ ratorio-di-interazioni-fondamentali-modulo-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T163000Z
+SUMMARY:Fundamental interactions laboratory / laboratorio di interazioni fo
+ ndamentali - modulo B
+LOCATION:Fis Lab IV 1
+DESCRIPTION:Docenti: Edoardo Bossini\, Giovanni Gallucci\, Paolo Francavill
+ a\, Jacopo Pinzino\, Gianluca Lamanna\, Eugenio Paoloni\, Federico Lazzari
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

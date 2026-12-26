@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio integrato di gestione dei percorsi assistenziali c
+ omplessi e sanità digitale nelle cure primarie
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ae8a9d3e3aa7d0014d55af8-0084f-laboratorio-integrato-di-gestione-dei-pe
+ rcorsi-assistenziali-complessi-e-sanita-digitale-nelle-cure-primarie@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T151000Z
+SUMMARY:Laboratorio integrato di gestione dei percorsi assistenziali comple
+ ssi e sanità digitale nelle cure primarie (Laboratorio)
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae8abade3aa7d0014d55b5d-0084f-laboratorio-integrato-di-gestione-dei-pe
+ rcorsi-assistenziali-complessi-e-sanita-digitale-nelle-cure-primarie@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T100000Z
+DTEND:20270114T123000Z
+SUMMARY:Laboratorio integrato di gestione dei percorsi assistenziali comple
+ ssi e sanità digitale nelle cure primarie (Laboratorio)
+LOCATION:PN 5
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae8acc7e3aa7d0014d55b87-0084f-laboratorio-integrato-di-gestione-dei-pe
+ rcorsi-assistenziali-complessi-e-sanita-digitale-nelle-cure-primarie@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T183000Z
+SUMMARY:Laboratorio integrato di gestione dei percorsi assistenziali comple
+ ssi e sanità digitale nelle cure primarie (Laboratorio)
+LOCATION:Fib D4
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

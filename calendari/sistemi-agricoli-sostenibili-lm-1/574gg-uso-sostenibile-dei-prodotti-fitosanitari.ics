@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uso sostenibile dei prodotti fitosanitari
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22892b45a46e00e5785505-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fd545a46e00e57855f1-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22901a6810c30014eaed54-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897dd17f8a00ad97339a-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fec45a46e00e57855f4-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229045b4062f01310eb9d0-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897dd17f8a00ad97339c-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fec45a46e00e57855f6-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229045b4062f01310eb9d2-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897dd17f8a00ad97339e-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fec45a46e00e57855f8-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T090000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229046b4062f01310eb9d4-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897dd17f8a00ad9733a0-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fed45a46e00e57855fa-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T080000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229046b4062f01310eb9d6-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897ed17f8a00ad9733a2-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fed45a46e00e57855fc-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229046b4062f01310eb9d8-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897ed17f8a00ad9733a6-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fed45a46e00e5785600-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T080000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229046b4062f01310eb9dc-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897ed17f8a00ad9733a8-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fed45a46e00e5785602-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T080000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229047b4062f01310eb9de-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897fd17f8a00ad9733aa-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228fee45a46e00e5785604-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T080000Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229047b4062f01310eb9e0-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22897fd17f8a00ad9733ac-574gg-uso-sostenibile-dei-prodotti-fitosanitar
+ i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Uso sostenibile dei prodotti fitosanitari
+LOCATION:Agr Magna
+DESCRIPTION:Docenti: Cristina Nali\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

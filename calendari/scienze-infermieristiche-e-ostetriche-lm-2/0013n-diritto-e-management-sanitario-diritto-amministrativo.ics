@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto e management sanitario - diritto amministrativo
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aec52631d60330014ae5cd9-0013n-diritto-e-management-sanitario-diritto-a
+ mministrativo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T091000Z
+DTEND:20270114T123000Z
+SUMMARY:Diritto e management sanitario - diritto amministrativo
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Valentina Giomi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aeb1b58d10435001a03a12a-0013n-diritto-e-management-sanitario-diritto-a
+ mministrativo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T165000Z
+DTEND:20270114T183000Z
+SUMMARY:Diritto e management sanitario - diritto amministrativo
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Valentina Giomi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aeb1af5ad5f960014df4322-0013n-diritto-e-management-sanitario-diritto-a
+ mministrativo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T151000Z
+DTEND:20270115T174000Z
+SUMMARY:Diritto e management sanitario - diritto amministrativo
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Valentina Giomi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aeb1b06d10435001a03a110-0013n-diritto-e-management-sanitario-diritto-a
+ mministrativo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T151000Z
+DTEND:20270121T174000Z
+SUMMARY:Diritto e management sanitario - diritto amministrativo
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Valentina Giomi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

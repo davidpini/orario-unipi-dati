@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio I (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed9edc5781001da2cd4df-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cb9759ec9020f58c033-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec2a8ff38f7012d8709b2-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T150000Z
+DTEND:20270202T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec33d60e46e0249e361a1-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T100000Z
+DTEND:20270205T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9edc5781001da2cd4e1-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T150000Z
+DTEND:20270209T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cb9759ec9020f58c035-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T100000Z
+DTEND:20270212T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4e3-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cba759ec9020f58c038-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4e5-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cba759ec9020f58c03a-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4e7-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cba759ec9020f58c03c-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4e9-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cba759ec9020f58c03e-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4eb-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbb759ec9020f58c040-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9eec5781001da2cd4ed-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbd759ec9020f58c046-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9f0c5781001da2cd4f3-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbd759ec9020f58c048-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9f1c5781001da2cd4f5-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbd759ec9020f58c04a-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9f1c5781001da2cd4f7-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbd759ec9020f58c04c-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9f1c5781001da2cd4f9-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0cbe759ec9020f58c04e-731aa-laboratorio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Alessio Malizia\, Giulia Punzi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e immunologia (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69bda635993b0019f552ff-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T091000Z
+DTEND:20270107T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bdbb79dcd70019b09f51-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T100000Z
+DTEND:20270112T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bda635993b0019f55301-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T091000Z
+DTEND:20270114T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bdbb79dcd70019b09f53-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T100000Z
+DTEND:20270119T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bda635993b0019f55303-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T091000Z
+DTEND:20270121T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bdbb79dcd70019b09f55-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T100000Z
+DTEND:20270126T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69bda735993b0019f55305-0014f-patologia-generale-e-immunologia-l-z@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T091000Z
+DTEND:20270128T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 8
+DESCRIPTION:Docenti: Laura Gragnani\, Gabriella Cavallini\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto privato I (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1026d9c4f5d30014ad53ad-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112f92512b7600142bb305-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb53e739e1f00a12b09bb-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28cd9c84feef0019b50278-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e7ac089b0019c52601-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b0ac089b0019c52773-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980a7-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e1eca33e0019b981da-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e7ac089b0019c52603-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b0ac089b0019c52775-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980a9-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e1eca33e0019b981dc-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e7ac089b0019c52605-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b0ac089b0019c52777-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980ab-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e1eca33e0019b981de-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c52607-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b0ac089b0019c52779-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980ad-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e2eca33e0019b981e0-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c52609-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b1ac089b0019c5277b-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980af-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e2eca33e0019b981e2-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c6eca33e0019b980b1-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e2eca33e0019b981e4-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c5260b-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b2ac089b0019c52780-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c7eca33e0019b980b3-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e2eca33e0019b981e6-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c5260d-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b2ac089b0019c52783-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c7eca33e0019b980b5-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e2eca33e0019b981e8-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c5260f-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b2ac089b0019c52785-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c7eca33e0019b980b7-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e3eca33e0019b981ea-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c52611-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b2ac089b0019c52787-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c7eca33e0019b980b9-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e3eca33e0019b981ec-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e8ac089b0019c52613-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b3ac089b0019c52789-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c7eca33e0019b980bb-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e3eca33e0019b981ee-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e9ac089b0019c52615-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b3ac089b0019c5278b-455nn-diritto-privato-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,264 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cicli di seminari in biodiversità\, ecologia\, evoluzione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112866f893620019def636-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T163000Z
+DTEND:20270215T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1134176810c30014e9cef6-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cfba700000b05b48ef-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T163000Z
+DTEND:20270222T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b31287fec0014b66c5a-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d0ba700000b05b48f1-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T163000Z
+DTEND:20270301T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b31287fec0014b66c5c-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d0ba700000b05b48f3-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T163000Z
+DTEND:20270308T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b31287fec0014b66c5e-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d0ba700000b05b48f5-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T163000Z
+DTEND:20270315T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b31287fec0014b66c60-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d0ba700000b05b48f7-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T163000Z
+DTEND:20270322T183000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b32287fec0014b66c62-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d1ba700000b05b48fb-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T153000Z
+DTEND:20270412T173000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b32287fec0014b66c68-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d1ba700000b05b48fd-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T153000Z
+DTEND:20270419T173000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b32287fec0014b66c6a-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d1ba700000b05b48ff-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T153000Z
+DTEND:20270426T173000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b33287fec0014b66c6c-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d1ba700000b05b4901-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T153000Z
+DTEND:20270503T173000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b33287fec0014b66c6e-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76d1ba700000b05b4903-309ee-cicli-di-seminari-in-biodiversita-ecolog
+ ia-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T153000Z
+DTEND:20270510T173000Z
+SUMMARY:Cicli di seminari in biodiversità\, ecologia\, evoluzione (Seminar
+ io)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

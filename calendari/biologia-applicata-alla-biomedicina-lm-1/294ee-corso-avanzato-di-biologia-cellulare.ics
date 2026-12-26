@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corso avanzato di biologia cellulare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1130a244071c0019aabe8a-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1137492881d80019b7243e-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab5739e1f00a12ae0da-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba4ca72f60014cc3b78-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab6739e1f00a12ae0dc-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba5ca72f60014cc3b7a-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab6739e1f00a12ae0de-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba5ca72f60014cc3b7c-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab6739e1f00a12ae0e0-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba5ca72f60014cc3b7e-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab6739e1f00a12ae0e2-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab7739e1f00a12ae0e8-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba6ca72f60014cc3b86-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab7739e1f00a12ae0ea-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba6ca72f60014cc3b88-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab7739e1f00a12ae0ec-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba6ca72f60014cc3b8a-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab7739e1f00a12ae0ee-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba6ca72f60014cc3b8c-294ee-corso-avanzato-di-biologia-cellulare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Corso avanzato di biologia cellulare
+LOCATION:SR C1
+DESCRIPTION:Docenti: Michela Ori\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

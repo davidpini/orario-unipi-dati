@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia generale - genetica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11272be14f760014811c85-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113384280fb1001923b1ef-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764aba700000b05b43b6-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae5287fec0014b6694e-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764bba700000b05b43b8-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae5287fec0014b66950-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764bba700000b05b43ba-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae5287fec0014b66952-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764bba700000b05b43bc-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae5287fec0014b66954-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764bba700000b05b43be-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae5287fec0014b66956-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764bba700000b05b43c2-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae6287fec0014b6695c-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764cba700000b05b43c4-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae6287fec0014b6695e-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764cba700000b05b43c6-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae6287fec0014b66960-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764cba700000b05b43c8-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae6287fec0014b66962-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a764cba700000b05b43ca-311ee-biologia-generale-genetica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Biologia generale - genetica
+LOCATION:SR A
+DESCRIPTION:Docenti: Stefano Landi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

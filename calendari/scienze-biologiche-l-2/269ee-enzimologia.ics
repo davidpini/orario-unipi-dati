@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Enzimologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1132a2e8445400146fd287-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113529ca72f60014cbc7b7-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add75-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af7287fec0014b66a08-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add77-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af7287fec0014b66a0a-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add79-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af7287fec0014b66a0c-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add7b-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af7287fec0014b66a0e-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add7d-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af8287fec0014b66a10-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add83-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af8287fec0014b66a16-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a82739e1f00a12add85-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af8287fec0014b66a18-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a83739e1f00a12add87-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af9287fec0014b66a1a-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a83739e1f00a12add89-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Enzimologia
+LOCATION:Nob C
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af9287fec0014b66a1c-269ee-enzimologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Enzimologia
+LOCATION:SR G1
+DESCRIPTION:Docenti: Antonella Del Corso\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,386 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Giustizia costituzionale italiana e sovranazionale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b215be6d17f8a00ad971296-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b215bb2d17f8a00ad971291-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b215b8a9584a2014fb620e6-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257898d79700931fed5c-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b52932-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cb0a6da60089a787c8-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257898d79700931fed5e-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b52934-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cb0a6da60089a787ca-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257998d79700931fed60-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b52936-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cb0a6da60089a787cc-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257998d79700931fed62-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b52938-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cc0a6da60089a787ce-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257998d79700931fed64-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b5293a-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b5293c-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cc0a6da60089a787d2-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257b98d79700931fed68-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b5293e-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cc0a6da60089a787d4-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257b98d79700931fed6a-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f384feef0019b52940-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cc0a6da60089a787d6-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257b98d79700931fed6c-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f484feef0019b52942-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cc0a6da60089a787d8-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257b98d79700931fed6e-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f484feef0019b52944-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257c98d79700931fed70-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f484feef0019b52946-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cd0a6da60089a787dc-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Sap III
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257c98d79700931fed72-0004n-giustizia-costituzionale-italiana-e-sovr
+ anazionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Giustizia costituzionale italiana e sovranazionale
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Elena Malfatti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto e religione (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b215c7920f71d00c30fe6fb-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcb688cef0600d21e8b7a-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T111500Z
+DTEND:20270218T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2158bd5866c600e55e335f-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T111500Z
+DTEND:20270219T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c598d79700931fef71-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a62-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T111500Z
+DTEND:20270225T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dc0a6da60089a788bb-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T111500Z
+DTEND:20270226T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c598d79700931fef73-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a64-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T111500Z
+DTEND:20270304T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dc0a6da60089a788bd-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T111500Z
+DTEND:20270305T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c598d79700931fef75-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a66-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T111500Z
+DTEND:20270311T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dc0a6da60089a788bf-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T111500Z
+DTEND:20270312T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c598d79700931fef77-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a68-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T111500Z
+DTEND:20270318T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dc0a6da60089a788c1-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T111500Z
+DTEND:20270319T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c598d79700931fef79-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T180000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a6a-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T111500Z
+DTEND:20270325T124500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a6c-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T101500Z
+DTEND:20270401T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788c5-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T101500Z
+DTEND:20270402T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c798d79700931fef87-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T153000Z
+DTEND:20270406T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a6e-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T101500Z
+DTEND:20270408T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788c7-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T101500Z
+DTEND:20270409T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c798d79700931fef8b-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270984feef0019b52a70-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T101500Z
+DTEND:20270415T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788c9-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T101500Z
+DTEND:20270416T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c898d79700931fef8e-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270a84feef0019b52a72-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T101500Z
+DTEND:20270422T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788cb-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T101500Z
+DTEND:20270423T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c898d79700931fef92-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270a84feef0019b52a74-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T101500Z
+DTEND:20270429T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788cd-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T101500Z
+DTEND:20270430T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c898d79700931fef96-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270a84feef0019b52a76-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T101500Z
+DTEND:20270506T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27dd0a6da60089a788cf-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T101500Z
+DTEND:20270507T114500Z
+SUMMARY:Diritto e religione
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c898d79700931fef9a-368nn-diritto-e-religione-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T170000Z
+SUMMARY:Diritto e religione
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Luigi Mariano Guzzo\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

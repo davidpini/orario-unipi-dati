@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Programmazione e algoritmica (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed9b760e46e0249e367b5-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T100000Z
+DTEND:20270126T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda71c5781001da2cd555-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T080000Z
+DTEND:20270127T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c7f82466d01b4eb9545-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T080000Z
+DTEND:20270129T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebae782466d01b4eb82fa-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T100000Z
+DTEND:20270202T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb04759ec9020f58a324-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T080000Z
+DTEND:20270203T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb42adb6790233714b2d-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T080000Z
+DTEND:20270205T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367b7-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T100000Z
+DTEND:20270209T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda71c5781001da2cd557-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c7f82466d01b4eb9547-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T080000Z
+DTEND:20270212T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367b9-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda71c5781001da2cd559-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8082466d01b4eb9549-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367bb-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda71c5781001da2cd55b-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8082466d01b4eb954c-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367bd-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda71c5781001da2cd55d-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8082466d01b4eb954e-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367bf-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda72c5781001da2cd561-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8082466d01b4eb9550-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367c1-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda72c5781001da2cd566-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8082466d01b4eb9552-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b860e46e0249e367c3-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda72c5781001da2cd56a-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda72c5781001da2cd56d-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8282466d01b4eb9556-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b960e46e0249e367c7-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda72c5781001da2cd56f-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8282466d01b4eb9558-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b960e46e0249e367c9-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda73c5781001da2cd571-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8282466d01b4eb955a-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9b960e46e0249e367cb-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda73c5781001da2cd573-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8282466d01b4eb955c-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed9ba60e46e0249e367cd-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda73c5781001da2cd575-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c8382466d01b4eb955e-735aa-programmazione-e-algoritmica-corso-c@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Corrado Priami\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

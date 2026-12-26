@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalla raccolta dati alla pubblicazione scientifica nell’ambi
+ to delle scienze motorie - sperimentazioni cliniche: aspetti normativi e o
+ rganizzativi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a901a600eebc9001473bcfb-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Chiara Baldini\, Eleni Rempelou\, Michela Franchini\n\
+ nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e71-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Michela Franchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e6f-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T100000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Chiara Baldini\, Eleni Rempelou\, Michela Franchini\n\
+ nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e73-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Chiara Baldini\, Eleni Rempelou\, Michela Franchini\n\
+ nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e75-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Michela Franchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e77-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Chiara Baldini\, Eleni Rempelou\, Michela Franchini\n\
+ nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a81b94f060019f60e79-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Chiara Baldini\, Eleni Rempelou\, Michela Franchini\n\
+ nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a82b94f060019f60e7b-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Michela Franchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a901a164e2ddc0034ff2102-0030m-dalla-raccolta-dati-alla-pubblicazione-s
+ cientifica-nell-ambito-delle-scienze-motorie-sperimentazioni-cliniche-aspe
+ tti-normativi-e-organizzativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T114000Z
+SUMMARY:Dalla raccolta dati alla pubblicazione scientifica nell’ambito de
+ lle scienze motorie - sperimentazioni cliniche: aspetti normativi e organi
+ zzativi
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Chiara Baldini\, Michela Franchini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

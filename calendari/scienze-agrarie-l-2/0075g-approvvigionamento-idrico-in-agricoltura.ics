@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Approvvigionamento idrico in agricoltura
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fd32020f71d00c30fa72f-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T131500Z
+DTEND:20270303T144500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd349de12d700f068a5d2-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T131500Z
+DTEND:20270310T144500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd349de12d700f068a5d4-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T131500Z
+DTEND:20270317T144500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5d6-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T131500Z
+DTEND:20270324T144500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5d8-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T121500Z
+DTEND:20270331T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5da-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T121500Z
+DTEND:20270407T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5dc-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T121500Z
+DTEND:20270414T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5de-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T121500Z
+DTEND:20270421T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34ade12d700f068a5e0-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T121500Z
+DTEND:20270428T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd34bde12d700f068a5e2-0075g-approvvigionamento-idrico-in-agricoltura
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T121500Z
+DTEND:20270505T134500Z
+SUMMARY:Approvvigionamento idrico in agricoltura
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giovanni Rallo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

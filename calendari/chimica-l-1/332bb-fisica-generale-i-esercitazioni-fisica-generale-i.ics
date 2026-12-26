@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica generale I + esercitazioni - fisica generale I
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e980c0a46e8007ef72747-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T083000Z
+DTEND:20270108T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e96ebe1a7e90019bcaad0-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T093000Z
+DTEND:20270113T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9831359775001957c7ee-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T083000Z
+DTEND:20270115T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9708359775001957c765-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T093000Z
+DTEND:20270120T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9831359775001957c7f0-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T083000Z
+DTEND:20270122T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9709359775001957c767-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T093000Z
+DTEND:20270127T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9831359775001957c7f2-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T083000Z
+DTEND:20270129T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970b359775001957c76b-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T093000Z
+DTEND:20270203T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9832359775001957c7f4-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T083000Z
+DTEND:20270205T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9832359775001957c7f6-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T083000Z
+DTEND:20270212T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970c359775001957c770-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b126abb7ab0300019975924-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T083000Z
+DTEND:20270219T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970c359775001957c772-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9832359775001957c800-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T083000Z
+DTEND:20270226T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970c359775001957c774-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9832359775001957c806-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T083000Z
+DTEND:20270305T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c776-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9833359775001957c80a-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T083000Z
+DTEND:20270312T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c778-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9833359775001957c80c-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T083000Z
+DTEND:20270319T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c77a-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9833359775001957c80e-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T083000Z
+DTEND:20270326T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c77c-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9833359775001957c810-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T073000Z
+DTEND:20270402T093000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c77e-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9834359775001957c812-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T073000Z
+DTEND:20270409T093000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e970d359775001957c780-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I (Esercitazion
+ e)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Daniele Barducci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e9834359775001957c814-332bb-fisica-generale-i-esercitazioni-fisica-g
+ enerale-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T073000Z
+DTEND:20270416T093000Z
+SUMMARY:Fisica generale I + esercitazioni - fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

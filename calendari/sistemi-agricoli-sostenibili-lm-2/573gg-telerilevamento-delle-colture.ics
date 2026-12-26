@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Telerilevamento delle colture
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22a6ae45a46e00e5785b84-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8b420f71d00c31010e3-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T164500Z
+DTEND:20270301T181500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6ded17f8a00ad9739e5-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010e9-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T164500Z
+DTEND:20270308T181500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6ded17f8a00ad9739e7-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010eb-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T164500Z
+DTEND:20270315T181500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6dfd17f8a00ad9739e9-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010ed-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T164500Z
+DTEND:20270322T181500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6dfd17f8a00ad9739eb-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010ef-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T154500Z
+DTEND:20270405T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6dfd17f8a00ad9739ed-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010f1-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T154500Z
+DTEND:20270412T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6dfd17f8a00ad9739ef-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e720f71d00c31010f3-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T154500Z
+DTEND:20270419T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6dfd17f8a00ad9739f1-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e820f71d00c31010f5-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T154500Z
+DTEND:20270426T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6e0d17f8a00ad9739f3-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e820f71d00c31010f7-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T154500Z
+DTEND:20270503T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a6e0d17f8a00ad9739f5-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8e820f71d00c31010f9-573gg-telerilevamento-delle-colture@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T154500Z
+DTEND:20270510T171500Z
+SUMMARY:Telerilevamento delle colture
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Giovanni Caruso\, Nicola Silvestri\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

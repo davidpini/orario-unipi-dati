@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Teorie e processi dell'evoluzione - teorie dei processi dell'e
+ voluzione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d4de14f760014811f20-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1130ae512b7600142bb342-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79eaca72f60014cc3394-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a76739e1f00a12adcc7-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79eaca72f60014cc3396-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a76739e1f00a12adcc9-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79eaca72f60014cc3398-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a76739e1f00a12adccb-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79eaca72f60014cc339a-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a76739e1f00a12adccd-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79eaca72f60014cc339c-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a76739e1f00a12adccf-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ebca72f60014cc33a2-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a77739e1f00a12adcd5-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ebca72f60014cc33a4-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a77739e1f00a12adcd7-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ebca72f60014cc33a6-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a77739e1f00a12adcd9-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ebca72f60014cc33a8-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a77739e1f00a12adcdb-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ecca72f60014cc33aa-484ee-teorie-e-processi-dell-evoluzione-teorie
+ -dei-processi-dell-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Teorie e processi dell'evoluzione - teorie dei processi dell'evoluz
+ ione
+LOCATION:SR D
+DESCRIPTION:Docenti: Sergio Tofanelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

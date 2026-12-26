@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Istituzioni di diritto dell'unione europea e della cooperazion
+ e giudiziaria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113fd5e8445400146fd8c0-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbeac20f71d00c30f7532-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252098d79700931feba7-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26618ebf2200881cba27-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252098d79700931feba9-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26628ebf2200881cba2c-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252098d79700931febab-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26628ebf2200881cba31-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252098d79700931febad-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26628ebf2200881cba36-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252098d79700931febaf-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26628ebf2200881cba3a-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26628ebf2200881cba3c-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252298d79700931febb3-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26638ebf2200881cba3e-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252298d79700931febb5-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26638ebf2200881cba40-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252298d79700931febb7-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26638ebf2200881cba42-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252398d79700931febb9-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26638ebf2200881cba44-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252398d79700931febbb-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26638ebf2200881cba46-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252398d79700931febbd-546nn-istituzioni-di-diritto-dell-unione-europ
+ ea-e-della-cooperazione-giudiziaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Istituzioni di diritto dell'unione europea e della cooperazione giu
+ diziaria
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiologia molecolare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c05f566b50041503ead-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1132b8b48fa20019b00a0a-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76acba700000b05b4775-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae019-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76acba700000b05b4777-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae01b-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76adba700000b05b4779-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae01d-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76adba700000b05b477b-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae01f-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76adba700000b05b477d-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae021-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76adba700000b05b4781-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aab739e1f00a12ae027-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76aeba700000b05b4783-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aac739e1f00a12ae029-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76aeba700000b05b4785-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aac739e1f00a12ae02d-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76aeba700000b05b4787-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aac739e1f00a12ae02f-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76aeba700000b05b4789-051ff-microbiologia-molecolare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Microbiologia molecolare
+LOCATION:Nob B
+DESCRIPTION:Docenti: Mariagrazia Di Luca\, Emilia Ghelardi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tutorato matematica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc1d76810c30014ea616f-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T163000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2fd6810c30014ea61aa-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T164500Z
+DTEND:20270302T181500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef8b-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T163000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33320f71d00c30f767d-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T164500Z
+DTEND:20270309T181500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef8d-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T163000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33320f71d00c30f767f-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T164500Z
+DTEND:20270316T181500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef8f-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T163000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33420f71d00c30f7681-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T164500Z
+DTEND:20270323T181500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef91-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T140000Z
+DTEND:20270330T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f7683-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T154500Z
+DTEND:20270330T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef93-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f7685-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T154500Z
+DTEND:20270406T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2ce413cea004d53ef95-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f7687-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T154500Z
+DTEND:20270413T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2cf413cea004d53ef97-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f7689-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T154500Z
+DTEND:20270420T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2cf413cea004d53ef99-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f768b-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T154500Z
+DTEND:20270427T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2cf413cea004d53ef9b-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f768d-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T154500Z
+DTEND:20270504T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc2cf413cea004d53ef9d-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T153000Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc33520f71d00c30f768f-tutorato-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T154500Z
+DTEND:20270511T171500Z
+SUMMARY:Tutorato matematica
+LOCATION:Agr 1
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

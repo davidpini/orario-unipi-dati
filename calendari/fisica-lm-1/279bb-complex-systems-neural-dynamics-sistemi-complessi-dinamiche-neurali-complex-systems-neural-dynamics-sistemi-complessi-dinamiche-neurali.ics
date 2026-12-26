@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Complex systems - neural dynamics / sistemi complessi - dinami
+ che neurali - complex systems - neural dynamics/ sistemi complessi - dinam
+ iche neurali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae1f53831680137c19ea6-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea66bff38f7012d870075-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20682466d01b4eb246e-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68a82466d01b4eb7c18-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20682466d01b4eb2470-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68a82466d01b4eb7c1a-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20782466d01b4eb2472-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68a82466d01b4eb7c1c-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20782466d01b4eb2474-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68b82466d01b4eb7c1e-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20782466d01b4eb2476-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68b82466d01b4eb7c20-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T163000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68b82466d01b4eb7c22-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20982466d01b4eb247b-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68b82466d01b4eb7c24-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20982466d01b4eb247d-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68c82466d01b4eb7c26-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20982466d01b4eb247f-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68c82466d01b4eb7c28-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20982466d01b4eb2481-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68c82466d01b4eb7c2a-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20982466d01b4eb2483-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea68c82466d01b4eb7c2e-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae20a82466d01b4eb2485-279bb-complex-systems-neural-dynamics-sistemi-
+ complessi-dinamiche-neurali-complex-systems-neural-dynamics-sistemi-comple
+ ssi-dinamiche-neurali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T153000Z
+SUMMARY:Complex systems - neural dynamics / sistemi complessi - dinamiche n
+ eurali - complex systems - neural dynamics/ sistemi complessi - dinamiche 
+ neurali
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alberto Mazzoni\, Enrico Cataldo\, Simona Olmi\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+END:VCALENDAR

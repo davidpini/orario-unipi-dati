@@ -1,0 +1,311 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio 3
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b20df8eb4062f01310e735c-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8410b06e9c0141b32797-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9c6810c30014eaa19b-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd842ac5e97801ef7b34c6-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9c6810c30014eaa19d-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd842bc5e97801ef7b34c8-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9d6810c30014eaa19f-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd842bc5e97801ef7b34ca-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9d6810c30014eaa1a1-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd842bc5e97801ef7b34cc-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9e6810c30014eaa1a3-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd842dc5e97801ef7b34d1-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9e6810c30014eaa1a5-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8432c5e97801ef7b34d3-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9f6810c30014eaa1a7-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8432c5e97801ef7b34d6-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20df9f6810c30014eaa1a9-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8433c5e97801ef7b34d8-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20dfa06810c30014eaa1ab-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8433c5e97801ef7b34da-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20dfa06810c30014eaa1ad-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd8433c5e97801ef7b34dc-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20dfa16810c30014eaa1af-034bb-laboratorio-3@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Laboratorio 3 (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Chiara Roda\, Giorgio Carelli\, Massimo Minuti\, Andre
+ a Carlo Marini\, Donato Nicolo'\, Alessandra Toncelli\, Alberto Gennai\, G
+ iancarlo Sportelli\, Fabio Morsani\, Luigi Calligaris\, Marco Francesconi\
+ n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i camb
+ i apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

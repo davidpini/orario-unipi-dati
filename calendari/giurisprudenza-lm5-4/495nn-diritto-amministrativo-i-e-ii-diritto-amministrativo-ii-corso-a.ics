@@ -1,0 +1,398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto amministrativo I e II - diritto amministrativo II (Cor
+ so A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113293ca72f60014cbc6e1-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bca1c413cea004d53f14d-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21581b23129400b5e1b178-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256b98d79700931fed0b-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b528fc-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78792-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256c98d79700931fed0d-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b528fe-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c80a6da60089a78794-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256c98d79700931fed0f-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b52900-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c80a6da60089a78796-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256c98d79700931fed11-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b52902-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c80a6da60089a78798-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256c98d79700931fed13-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b52904-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b52906-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c80a6da60089a7879c-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256e98d79700931fed17-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b52908-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c90a6da60089a7879e-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256e98d79700931fed19-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b5290a-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c90a6da60089a787a0-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256e98d79700931fed1b-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f084feef0019b5290c-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c90a6da60089a787a2-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256e98d79700931fed1d-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b5290e-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c90a6da60089a787a4-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T064500Z
+DTEND:20270430T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256f98d79700931fed1f-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f184feef0019b52910-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c90a6da60089a787a6-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256f98d79700931fed21-495nn-diritto-amministrativo-i-e-ii-diritto-am
+ ministrativo-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Diritto amministrativo I e II - diritto amministrativo II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

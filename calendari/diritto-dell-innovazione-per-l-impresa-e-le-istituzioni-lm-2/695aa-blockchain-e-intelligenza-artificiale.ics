@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blockchain e intelligenza artificiale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c200d2d84001987ed55-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112c37e14f760014811d99-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T163000Z
+DTEND:20270215T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb889cd218f001955fe0e-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2333173b430014c6b5ea-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2339173b430014c6b635-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T163000Z
+DTEND:20270222T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26498ebf2200881cb92c-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2333173b430014c6b5ec-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2339173b430014c6b637-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T163000Z
+DTEND:20270301T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26498ebf2200881cb92e-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2333173b430014c6b5ee-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2339173b430014c6b639-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T163000Z
+DTEND:20270308T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26498ebf2200881cb930-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2333173b430014c6b5f0-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233a173b430014c6b63b-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T163000Z
+DTEND:20270315T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26498ebf2200881cb932-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2333173b430014c6b5f2-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233a173b430014c6b63d-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T163000Z
+DTEND:20270322T180000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb934-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb936-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5f4-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233a173b430014c6b63f-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T153000Z
+DTEND:20270405T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb938-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5f6-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233a173b430014c6b641-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T153000Z
+DTEND:20270412T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb93a-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5f8-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233a173b430014c6b643-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T153000Z
+DTEND:20270419T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb93c-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5fa-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233b173b430014c6b645-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T153000Z
+DTEND:20270426T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264a8ebf2200881cb93e-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5fc-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233b173b430014c6b647-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T153000Z
+DTEND:20270503T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264b8ebf2200881cb940-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2334173b430014c6b5fe-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a233b173b430014c6b649-695aa-blockchain-e-intelligenza-artificiale@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T153000Z
+DTEND:20270510T170000Z
+SUMMARY:Blockchain e intelligenza artificiale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Damiano Di Francesco Maesa\, Francesco Giannini\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+END:VCALENDAR

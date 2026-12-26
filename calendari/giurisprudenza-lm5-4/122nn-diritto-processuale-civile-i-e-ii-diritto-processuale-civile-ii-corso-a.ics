@@ -1,0 +1,398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto processuale civile I e II - diritto processuale civile
+  II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11332f7ab0300019973f5b-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcb1823129400b5e14151-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2159196810c30014eacef2-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a698d79700931fee94-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52ae9-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ea0a6da60089a78942-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a698d79700931fee96-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52aeb-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ea0a6da60089a78944-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a698d79700931fee98-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52aed-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27eb0a6da60089a78946-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a798d79700931fee9a-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52aef-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27eb0a6da60089a78948-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a798d79700931fee9c-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52af1-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52af3-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27eb0a6da60089a7894c-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a998d79700931feea2-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52af5-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27eb0a6da60089a7894e-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a998d79700931feea4-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271284feef0019b52af7-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78950-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a998d79700931feea6-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52af9-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78952-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a998d79700931feea8-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52afb-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78954-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25aa98d79700931feeaa-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52afd-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78956-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25aa98d79700931feeac-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Michele Andrea Comastri\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Enologia I
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1be6e6413cea004d53fd0f-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T144500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7418cef0600d21e945e-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T163000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be51a6810c30014ea6de5-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T104500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7088cef0600d21e9441-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T144500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be75f5866c600e55dd03a-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T163000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be53ade12d700f06881ba-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T104500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7088cef0600d21e9443-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T144500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be75f5866c600e55dd03c-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T163000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be53ade12d700f06881bc-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7098cef0600d21e9449-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T134500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be75f5866c600e55dd042-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T153000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be53bde12d700f06881c2-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T081500Z
+DTEND:20270409T094500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7098cef0600d21e944f-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T134500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7605866c600e55dd048-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T153000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be53bde12d700f06881c8-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T094500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be70a8cef0600d21e9451-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T134500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be7605866c600e55dd04a-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T153000Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be53cde12d700f06881ca-0049g-enologia-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Enologia I
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Chiara Sanmartin\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

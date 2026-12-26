@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica organica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc48623129400b5e13dc8-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc53a413cea004d53f024-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5a9413cea004d53f02d-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc4cd739e1f00a12b10e0-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc556f53a1600aba24184-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d323129400b5e13eaa-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc4ce739e1f00a12b10e2-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc556f53a1600aba24186-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d323129400b5e13eac-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d323129400b5e13eb2-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d423129400b5e13eb8-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d423129400b5e13eba-0048c-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Chimica organica
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

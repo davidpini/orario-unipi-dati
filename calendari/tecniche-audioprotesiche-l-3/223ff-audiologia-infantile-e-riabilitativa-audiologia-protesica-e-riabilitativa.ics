@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Audiologia infantile e riabilitativa - audiologia protesica e 
+ riabilitativa
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a706fb74211110014234436-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T123000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0f0b73d4e20092594f76-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T151000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0ef5c7e7bf0028d7c226-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T123000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0f160dcb60008e2f1fee-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T151000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aedba9a41b184007db9446c-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T123000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aedbaa0c03fd500197ead5a-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-protesica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T151000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia protesica e riabi
+ litativa
+LOCATION:Cis 3_1
+DESCRIPTION:Docenti: Marco Cociglio\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

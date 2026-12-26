@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduction to quantum computing
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04181b82466d01b4ebc700-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T100000Z
+DTEND:20270218T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04182d82466d01b4ebc708-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3688cef0600d21e7ab3-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T100000Z
+DTEND:20270225T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec67cd218f001956159f-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3698cef0600d21e7ab5-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T100000Z
+DTEND:20270304T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec68cd218f00195615a1-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3698cef0600d21e7ab7-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T100000Z
+DTEND:20270311T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec68cd218f00195615a3-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36b8cef0600d21e7ab9-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T100000Z
+DTEND:20270318T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec68cd218f00195615a5-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36b8cef0600d21e7abb-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T100000Z
+DTEND:20270325T120000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36b8cef0600d21e7abd-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6acd218f00195615a9-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36c8cef0600d21e7abf-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6acd218f00195615ab-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36c8cef0600d21e7ac1-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6acd218f00195615ad-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36c8cef0600d21e7ac3-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6bcd218f00195615af-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36c8cef0600d21e7ac5-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T090000Z
+DTEND:20270429T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6bcd218f00195615b1-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac36c8cef0600d21e7ac7-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T090000Z
+DTEND:20270506T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec6bcd218f00195615b3-756aa-introduction-to-quantum-computing@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T090000Z
+DTEND:20270507T110000Z
+SUMMARY:Introduction to quantum computing
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Gianna Maria Del Corso\, Anna Bernasconi\, Alessandro 
+ Poggiali\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

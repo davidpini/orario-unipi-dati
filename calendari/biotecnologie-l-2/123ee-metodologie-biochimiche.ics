@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologie biochimiche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112adc512b7600142bb1ef-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11375e6810c30014e9cfe3-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a2ba700000b05b4701-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b84ca72f60014cc39c5-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a2ba700000b05b4703-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b84ca72f60014cc39c7-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a2ba700000b05b4705-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b84ca72f60014cc39c9-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a2ba700000b05b4707-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b84ca72f60014cc39cb-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a3ba700000b05b4709-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a3ba700000b05b470d-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b85ca72f60014cc39d3-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a3ba700000b05b470f-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b85ca72f60014cc39d5-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a3ba700000b05b4711-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b85ca72f60014cc39d7-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a3ba700000b05b4713-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b86ca72f60014cc39d9-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a4ba700000b05b4715-123ee-metodologie-biochimiche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Metodologie biochimiche
+LOCATION:SR D
+DESCRIPTION:Docenti: Mario Cappiello\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

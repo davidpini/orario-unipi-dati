@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meccanismi di comunicazione cellulare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11361e2881d80019b723c9-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b51287fec0014b66d76-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b51287fec0014b66d78-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b51287fec0014b66d7a-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b51287fec0014b66d7c-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b52287fec0014b66d7e-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b52287fec0014b66d84-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b52287fec0014b66d86-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b52287fec0014b66d88-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b53287fec0014b66d8a-538ee-meccanismi-di-comunicazione-cellulare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Meccanismi di comunicazione cellulare
+LOCATION:Nob C
+DESCRIPTION:Docenti: Elisabetta Ferraro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

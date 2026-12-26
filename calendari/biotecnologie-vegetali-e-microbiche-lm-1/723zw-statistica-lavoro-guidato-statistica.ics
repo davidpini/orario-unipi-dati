@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Statistica (lavoro guidato) - statistica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0d48e1e1a7e90019bc88ec-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T181500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3b3-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T181500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3b5-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T181500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3b7-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T131500Z
+DTEND:20270325T181500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3b9-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T121500Z
+DTEND:20270401T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3bb-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4903359775001957a3bd-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T121500Z
+DTEND:20270415T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4904359775001957a3bf-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T121500Z
+DTEND:20270422T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4904359775001957a3c1-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d4904359775001957a3c3-723zw-statistica-lavoro-guidato-statistica@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T171500Z
+SUMMARY:Statistica (lavoro guidato) - statistica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

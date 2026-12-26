@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Green computing
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed074759ec9020f58aa23-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T100000Z
+DTEND:20270203T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed004b9218401f0067bd8-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T080000Z
+DTEND:20270205T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1713b06e9c0141b35ca1-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T100000Z
+DTEND:20270210T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a6f759ec9020f58c244-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T080000Z
+DTEND:20270212T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1713b06e9c0141b35ca3-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a6f759ec9020f58c246-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1713b06e9c0141b35ca5-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a70759ec9020f58c248-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35ca7-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a70759ec9020f58c24a-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35ca9-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a70759ec9020f58c24c-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35cab-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a70759ec9020f58c24e-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35cad-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35caf-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a72759ec9020f58c252-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1714b06e9c0141b35cb1-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a72759ec9020f58c254-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1715b06e9c0141b35cb3-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a72759ec9020f58c256-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1715b06e9c0141b35cb5-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a73759ec9020f58c258-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1715b06e9c0141b35cb7-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a73759ec9020f58c25a-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1715b06e9c0141b35cb9-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a73759ec9020f58c25c-792aa-green-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T070000Z
+DTEND:20270507T090000Z
+SUMMARY:Green computing
+LOCATION:Fib C
+DESCRIPTION:Docenti: Stefano Forti\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

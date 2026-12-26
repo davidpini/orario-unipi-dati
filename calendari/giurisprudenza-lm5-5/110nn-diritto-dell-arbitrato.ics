@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto dell'arbitrato
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1029aec4f5d30014ad5404-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1138ea7ab03000199740e5-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb1e76810c30014ea5ad0-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23caeca33e0019b97e6c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259198d79700931fee0a-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2699eca33e0019b98288-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cbeca33e0019b97e6e-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259198d79700931fee0c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2699eca33e0019b9828a-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cbeca33e0019b97e70-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259198d79700931fee0e-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2699eca33e0019b9828c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cbeca33e0019b97e72-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259298d79700931fee10-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2699eca33e0019b9828e-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cbeca33e0019b97e74-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259298d79700931fee12-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269aeca33e0019b98290-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269aeca33e0019b98292-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cceca33e0019b97e76-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259498d79700931fee16-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269aeca33e0019b98294-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cceca33e0019b97e78-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259498d79700931fee18-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269aeca33e0019b98296-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cceca33e0019b97e7a-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259498d79700931fee1a-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269beca33e0019b98298-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cceca33e0019b97e7c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259598d79700931fee1c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269beca33e0019b9829a-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cdeca33e0019b97e7e-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259598d79700931fee1e-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269beca33e0019b9829c-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23cdeca33e0019b97e80-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259598d79700931fee20-110nn-diritto-dell-arbitrato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto dell'arbitrato
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Maria Angela Zumpano\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tirocinio II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22a84e20f71d00c31010de-1696z-tirocinio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T131500Z
+DTEND:20270215T163000Z
+SUMMARY:Tirocinio II (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Lucia Mannucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8bdb4062f01310ec046-1696z-tirocinio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T163000Z
+SUMMARY:Tirocinio II (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Lucia Mannucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a8dd9584a2014fb647e7-1696z-tirocinio-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T153000Z
+SUMMARY:Tirocinio II (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Lucia Mannucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

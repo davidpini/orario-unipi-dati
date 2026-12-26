@@ -1,0 +1,561 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica generale e fondamenti di inorganica + laboratorio
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11353ab48fa20019b00ad7-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T093000Z
+DTEND:20270107T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15387c735b00dbda60e2-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15868adb1800fcbb91db-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15868adb1800fcbb91dd-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135857ab0300019974003-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T093000Z
+DTEND:20270119T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15868adb1800fcbb91df-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15868adb1800fcbb91e1-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135857ab0300019974005-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T093000Z
+DTEND:20270121T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15868adb1800fcbb91e3-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135857ab0300019974007-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T093000Z
+DTEND:20270126T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15878adb1800fcbb91e5-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15878adb1800fcbb91e7-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135857ab0300019974009-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T093000Z
+DTEND:20270128T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15878adb1800fcbb91e9-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135857ab030001997400b-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T093000Z
+DTEND:20270202T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15878adb1800fcbb91eb-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T133000Z
+DTEND:20270202T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15878adb1800fcbb91ed-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T133000Z
+DTEND:20270203T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135867ab030001997400d-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T093000Z
+DTEND:20270204T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91ef-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T133000Z
+DTEND:20270204T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91f1-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T133000Z
+DTEND:20270209T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135867ab030001997400f-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T093000Z
+DTEND:20270210T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91f3-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T133000Z
+DTEND:20270210T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135867ab0300019974011-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T093000Z
+DTEND:20270211T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91f5-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T133000Z
+DTEND:20270211T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135867ab0300019974013-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91f7-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15888adb1800fcbb91f9-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T133000Z
+DTEND:20270217T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135867ab0300019974015-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15898adb1800fcbb91fb-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135877ab0300019974017-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15898adb1800fcbb91fd-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15898adb1800fcbb91ff-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T133000Z
+DTEND:20270224T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135877ab0300019974019-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aac15898adb1800fcbb9201-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T173000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio (Laborato
+ rio)
+LOCATION:Chimica - Laboratorio 125
+DESCRIPTION:Docenti: Damiano Cirri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135877ab030001997401b-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135877ab030001997401d-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135877ab030001997401f-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135887ab0300019974021-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135887ab0300019974023-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135887ab0300019974025-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135887ab0300019974027-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135887ab0300019974029-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135897ab030001997402b-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T083000Z
+DTEND:20270330T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135897ab030001997402d-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135897ab030001997402f-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135897ab0300019974033-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135897ab0300019974035-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11358a7ab0300019974037-0043c-chimica-generale-e-fondamenti-di-inorgan
+ ica-laboratorio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Chimica generale e fondamenti di inorganica + laboratorio
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandro Pratesi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

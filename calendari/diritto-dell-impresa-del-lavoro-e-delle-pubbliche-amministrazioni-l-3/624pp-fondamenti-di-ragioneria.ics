@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di ragioneria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1029c99959c90019fcba55-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113a5d280fb1001923b6f5-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb206739e1f00a12b0740-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d5eca33e0019b97ed0-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a198d79700931fee79-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a8eca33e0019b982f4-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d5eca33e0019b97ed2-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a298d79700931fee7b-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a8eca33e0019b982f6-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d5eca33e0019b97ed4-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a298d79700931fee7d-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a8eca33e0019b982f8-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d6eca33e0019b97ed6-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a298d79700931fee7f-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a8eca33e0019b982fa-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d6eca33e0019b97ed8-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a298d79700931fee81-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a9eca33e0019b982fc-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a9eca33e0019b982fe-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d6eca33e0019b97eda-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a498d79700931fee85-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a9eca33e0019b98300-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d6eca33e0019b97edc-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a498d79700931fee87-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a9eca33e0019b98302-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d6eca33e0019b97ede-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a598d79700931fee89-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aaeca33e0019b98304-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d7eca33e0019b97ee0-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a598d79700931fee8b-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aaeca33e0019b98306-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d7eca33e0019b97ee2-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a598d79700931fee8d-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26aaeca33e0019b98308-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d7eca33e0019b97ee4-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a598d79700931fee8f-624pp-fondamenti-di-ragioneria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Fondamenti di ragioneria
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Andrea Gambuzza\, Michele Guidi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

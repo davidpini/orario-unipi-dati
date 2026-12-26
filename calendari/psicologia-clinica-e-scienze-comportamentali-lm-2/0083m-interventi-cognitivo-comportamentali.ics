@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Interventi cognitivo-comportamentali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a98109803caae0014e6143c-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abfb2e2cd72b40035732220-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Bianca Rita Berti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4c96efbfe8b9004b3b5b49-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T160000Z
+DTEND:20270112T183000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Carmen Berrocal Montiel\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4c96d8bfe8b9004b3b5b45-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Carmen Berrocal Montiel\n\nOrario non ufficiale\, aggi
+ ornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9810b1123a6100190f5958-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T160000Z
+DTEND:20270115T183000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23b24b9584a2014fb6596d-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T160000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Bianca Rita Berti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9810ccd9a30b001993f1fc-0083m-interventi-cognitivo-comportamentali@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T160000Z
+DTEND:20270122T183000Z
+SUMMARY:Interventi cognitivo-comportamentali
+LOCATION:PN 1
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

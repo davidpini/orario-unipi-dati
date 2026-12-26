@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotechnology applied to sense physiology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112b816a38870014b42a6a-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1134f42881d80019b72128-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a7ba700000b05b473b-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b16287fec0014b66b40-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a7ba700000b05b473d-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b16287fec0014b66b42-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a7ba700000b05b473f-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b16287fec0014b66b44-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a7ba700000b05b4741-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b16287fec0014b66b46-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a7ba700000b05b4743-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b16287fec0014b66b48-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a8ba700000b05b4747-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b17287fec0014b66b4e-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a8ba700000b05b4749-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b17287fec0014b66b50-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a8ba700000b05b474b-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b17287fec0014b66b52-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a8ba700000b05b474d-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b17287fec0014b66b54-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a8ba700000b05b474f-547ee-biotechnology-applied-to-sense-physiolog
+ y@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Biotechnology applied to sense physiology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Jose' Fernando Maya-Vetencourt\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

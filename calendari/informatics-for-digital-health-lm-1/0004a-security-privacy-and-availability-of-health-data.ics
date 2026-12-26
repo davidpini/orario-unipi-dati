@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security\, privacy and availability of health data
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e96851bc8320014c68167-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6b9b84feef0019b54255-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e969d1bc8320014c68172-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3b739e1f00a12ae2de-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be6173b430014c6ca07-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc8287fec0014b66e64-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3b739e1f00a12ae2e0-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be6173b430014c6ca09-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc9287fec0014b66e66-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2e2-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be6173b430014c6ca0b-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc9287fec0014b66e68-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2e4-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be7173b430014c6ca0e-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc9287fec0014b66e6a-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2e6-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be7173b430014c6ca10-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc9287fec0014b66e6c-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2e8-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be7173b430014c6ca12-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcb287fec0014b66e70-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2ea-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be7173b430014c6ca14-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcb287fec0014b66e72-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2ec-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be8173b430014c6ca16-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcc287fec0014b66e74-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2ee-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be8173b430014c6ca18-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcc287fec0014b66e76-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c739e1f00a12ae2f0-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be8173b430014c6ca1a-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcc287fec0014b66e78-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3d739e1f00a12ae2f2-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T140000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a6be8173b430014c6ca1c-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bcc287fec0014b66e7a-0004a-security-privacy-and-availability-of-hea
+ lth-data@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T160000Z
+SUMMARY:Security\, privacy and availability of health data
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Fabrizio Enrico Erminio Baiardi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiopatologia generale e patologia clinica - fisiopatologia g
+ enerale (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b225be023129400b5e1c3c0-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T093000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 3
+DESCRIPTION:Docenti: Alessandro Corti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Obiettivi\, difficoltà e metodi dell'educazione matematica pr
+ imaria e pre-primaria - laboratorio di obiettivi\, difficoltà e metodi de
+ ll'educazione matematica primaria e pre-primaria (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b229a059584a2014fb6424c-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria-laboratorio-di-obiettivi-difficol
+ ta-e-metodi-dell-educazione-matematica-primaria-e-pre-primaria-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T153000Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria - laboratorio di obiettivi\, difficoltà e metodi dell'ed
+ ucazione matematica primaria e pre-primaria (Laboratorio)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Giulia Lisarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229a519584a2014fb64254-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria-laboratorio-di-obiettivi-difficol
+ ta-e-metodi-dell-educazione-matematica-primaria-e-pre-primaria-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T153000Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria - laboratorio di obiettivi\, difficoltà e metodi dell'ed
+ ucazione matematica primaria e pre-primaria (Laboratorio)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Giulia Lisarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229b0c9584a2014fb6436e-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria-laboratorio-di-obiettivi-difficol
+ ta-e-metodi-dell-educazione-matematica-primaria-e-pre-primaria-corso-a@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T153000Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria - laboratorio di obiettivi\, difficoltà e metodi dell'ed
+ ucazione matematica primaria e pre-primaria (Laboratorio)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Giulia Lisarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

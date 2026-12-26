@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Riabilitazione orale e scienze tecniche mediche applicate - sc
+ ienze e tecniche mediche applicate alle protesi e alla gnotologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6accbfd00dcb60008e2ef3d8-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T100000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:PN 5
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acddbc6206c9f007cf3c16f-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T160000Z
+DTEND:20270114T183000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acddb732612ac0019ae142c-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T160000Z
+DTEND:20270119T183000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc09a2ade260028f0aade-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T160000Z
+DTEND:20270121T183000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a965ad5f960014df9eee-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acddac0b98f74003c09ff73-218ff-riabilitazione-orale-e-scienze-tecniche-
+ mediche-applicate-scienze-e-tecniche-mediche-applicate-alle-protesi-e-alla
+ -gnotologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T183000Z
+SUMMARY:Riabilitazione orale e scienze tecniche mediche applicate - scienze
+  e tecniche mediche applicate alle protesi e alla gnotologia
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Marco Miceli\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia e conservazione dei grandi vertebrati marini
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112ef7e14f760014811f87-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11332cca72f60014cbc6f5-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a26ca72f60014cc36c8-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a85739e1f00a12addb0-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a26ca72f60014cc36ca-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a85739e1f00a12addb2-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a26ca72f60014cc36cc-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a85739e1f00a12addb4-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a26ca72f60014cc36ce-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a85739e1f00a12addb6-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36d0-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a85739e1f00a12addb8-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36d6-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a86739e1f00a12addbe-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36d8-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a86739e1f00a12addc0-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36da-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a86739e1f00a12addc2-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36dc-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a86739e1f00a12addc4-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a27ca72f60014cc36de-498ee-biologia-e-conservazione-dei-grandi-vert
+ ebrati-marini@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Biologia e conservazione dei grandi vertebrati marini
+LOCATION:Nob B
+DESCRIPTION:Docenti: Paolo Casale\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

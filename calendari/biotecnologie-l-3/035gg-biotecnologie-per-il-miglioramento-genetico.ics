@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotecnologie per il miglioramento genetico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112b01512b7600142bb1fa-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1130ea512b7600142bb350-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113738280fb1001923b50e-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7682ba700000b05b45bd-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8e739e1f00a12ade44-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b82ca72f60014cc39a6-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7682ba700000b05b45bf-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8e739e1f00a12ade46-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b82ca72f60014cc39a8-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7682ba700000b05b45c1-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8e739e1f00a12ade48-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b82ca72f60014cc39aa-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7682ba700000b05b45c3-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8e739e1f00a12ade4a-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b82ca72f60014cc39ac-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7683ba700000b05b45c5-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8e739e1f00a12ade4c-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7683ba700000b05b45c9-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8f739e1f00a12ade52-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b83ca72f60014cc39b4-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7683ba700000b05b45cb-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8f739e1f00a12ade54-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b83ca72f60014cc39b6-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7683ba700000b05b45cd-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8f739e1f00a12ade56-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b83ca72f60014cc39b8-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7683ba700000b05b45cf-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8f739e1f00a12ade58-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b83ca72f60014cc39ba-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR C1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7684ba700000b05b45d1-035gg-biotecnologie-per-il-miglioramento-genet
+ ico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Biotecnologie per il miglioramento genetico
+LOCATION:SR D1
+DESCRIPTION:Docenti: Andrea Cavallini\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

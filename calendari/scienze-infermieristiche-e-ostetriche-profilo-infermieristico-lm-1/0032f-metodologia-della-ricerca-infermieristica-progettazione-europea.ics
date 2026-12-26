@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologia della ricerca infermieristica - progettazione euro
+ pea
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a72f26155db4700199bf465-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T100000Z
+DTEND:20270108T123000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae2222067406701f9a83ee4-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T080000Z
+DTEND:20270115T103000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae224464a4a32023be818b2-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T100000Z
+DTEND:20270122T123000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab6378dc027cb009f0b254c-0032f-metodologia-della-ricerca-infermieristic
+ a-progettazione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T103000Z
+DTEND:20270128T130000Z
+SUMMARY:Metodologia della ricerca infermieristica - progettazione europea
+DESCRIPTION:Docenti: David Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

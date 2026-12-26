@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Storia dell'educazione e della scuola
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21231d9584a2014fb60b4c-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T091500Z
+DTEND:20270215T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2160ed5866c600e55e3564-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212451d17f8a00ad96fb70-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T091500Z
+DTEND:20270222T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610a5866c600e55e356b-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212452d17f8a00ad96fb72-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610a5866c600e55e356d-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212452d17f8a00ad96fb74-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610a5866c600e55e356f-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212452d17f8a00ad96fb76-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610a5866c600e55e3571-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212452d17f8a00ad96fb78-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610b5866c600e55e3575-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212452d17f8a00ad96fb7a-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610c5866c600e55e3579-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212453d17f8a00ad96fb7e-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610c5866c600e55e357b-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212453d17f8a00ad96fb80-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610c5866c600e55e357d-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212453d17f8a00ad96fb83-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21610c5866c600e55e357f-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib F
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212454d17f8a00ad96fb87-543mm-storia-dell-educazione-e-della-scuola@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Storia dell'educazione e della scuola
+LOCATION:Fib L
+DESCRIPTION:Docenti: Maurizio Parente\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

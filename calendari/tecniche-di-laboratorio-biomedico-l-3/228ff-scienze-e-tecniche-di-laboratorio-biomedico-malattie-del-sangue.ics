@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze e tecniche di laboratorio biomedico - malattie del san
+ gue
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab398ac3b56ea0019f7fb37-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-malattie-del-sangue@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T100000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - malattie del sangue
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Galimberti\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab3988120a9e9004b30cbe2-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-malattie-del-sangue@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - malattie del sangue
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Galimberti\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab39a8bd56fe6008b053732-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-malattie-del-sangue@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T100000Z
+DTEND:20270119T123000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - malattie del sangue
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Galimberti\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab398a44f1710005f1379c0-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-malattie-del-sangue@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T100000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - malattie del sangue
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Galimberti\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab399aa4f1710005f137a24-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-malattie-del-sangue@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T100000Z
+DTEND:20270128T123000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - malattie del sangue
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Galimberti\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

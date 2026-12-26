@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Modelli teorici del funzionamento psicologico - psicologia din
+ amica del funzionamento psichico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab23c8e42a29d0019bc5f1b-725mm-modelli-teorici-del-funzionamento-psicol
+ ogico-psicologia-dinamica-del-funzionamento-psichico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T151000Z
+DTEND:20270107T174000Z
+SUMMARY:Modelli teorici del funzionamento psicologico - psicologia dinamica
+  del funzionamento psichico
+LOCATION:PN 5
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab23cd381df470019b95f2f-725mm-modelli-teorici-del-funzionamento-psicol
+ ogico-psicologia-dinamica-del-funzionamento-psichico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T151000Z
+DTEND:20270112T180500Z
+SUMMARY:Modelli teorici del funzionamento psicologico - psicologia dinamica
+  del funzionamento psichico
+LOCATION:PN 5
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab23cb51bf2b1001967118a-725mm-modelli-teorici-del-funzionamento-psicol
+ ogico-psicologia-dinamica-del-funzionamento-psichico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T151000Z
+DTEND:20270114T180500Z
+SUMMARY:Modelli teorici del funzionamento psicologico - psicologia dinamica
+  del funzionamento psichico
+LOCATION:PN 5
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab23ceb81df470019b95f3e-725mm-modelli-teorici-del-funzionamento-psicol
+ ogico-psicologia-dinamica-del-funzionamento-psichico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Modelli teorici del funzionamento psicologico - psicologia dinamica
+  del funzionamento psichico
+LOCATION:PN 5
+DESCRIPTION:Docenti: Rebecca Ciacchini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

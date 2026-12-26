@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia e fisiologia del controllo motorio adattato e dell'ap
+ parato locomotore
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a672dd7831cd90034fa6f58-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T105000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae49241266f190019da7bf6-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T105000Z
+DTEND:20270108T123000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Enrica Laura Santarcangelo\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d87831cd90034fa6efa-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T091000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672dfd9e36710014cd4337-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T114000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Marco Gesi\, Gloria Lazzeri\, Enrica Laura Santarcange
+ lo\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d9b6c4315011a2d14eb-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T091000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Gloria Lazzeri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d9c6c4315011a2d14ed-000ee-anatomia-e-fisiologia-del-controllo-moto
+ rio-adattato-e-dell-apparato-locomotore@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T091000Z
+SUMMARY:Anatomia e fisiologia del controllo motorio adattato e dell'apparat
+ o locomotore
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Marco Gesi\, Gloria Lazzeri\, Enrica Laura Santarcange
+ lo\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

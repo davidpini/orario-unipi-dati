@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arboricoltura urbana
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b212d1b20f71d00c30fd84c-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21358e5866c600e55e267a-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T144500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135f69584a2014fb61629-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T163000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3e9584a2014fb61142-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26a8-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T144500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361ed5c31400c375bcaa-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T163000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb61144-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26aa-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T144500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361ed5c31400c375bcac-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T163000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb61146-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26ac-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T131500Z
+DTEND:20270325T144500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361ed5c31400c375bcae-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T163000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26ae-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T121500Z
+DTEND:20270401T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361ed5c31400c375bcb0-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb61148-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26b0-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361fd5c31400c375bcb2-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb6114a-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26b2-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T121500Z
+DTEND:20270415T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361fd5c31400c375bcb4-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb6114c-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a75866c600e55e26b4-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T121500Z
+DTEND:20270422T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361fd5c31400c375bcb6-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb6114e-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a85866c600e55e26b6-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21361fd5c31400c375bcb8-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d3f9584a2014fb61150-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2135a85866c600e55e26b8-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T134500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213620d5c31400c375bcba-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T153000Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d409584a2014fb61152-385gg-arboricoltura-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Arboricoltura urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

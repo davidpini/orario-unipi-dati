@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologia e didattica dell'attività motoria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b216722d17f8a00ad971545-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T091500Z
+DTEND:20270219T123000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216765b4062f01310e9bdb-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T091500Z
+DTEND:20270226T123000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216765b4062f01310e9bdd-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T123000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216766b4062f01310e9bdf-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T123000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216766b4062f01310e9be1-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T123000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216767b4062f01310e9be5-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T081500Z
+DTEND:20270402T113000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216768b4062f01310e9be9-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T081500Z
+DTEND:20270416T113000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216768b4062f01310e9beb-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T081500Z
+DTEND:20270423T113000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216768b4062f01310e9bed-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T113000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216768b4062f01310e9bef-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T113000Z
+SUMMARY:Metodologia e didattica dell'attività motoria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Cristiano Forti\, Ferdinando Franzoni\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

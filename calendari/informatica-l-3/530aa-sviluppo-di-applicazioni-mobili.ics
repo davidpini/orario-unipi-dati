@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sviluppo di applicazioni mobili
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed11fc5781001da2cd251-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T130000Z
+DTEND:20270202T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecfbaadb679023371515a-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T100000Z
+DTEND:20270205T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dbb06e9c0141b35ce6-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T130000Z
+DTEND:20270209T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a84b22a42021b00951a-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T100000Z
+DTEND:20270212T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dbb06e9c0141b35ce8-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a84b22a42021b00951c-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dbb06e9c0141b35cea-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a84b22a42021b00951e-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dbb06e9c0141b35cec-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a84b22a42021b009520-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dcb06e9c0141b35cee-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a85b22a42021b009522-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dcb06e9c0141b35cf0-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a85b22a42021b009525-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dcb06e9c0141b35cf2-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a86b22a42021b009529-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18deb06e9c0141b35cf6-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a86b22a42021b00952b-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18deb06e9c0141b35cf8-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a87b22a42021b00952d-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18deb06e9c0141b35cfa-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a87b22a42021b00952f-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18deb06e9c0141b35cfc-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a87b22a42021b009531-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18dfb06e9c0141b35cfe-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib E
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a87b22a42021b009533-530aa-sviluppo-di-applicazioni-mobili@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T090000Z
+DTEND:20270507T110000Z
+SUMMARY:Sviluppo di applicazioni mobili
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

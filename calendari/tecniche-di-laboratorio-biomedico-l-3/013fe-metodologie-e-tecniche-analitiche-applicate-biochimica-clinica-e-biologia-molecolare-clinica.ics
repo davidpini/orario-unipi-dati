@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologie e tecniche analitiche applicate - biochimica clini
+ ca e biologia molecolare clinica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab396b900dcde004a44a1ad-013fe-metodologie-e-tecniche-analitiche-applic
+ ate-biochimica-clinica-e-biologia-molecolare-clinica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T100000Z
+DTEND:20270107T123000Z
+SUMMARY:Metodologie e tecniche analitiche applicate - biochimica clinica e 
+ biologia molecolare clinica
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Sara Palumbo\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab39945708ea80014d5cafd-013fe-metodologie-e-tecniche-analitiche-applic
+ ate-biochimica-clinica-e-biologia-molecolare-clinica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Metodologie e tecniche analitiche applicate - biochimica clinica e 
+ biologia molecolare clinica
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Sara Palumbo\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab3985c9653f0005dfef25d-013fe-metodologie-e-tecniche-analitiche-applic
+ ate-biochimica-clinica-e-biologia-molecolare-clinica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T160000Z
+SUMMARY:Metodologie e tecniche analitiche applicate - biochimica clinica e 
+ biologia molecolare clinica
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Palumbo\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab39b766d6165006930204e-013fe-metodologie-e-tecniche-analitiche-applic
+ ate-biochimica-clinica-e-biologia-molecolare-clinica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T160000Z
+SUMMARY:Metodologie e tecniche analitiche applicate - biochimica clinica e 
+ biologia molecolare clinica
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Sara Palumbo\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab39989d56fe6008b053681-013fe-metodologie-e-tecniche-analitiche-applic
+ ate-biochimica-clinica-e-biologia-molecolare-clinica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Metodologie e tecniche analitiche applicate - biochimica clinica e 
+ biologia molecolare clinica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Sara Palumbo\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

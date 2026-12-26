@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fitogeografia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1132efb48fa20019b00a12-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135f1280fb1001923b4b1-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae039-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4e287fec0014b66d55-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae03b-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4e287fec0014b66d57-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae03d-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4e287fec0014b66d59-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae03f-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4e287fec0014b66d5b-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae041-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4e287fec0014b66d5d-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae047-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4f287fec0014b66d63-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aad739e1f00a12ae049-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b4f287fec0014b66d65-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aae739e1f00a12ae04b-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b50287fec0014b66d69-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aae739e1f00a12ae04d-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b50287fec0014b66d6b-105ee-fitogeografia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Fitogeografia
+LOCATION:Nob B
+DESCRIPTION:Docenti: Angelino Carta\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di basi di dati
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec900c5781001da2cd06a-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T080000Z
+DTEND:20270202T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec90f60e46e0249e3638f-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T130000Z
+DTEND:20270203T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188524dddc0253b4b695-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T080000Z
+DTEND:20270209T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177a82466d01b4eb97b9-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T130000Z
+DTEND:20270210T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b697-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177a82466d01b4eb97bb-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b699-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97bd-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b69b-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97bf-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b69d-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97c1-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b69f-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97c3-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188624dddc0253b4b6a1-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97c5-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T150000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97c7-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188724dddc0253b4b6a5-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177b82466d01b4eb97c9-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188724dddc0253b4b6a7-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177c82466d01b4eb97cb-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188724dddc0253b4b6a9-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177c82466d01b4eb97cd-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188724dddc0253b4b6ab-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177c82466d01b4eb97cf-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff188724dddc0253b4b6ad-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T070000Z
+DTEND:20270504T090000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff177c82466d01b4eb97d1-254aa-laboratorio-di-basi-di-dati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T140000Z
+SUMMARY:Laboratorio di basi di dati (Laboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Giovanna Rosone\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

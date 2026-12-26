@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto del lavoro (nella pubblica amministrazione)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb40023129400b5e1367d-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21589023129400b5e1b180-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T144500Z
+DTEND:20270219T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dfeca33e0019b981bf-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789b0-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T144500Z
+DTEND:20270226T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dfeca33e0019b981c1-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f10a6da60089a789b2-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T144500Z
+DTEND:20270305T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dfeca33e0019b981c3-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f20a6da60089a789b4-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T144500Z
+DTEND:20270312T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dfeca33e0019b981c5-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f20a6da60089a789b6-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T144500Z
+DTEND:20270319T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981c7-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981c9-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f20a6da60089a789ba-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T134500Z
+DTEND:20270402T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981cb-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f20a6da60089a789bc-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T134500Z
+DTEND:20270409T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981cd-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f20a6da60089a789be-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T134500Z
+DTEND:20270416T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981cf-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f30a6da60089a789c0-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T134500Z
+DTEND:20270423T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e0eca33e0019b981d1-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f30a6da60089a789c2-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T134500Z
+DTEND:20270430T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25e1eca33e0019b981d3-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27f30a6da60089a789c4-513nn-diritto-del-lavoro-nella-pubblica-ammini
+ strazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T134500Z
+DTEND:20270507T151500Z
+SUMMARY:Diritto del lavoro (nella pubblica amministrazione)
+LOCATION:Sap III
+DESCRIPTION:Docenti: Raffaele Galardi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

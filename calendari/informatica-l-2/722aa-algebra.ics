@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algebra
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afeccc682466d01b4eb87cc-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T100000Z
+DTEND:20270201T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecdb2b06e9c0141b3481b-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T080000Z
+DTEND:20270203T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1049a1cab10212c3ca42-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T100000Z
+DTEND:20270208T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172e82466d01b4eb9794-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1049a1cab10212c3ca44-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172e82466d01b4eb9796-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1049a1cab10212c3ca46-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb9798-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1049a1cab10212c3ca48-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb979a-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca4a-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb979c-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca4c-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb979e-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca4e-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb97a0-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb97a2-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca50-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff172f82466d01b4eb97a4-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca52-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff173082466d01b4eb97a6-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104aa1cab10212c3ca54-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff173082466d01b4eb97a8-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104ba1cab10212c3ca56-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff173082466d01b4eb97aa-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff104ba1cab10212c3ca58-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff173082466d01b4eb97ac-722aa-algebra@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Algebra
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Patrizio Frosini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

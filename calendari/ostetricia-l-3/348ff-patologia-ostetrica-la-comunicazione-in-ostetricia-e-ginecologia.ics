@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia ostetrica - la comunicazione in ostetricia e ginecol
+ ogia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a4278204b9d9400ead10807-348ff-patologia-ostetrica-la-comunicazione-in-
+ ostetricia-e-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T160000Z
+DTEND:20270107T174000Z
+SUMMARY:Patologia ostetrica - la comunicazione in ostetricia e ginecologia
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Monica Masoni\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9ed4f767a4ba00e0e6332b-348ff-patologia-ostetrica-la-comunicazione-in-
+ ostetricia-e-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T151000Z
+SUMMARY:Patologia ostetrica - la comunicazione in ostetricia e ginecologia
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Monica Masoni\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9facd755471d0014be72a5-348ff-patologia-ostetrica-la-comunicazione-in-
+ ostetricia-e-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T160000Z
+SUMMARY:Patologia ostetrica - la comunicazione in ostetricia e ginecologia
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Monica Masoni\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

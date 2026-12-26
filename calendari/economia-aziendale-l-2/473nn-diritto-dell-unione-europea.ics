@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto dell'unione europea
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1129aa6a38870014b42a21-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112b01e14f760014811d43-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113fa8f586280014c0002d-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbecb20f71d00c30f7536-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2318173b430014c6b4be-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2327173b430014c6b56d-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251498d79700931feb3a-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26508ebf2200881cb97d-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2318173b430014c6b4c0-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2327173b430014c6b56f-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251498d79700931feb3c-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26508ebf2200881cb97f-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2318173b430014c6b4c2-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2328173b430014c6b571-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251498d79700931feb3e-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26508ebf2200881cb981-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2318173b430014c6b4c4-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2328173b430014c6b573-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251498d79700931feb40-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb983-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2318173b430014c6b4c6-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2328173b430014c6b575-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251498d79700931feb42-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb985-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb987-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2319173b430014c6b4c8-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2328173b430014c6b577-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251698d79700931feb46-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb989-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2319173b430014c6b4ca-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2329173b430014c6b579-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251698d79700931feb48-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb98b-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2319173b430014c6b4cc-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2329173b430014c6b57b-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251698d79700931feb4a-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26518ebf2200881cb98d-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2319173b430014c6b4ce-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2329173b430014c6b57d-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251698d79700931feb4c-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26528ebf2200881cb98f-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2319173b430014c6b4d0-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2329173b430014c6b57f-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251798d79700931feb4e-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26528ebf2200881cb991-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231a173b430014c6b4d2-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232a173b430014c6b581-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251798d79700931feb50-473nn-diritto-dell-unione-europea@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Martines\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze e tecniche di laboratorio biomedico - tecniche diagnos
+ tiche di genetica medica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab3971ad39ea0005316d1d2-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-tecniche-diagnostiche-di-genetica-medica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - tecniche diagnostiche
+  di genetica medica
+LOCATION:CMed Sto
+DESCRIPTION:Docenti: Fabio Coppede'\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab39ab0d39ea0005316d2b1-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-tecniche-diagnostiche-di-genetica-medica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T100000Z
+DTEND:20270111T123000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - tecniche diagnostiche
+  di genetica medica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Fabio Coppede'\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab3987b9653f0005dfef269-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-tecniche-diagnostiche-di-genetica-medica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - tecniche diagnostiche
+  di genetica medica
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Fabio Coppede'\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab3992000dcde004a44a2aa-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-tecniche-diagnostiche-di-genetica-medica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T160000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - tecniche diagnostiche
+  di genetica medica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Fabio Coppede'\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab3998ed39ea0005316d26f-228ff-scienze-e-tecniche-di-laboratorio-biomed
+ ico-tecniche-diagnostiche-di-genetica-medica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T160000Z
+SUMMARY:Scienze e tecniche di laboratorio biomedico - tecniche diagnostiche
+  di genetica medica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Fabio Coppede'\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

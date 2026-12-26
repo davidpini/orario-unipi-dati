@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio e corso obbligatorio sui rischi professionali - co
+ rso obbligatorio su “rischi professionali e loro gestione in sicurezza s
+ ul lavoro alla luce del d.lgs 81/08 e S.M.I.
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab37a029653f0005dfee0fa-0058f-laboratorio-e-corso-obbligatorio-sui-ris
+ chi-professionali-corso-obbligatorio-su-rischi-professionali-e-loro-gestio
+ ne-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e-s-m-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T142000Z
+DTEND:20270113T174000Z
+SUMMARY:Laboratorio e corso obbligatorio sui rischi professionali - corso o
+ bbligatorio su “rischi professionali e loro gestione in sicurezza sul la
+ voro alla luce del d.lgs 81/08 e S.M.I.
+LOCATION:CMed P1
+DESCRIPTION:Docenti: Michela Franceschini\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab37a37d39ea0005316c66b-0058f-laboratorio-e-corso-obbligatorio-sui-ris
+ chi-professionali-corso-obbligatorio-su-rischi-professionali-e-loro-gestio
+ ne-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e-s-m-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T142000Z
+DTEND:20270120T174000Z
+SUMMARY:Laboratorio e corso obbligatorio sui rischi professionali - corso o
+ bbligatorio su “rischi professionali e loro gestione in sicurezza sul la
+ voro alla luce del d.lgs 81/08 e S.M.I.
+LOCATION:CMed P1
+DESCRIPTION:Docenti: Michela Franceschini\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab37a37d39ea0005316c66d-0058f-laboratorio-e-corso-obbligatorio-sui-ris
+ chi-professionali-corso-obbligatorio-su-rischi-professionali-e-loro-gestio
+ ne-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e-s-m-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T142000Z
+DTEND:20270127T174000Z
+SUMMARY:Laboratorio e corso obbligatorio sui rischi professionali - corso o
+ bbligatorio su “rischi professionali e loro gestione in sicurezza sul la
+ voro alla luce del d.lgs 81/08 e S.M.I.
+LOCATION:CMed P1
+DESCRIPTION:Docenti: Michela Franceschini\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab37a37d39ea0005316c66f-0058f-laboratorio-e-corso-obbligatorio-sui-ris
+ chi-professionali-corso-obbligatorio-su-rischi-professionali-e-loro-gestio
+ ne-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e-s-m-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T142000Z
+DTEND:20270129T165000Z
+SUMMARY:Laboratorio e corso obbligatorio sui rischi professionali - corso o
+ bbligatorio su “rischi professionali e loro gestione in sicurezza sul la
+ voro alla luce del d.lgs 81/08 e S.M.I.
+LOCATION:CMed P1
+DESCRIPTION:Docenti: Michela Franceschini\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

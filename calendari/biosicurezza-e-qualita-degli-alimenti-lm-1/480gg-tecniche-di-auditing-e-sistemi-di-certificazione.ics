@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecniche di auditing e sistemi di certificazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b226fc620f71d00c30ff996-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fff1caebb01595f91ce-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T164500Z
+DTEND:20270301T181500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff99a-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270269584a2014fb635a3-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T164500Z
+DTEND:20270308T181500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff99c-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270269584a2014fb635a5-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T164500Z
+DTEND:20270315T181500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff99e-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270269584a2014fb635a7-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T164500Z
+DTEND:20270322T181500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff9a0-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270269584a2014fb635a9-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T154500Z
+DTEND:20270405T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff9a2-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270269584a2014fb635ab-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T154500Z
+DTEND:20270412T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff9a4-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270279584a2014fb635ad-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T154500Z
+DTEND:20270419T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fde20f71d00c30ff9a6-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270279584a2014fb635af-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T154500Z
+DTEND:20270426T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fdf20f71d00c30ff9a8-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270279584a2014fb635b1-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T154500Z
+DTEND:20270503T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226fdf20f71d00c30ff9aa-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2270279584a2014fb635b3-480gg-tecniche-di-auditing-e-sistemi-di-certif
+ icazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T154500Z
+DTEND:20270510T171500Z
+SUMMARY:Tecniche di auditing e sistemi di certificazione
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

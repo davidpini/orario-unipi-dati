@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dosimetry / dosimetria - dosimetry
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac82c793e580177f201ca-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea9fac5781001da2cc6a5-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83a01804c016184e806-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e035-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83a01804c016184e808-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e037-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e80a-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e039-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e80c-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e03b-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e80e-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e03d-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa084750e50229a3e03f-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e810-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa094750e50229a3e041-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e812-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa094750e50229a3e043-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83b01804c016184e814-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa094750e50229a3e045-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83c01804c016184e816-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa094750e50229a3e047-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83c01804c016184e818-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaa094750e50229a3e049-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac83c01804c016184e81a-198bb-dosimetry-dosimetria-dosimetry@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Dosimetry / dosimetria - dosimetry
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Maria Giuseppina Bisogni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

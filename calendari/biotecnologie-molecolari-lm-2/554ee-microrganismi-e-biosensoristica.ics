@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microrganismi e biosensoristica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11326df586280014bffd39-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7abf739e1f00a12ae16b-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae16d-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae16f-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae171-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae173-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae179-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae17b-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac0739e1f00a12ae17d-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1739e1f00a12ae17f-554ee-microrganismi-e-biosensoristica@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Microrganismi e biosensoristica
+LOCATION:Nob A
+DESCRIPTION:Docenti: Lisa Lombardi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

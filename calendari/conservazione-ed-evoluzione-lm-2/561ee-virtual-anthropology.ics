@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Virtual anthropology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1131d12881d80019b7209a-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1137a72881d80019b72454-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8f739e1f00a12ade61-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9aca72f60014cc3add-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade63-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9aca72f60014cc3adf-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade65-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9aca72f60014cc3ae1-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade67-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9aca72f60014cc3ae3-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade69-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade6f-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9bca72f60014cc3aeb-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade71-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9bca72f60014cc3aed-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a90739e1f00a12ade73-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9bca72f60014cc3aef-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade75-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Virtual anthropology
+LOCATION:SR E1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b9bca72f60014cc3af1-561ee-virtual-anthropology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Virtual anthropology (Laboratorio)
+LOCATION:SR D1
+DESCRIPTION:Docenti: Antonio Profico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

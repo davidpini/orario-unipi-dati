@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica generale e chimica fisica - chimica fisica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11303f6a38870014b42be3-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1136f27ab0300019974096-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab1739e1f00a12ae09f-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8fca72f60014cc3a61-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0a1-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b90ca72f60014cc3a63-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0a3-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b90ca72f60014cc3a65-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0a5-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b90ca72f60014cc3a67-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0a7-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0ad-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b91ca72f60014cc3a6f-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab2739e1f00a12ae0af-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b91ca72f60014cc3a71-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab3739e1f00a12ae0b1-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b91ca72f60014cc3a73-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ab3739e1f00a12ae0b3-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b91ca72f60014cc3a75-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Lorenzo Cupellini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

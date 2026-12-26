@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecniche avanzate TC e radiologia interventistica - tecniche a
+ vanzate TC e radiomica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ace02302612ac0019ae23e4-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-avanzate-tc-e-radiomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T100000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche avanza
+ te TC e radiomica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Lorenzo Faggioni\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace028c0dcb60008e2f1bd0-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-avanzate-tc-e-radiomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T100000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche avanza
+ te TC e radiomica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Lorenzo Faggioni\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace02d4206c9f007cf3ce3a-392ff-tecniche-avanzate-tc-e-radiologia-interv
+ entistica-tecniche-avanzate-tc-e-radiomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T100000Z
+SUMMARY:Tecniche avanzate TC e radiologia interventistica - tecniche avanza
+ te TC e radiomica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Lorenzo Faggioni\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oceanografia fisica su grande scala
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afacc73637b23013c99ed1f-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36917cbec00192ebe34f-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc873831680137c196be-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36a901804c0161851588-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc873831680137c196c0-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36a901804c016185158a-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc873831680137c196c2-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36aa01804c016185158c-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc873831680137c196c4-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36aa01804c016185158e-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196c6-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T153000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36aa01804c0161851591-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T173000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36aa01804c0161851595-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T133000Z
+DTEND:20270331T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196c8-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T113000Z
+DTEND:20270405T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36aa01804c0161851597-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T133000Z
+DTEND:20270407T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196ca-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36ab01804c0161851599-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196cc-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36ab01804c016185159b-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196ce-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36ab01804c016185159d-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc883831680137c196d0-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc36ab01804c016185159f-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T163000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc893831680137c196d2-375bb-oceanografia-fisica-su-grande-scala@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T143000Z
+SUMMARY:Oceanografia fisica su grande scala
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Marco Bianucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

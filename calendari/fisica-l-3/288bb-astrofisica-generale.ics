@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astrofisica generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af444b71d60330014aee0bc-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a4245de850119c10ad4-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T153000Z
+DTEND:20270218T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c6a76f2e01124f8947-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a52a76f2e01124f8ac5-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T153000Z
+DTEND:20270225T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c6a76f2e01124f8949-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a52a76f2e01124f8ac7-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T153000Z
+DTEND:20270304T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c7a76f2e01124f894b-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a53a76f2e01124f8ac9-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T153000Z
+DTEND:20270311T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c7a76f2e01124f894d-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a53a76f2e01124f8acb-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T153000Z
+DTEND:20270318T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c7a76f2e01124f894f-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a53a76f2e01124f8acd-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T153000Z
+DTEND:20270325T173000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c7a76f2e01124f8951-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a53a76f2e01124f8acf-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T143000Z
+DTEND:20270401T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c8a76f2e01124f8953-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a53a76f2e01124f8ad1-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T143000Z
+DTEND:20270408T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c8a76f2e01124f8955-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a54a76f2e01124f8ad3-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T143000Z
+DTEND:20270415T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c8a76f2e01124f8957-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a54a76f2e01124f8ad5-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T143000Z
+DTEND:20270422T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c8a76f2e01124f8959-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a54a76f2e01124f8ad7-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T143000Z
+DTEND:20270429T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af444c8a76f2e01124f895b-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44a54a76f2e01124f8ad9-288bb-astrofisica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T143000Z
+DTEND:20270506T163000Z
+SUMMARY:Astrofisica generale
+LOCATION:Fib A
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

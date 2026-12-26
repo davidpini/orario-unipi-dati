@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - bls neonatale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad72084ae369000ea190186-769zw-ade-bls-neonatale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T151000Z
+SUMMARY:Ade - bls neonatale
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Armando Cuttano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad633b7c7e7bf0028d85fe3-769zw-ade-bls-neonatale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T091000Z
+DTEND:20270112T105000Z
+SUMMARY:Ade - bls neonatale
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Armando Cuttano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad63302614ec700e0069b4f-769zw-ade-bls-neonatale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T100000Z
+DTEND:20270119T114000Z
+SUMMARY:Ade - bls neonatale
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Armando Cuttano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

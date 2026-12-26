@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algebra lineare (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed91fadb67902337153b0-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T150000Z
+DTEND:20270125T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9782466d01b4eb8bb4-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T100000Z
+DTEND:20270127T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebfd0759ec9020f58a501-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec2f4b9218401f00677de-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T100000Z
+DTEND:20270203T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed91fadb67902337153b2-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T150000Z
+DTEND:20270208T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9782466d01b4eb8bb6-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T100000Z
+DTEND:20270210T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed91fadb67902337153b4-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9782466d01b4eb8bb8-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed91fadb67902337153b6-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9782466d01b4eb8bba-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed91fadb67902337153b9-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9882466d01b4eb8bbc-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153bb-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9882466d01b4eb8bbe-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153bd-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9882466d01b4eb8bc0-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153bf-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9882466d01b4eb8bc2-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9882466d01b4eb8bc4-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153c1-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9982466d01b4eb8bc6-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153c3-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9982466d01b4eb8bc8-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153c5-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9982466d01b4eb8bca-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed920adb67902337153c7-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda9982466d01b4eb8bcc-723aa-algebra-lineare-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Algebra lineare
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Tamas Szamuely\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

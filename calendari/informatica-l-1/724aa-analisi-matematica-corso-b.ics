@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi matematica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed888b9218401f0067e33-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T130000Z
+DTEND:20270125T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda58c5781001da2cd527-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T130000Z
+DTEND:20270127T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb87182466d01b4eb8195-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T130000Z
+DTEND:20270201T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebc56adb6790233714bb0-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T130000Z
+DTEND:20270203T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed888b9218401f0067e35-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda59c5781001da2cd529-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T130000Z
+DTEND:20270210T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed889b9218401f0067e37-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda59c5781001da2cd52b-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed889b9218401f0067e3a-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda59c5781001da2cd52d-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed889b9218401f0067e3e-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda59c5781001da2cd52f-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed889b9218401f0067e40-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda59c5781001da2cd531-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed889b9218401f0067e42-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd533-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed88ab9218401f0067e44-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd535-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T150000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd537-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed88ab9218401f0067e46-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd539-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed88ab9218401f0067e48-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd53b-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed88ab9218401f0067e4a-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5ac5781001da2cd53d-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed88bb9218401f0067e4c-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda5bc5781001da2cd53f-724aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T140000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Elisabetta Chiodaroli\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

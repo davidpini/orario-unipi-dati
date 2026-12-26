@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto amministrativo europeo e dei contratti pubblici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1132afe8445400146fd289-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc3b28cef0600d21e890f-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2156d39584a2014fb6205b-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258498d79700931fedad-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b5299e-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a7884f-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258498d79700931fedaf-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529a0-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a78851-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258498d79700931fedb1-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529a2-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a78853-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258598d79700931fedb3-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529a4-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a78855-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258598d79700931fedb5-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529a6-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529a8-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d50a6da60089a78859-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258698d79700931fedb9-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f984feef0019b529aa-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d50a6da60089a7885b-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258698d79700931fedbb-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529ac-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d50a6da60089a7885d-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258798d79700931fedbd-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529ae-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d50a6da60089a7885f-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258798d79700931fedbf-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529b0-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d50a6da60089a78861-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258798d79700931fedc1-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529b2-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d60a6da60089a78863-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258798d79700931fedc3-430nn-diritto-amministrativo-europeo-e-dei-con
+ tratti-pubblici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto amministrativo europeo e dei contratti pubblici
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Luisa Azzena\, Luigi Bimbi\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

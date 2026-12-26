@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Program analysis
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b040b86759ec9020f58ee03-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b040bfa4899b002084dc191-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09287fec0014b66774-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab644cd218f001955efc6-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09287fec0014b66776-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab644cd218f001955efc8-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a09287fec0014b66778-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab645cd218f001955efca-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0a287fec0014b6677a-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab645cd218f001955efcc-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0a287fec0014b6677c-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab645cd218f001955efce-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab645cd218f001955efd0-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0a287fec0014b6677e-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab645cd218f001955efd2-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0a287fec0014b66780-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab646cd218f001955efd4-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0b287fec0014b66782-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab646cd218f001955efd6-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0b287fec0014b66784-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab646cd218f001955efd8-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0b287fec0014b66786-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab646cd218f001955efda-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Program analysis
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a0b287fec0014b66788-0078a-program-analysis@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T070000Z
+DTEND:20270510T090000Z
+SUMMARY:Program analysis
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Roberta Gori\, Roberto Bruni\, Chiara Bodei\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+END:VCALENDAR

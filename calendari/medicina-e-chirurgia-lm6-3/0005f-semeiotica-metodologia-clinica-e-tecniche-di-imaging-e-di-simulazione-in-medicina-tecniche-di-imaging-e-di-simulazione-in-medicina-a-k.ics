@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Semeiotica\, metodologia clinica e tecniche di imaging e di si
+ mulazione in medicina - tecniche di imaging e di simulazione in medicina (
+ A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69c3bd1d8c220014ab70b4-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-tecniche-di-imaging-e-di-simulaz
+ ione-in-medicina-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T105000Z
+DTEND:20270112T123000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - tecniche di imaging e di simulazione in medicina
+LOCATION:PN 2
+DESCRIPTION:Docenti: Dania Cioni\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c3bd1d8c220014ab70b6-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-tecniche-di-imaging-e-di-simulaz
+ ione-in-medicina-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T105000Z
+DTEND:20270119T123000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - tecniche di imaging e di simulazione in medicina
+LOCATION:PN 2
+DESCRIPTION:Docenti: Dania Cioni\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c3bd1d8c220014ab70b8-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-tecniche-di-imaging-e-di-simulaz
+ ione-in-medicina-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T105000Z
+DTEND:20270126T123000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - tecniche di imaging e di simulazione in medicina
+LOCATION:PN 2
+DESCRIPTION:Docenti: Dania Cioni\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

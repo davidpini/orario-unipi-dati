@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Citologia e istologia (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113396ca72f60014cbc712-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae7287fec0014b6696d-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae7287fec0014b6696f-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae8287fec0014b66971-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae8287fec0014b66973-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae8287fec0014b66975-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae9287fec0014b6697b-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae9287fec0014b6697d-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae9287fec0014b6697f-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ae9287fec0014b66981-071ee-citologia-e-istologia-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Ugo Borello\, Massimiliano Andreazzoli\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biochimica e biologia molecolare - biochimica (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69b703dc447e00142ab4de-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b703dc447e00142ab4e0-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b703dc447e00142ab4e2-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b7378d967b0014f887ce-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T100000Z
+DTEND:20270113T123000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b704dc447e00142ab4e4-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b704dc447e00142ab4e6-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b704dc447e00142ab4e8-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b7378d967b0014f887d0-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T100000Z
+DTEND:20270120T123000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b704dc447e00142ab4ea-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b705dc447e00142ab4ec-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b705dc447e00142ab4f1-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b705dc447e00142ab4f5-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T073000Z
+DTEND:20270128T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b706dc447e00142ab4f7-050ee-biochimica-e-biologia-molecolare-biochim
+ ica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T073000Z
+DTEND:20270129T100000Z
+SUMMARY:Biochimica e biologia molecolare - biochimica
+LOCATION:PN 7
+DESCRIPTION:Docenti: Sandra Ghelardoni\, Federica Saponaro\, Grazia Chielli
+ ni\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i c
+ ambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

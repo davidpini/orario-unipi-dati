@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Storia del diritto italiano (pubblico)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb7746810c30014ea5d08-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc6096810c30014ea624f-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21566823129400b5e1b134-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25beeca33e0019b98056-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ee84feef0019b528e1-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c60a6da60089a78777-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25beeca33e0019b98058-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ee84feef0019b528e3-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c60a6da60089a78779-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bfeca33e0019b9805a-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ee84feef0019b528e5-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c60a6da60089a7877b-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bfeca33e0019b9805c-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ee84feef0019b528e7-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c60a6da60089a7877d-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bfeca33e0019b9805e-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528e9-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bfeca33e0019b98060-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528eb-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78781-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bfeca33e0019b98062-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528ed-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78783-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c0eca33e0019b98064-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528ef-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78785-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c0eca33e0019b98066-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528f1-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78787-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c0eca33e0019b98068-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528f3-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a78789-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T064500Z
+DTEND:20270430T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c0eca33e0019b9806a-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ef84feef0019b528f5-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c70a6da60089a7878b-512nn-storia-del-diritto-italiano-pubblico@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Storia del diritto italiano (pubblico)
+LOCATION:Car 1
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

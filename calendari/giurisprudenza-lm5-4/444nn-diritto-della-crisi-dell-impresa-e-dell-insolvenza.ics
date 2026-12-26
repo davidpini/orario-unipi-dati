@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto della crisi dell'impresa e dell'insolvenza
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1126cd6a38870014b429a8-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113d622881d80019b72632-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb8c420f71d00c30f73a0-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2315173b430014c6b4a5-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250e98d79700931feb04-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264b8ebf2200881cb947-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2316173b430014c6b4a7-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250e98d79700931feb06-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264b8ebf2200881cb949-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2316173b430014c6b4a9-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250e98d79700931feb08-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264c8ebf2200881cb94b-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2316173b430014c6b4ab-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250e98d79700931feb0a-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264c8ebf2200881cb94d-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2316173b430014c6b4ad-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250f98d79700931feb0c-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264c8ebf2200881cb94f-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264c8ebf2200881cb951-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2316173b430014c6b4af-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251098d79700931feb10-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264c8ebf2200881cb953-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2317173b430014c6b4b1-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251098d79700931feb12-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264d8ebf2200881cb955-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2317173b430014c6b4b3-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251098d79700931feb14-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264d8ebf2200881cb957-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2317173b430014c6b4b5-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251198d79700931feb16-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264d8ebf2200881cb959-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2317173b430014c6b4b7-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251198d79700931feb18-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264d8ebf2200881cb95b-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2317173b430014c6b4b9-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251198d79700931feb1a-444nn-diritto-della-crisi-dell-impresa-e-dell-
+ insolvenza@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto della crisi dell'impresa e dell'insolvenza
+LOCATION:Sap I
+DESCRIPTION:Docenti: Claudio Cecchella\, Sergio Menchini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

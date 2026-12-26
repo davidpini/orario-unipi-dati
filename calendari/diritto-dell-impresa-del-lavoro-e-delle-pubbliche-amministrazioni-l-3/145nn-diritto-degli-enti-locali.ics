@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto degli enti locali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112baa44071c0019aabcbb-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113e75b48fa20019b00e29-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc0fb739e1f00a12b0ffc-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232a173b430014c6b586-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251998d79700931feb70-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26708ebf2200881cbad4-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232a173b430014c6b588-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251a98d79700931feb72-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26708ebf2200881cbad6-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232a173b430014c6b58a-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251a98d79700931feb74-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26708ebf2200881cbad8-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232b173b430014c6b58c-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251a98d79700931feb76-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26708ebf2200881cbada-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232b173b430014c6b58e-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251a98d79700931feb78-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26718ebf2200881cbadc-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26718ebf2200881cbade-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232b173b430014c6b590-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251b98d79700931feb7c-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26718ebf2200881cbae0-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232b173b430014c6b592-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251b98d79700931feb7e-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26718ebf2200881cbae2-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232b173b430014c6b594-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251b98d79700931feb80-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26718ebf2200881cbae4-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232c173b430014c6b596-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251b98d79700931feb82-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26728ebf2200881cbae6-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232c173b430014c6b598-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251b98d79700931feb84-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26728ebf2200881cbae8-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a232c173b430014c6b59a-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251c98d79700931feb86-145nn-diritto-degli-enti-locali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto degli enti locali
+LOCATION:Sap V
+DESCRIPTION:Docenti: Giulia Battaglia\, Andrea Pertici\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

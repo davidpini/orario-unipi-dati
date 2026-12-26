@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Criminologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112850512b7600142bb179-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113e33e8445400146fd741-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb84b739e1f00a12b0ab3-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230d173b430014c6b45a-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252b98d79700931febf8-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263c8ebf2200881cb8a5-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230d173b430014c6b45c-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252b98d79700931febfa-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263c8ebf2200881cb8a7-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230e173b430014c6b45e-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252b98d79700931febfc-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263c8ebf2200881cb8a9-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230e173b430014c6b460-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252c98d79700931febfe-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263d8ebf2200881cb8ab-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230e173b430014c6b462-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252c98d79700931fec00-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263d8ebf2200881cb8ad-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263d8ebf2200881cb8af-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230e173b430014c6b464-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252d98d79700931fec04-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263d8ebf2200881cb8b1-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230f173b430014c6b466-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252d98d79700931fec06-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263d8ebf2200881cb8b3-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230f173b430014c6b468-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252e98d79700931fec08-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263e8ebf2200881cb8b5-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230f173b430014c6b46a-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252e98d79700931fec0a-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263e8ebf2200881cb8b7-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230f173b430014c6b46c-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252e98d79700931fec0c-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263e8ebf2200881cb8b9-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap III
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2310173b430014c6b46e-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T100000Z
+SUMMARY:Criminologia
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252e98d79700931fec0e-161nn-criminologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Criminologia
+LOCATION:Sap II
+DESCRIPTION:Docenti: Emma Venafro\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum Biology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc20fd9163c801abc21e82-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb89bb9218401f00674ff-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2110793e580177f2284a-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a8adb67902337149d6-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2110793e580177f2284c-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a8adb67902337149d8-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2110793e580177f2284e-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a8adb67902337149da-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2110793e580177f22850-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a8adb67902337149dc-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2111793e580177f22852-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T123000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a9adb67902337149e0-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2112793e580177f22856-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a9adb67902337149e2-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2113793e580177f22858-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a9adb67902337149e4-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2113793e580177f2285a-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a9adb67902337149e6-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2113793e580177f2285c-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8a9adb67902337149e8-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2113793e580177f2285e-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8aaadb67902337149ea-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2113793e580177f22860-0040b-quantum-biology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T113000Z
+SUMMARY:Quantum Biology
+LOCATION:Fib O
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Ranieri Bizzarri\, Guido Marco 
+ Cicchini\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

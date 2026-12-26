@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto societario comparato
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bbfe7f53a1600aba23f7f-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc594739e1f00a12b1105-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T111500Z
+DTEND:20270218T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b215569d17f8a00ad9711e3-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T111500Z
+DTEND:20270219T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb998-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270784feef0019b52a47-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T111500Z
+DTEND:20270225T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27da0a6da60089a788a0-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T111500Z
+DTEND:20270226T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb99a-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270784feef0019b52a49-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T111500Z
+DTEND:20270304T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27da0a6da60089a788a2-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T111500Z
+DTEND:20270305T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb99c-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270784feef0019b52a4b-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T111500Z
+DTEND:20270311T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27da0a6da60089a788a4-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T111500Z
+DTEND:20270312T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb99e-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270784feef0019b52a4d-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T111500Z
+DTEND:20270318T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27da0a6da60089a788a6-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T111500Z
+DTEND:20270319T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb9a0-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270784feef0019b52a4f-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T111500Z
+DTEND:20270325T124500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb9a2-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a51-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T101500Z
+DTEND:20270401T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788aa-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T101500Z
+DTEND:20270402T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26558ebf2200881cb9a4-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a53-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T101500Z
+DTEND:20270408T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788ac-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T101500Z
+DTEND:20270409T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26568ebf2200881cb9a6-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a55-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T101500Z
+DTEND:20270415T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788ae-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T101500Z
+DTEND:20270416T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26568ebf2200881cb9a8-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a57-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T101500Z
+DTEND:20270422T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788b0-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T101500Z
+DTEND:20270423T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26568ebf2200881cb9aa-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a59-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T101500Z
+DTEND:20270429T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788b2-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T101500Z
+DTEND:20270430T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26568ebf2200881cb9ac-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270884feef0019b52a5b-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T101500Z
+DTEND:20270506T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27db0a6da60089a788b4-281nn-diritto-societario-comparato@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T101500Z
+DTEND:20270507T114500Z
+SUMMARY:Diritto societario comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Acceleratori laser-plasma
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac402793e580177f2002f-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb246ff38f7012d8703f4-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T153000Z
+DTEND:20270219T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac412793e580177f20033-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb257b9218401f0067269-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T153000Z
+DTEND:20270226T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac412793e580177f20035-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb257b9218401f006726b-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T153000Z
+DTEND:20270305T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac412793e580177f20037-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb257b9218401f006726d-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T153000Z
+DTEND:20270312T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac412793e580177f20039-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb257b9218401f006726f-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac413793e580177f2003b-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb259b9218401f0067276-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T143000Z
+DTEND:20270402T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac413793e580177f2003d-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb259b9218401f0067278-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T143000Z
+DTEND:20270409T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac413793e580177f2003f-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb259b9218401f006727a-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T143000Z
+DTEND:20270416T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac413793e580177f20041-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb259b9218401f006727c-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T143000Z
+DTEND:20270423T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac413793e580177f20043-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb25ab9218401f006727e-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T143000Z
+DTEND:20270430T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac414793e580177f20045-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb25ab9218401f0067280-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T143000Z
+DTEND:20270507T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac414793e580177f20047-357bb-acceleratori-laser-plasma@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Acceleratori laser-plasma
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Luca Umberto Labate\, Paolo Tomassini\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

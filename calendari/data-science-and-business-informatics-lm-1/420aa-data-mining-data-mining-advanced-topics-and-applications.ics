@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Data mining - data mining: advanced topics and applications
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8e18fe9fb7007eeb4e7c-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1919802881d80019b76e05-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fcfcd218f001955daa2-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f05739e1f00a12ae79c-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fcfcd218f001955daa4-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f05739e1f00a12ae79e-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fcfcd218f001955daa6-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f05739e1f00a12ae7a0-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd0cd218f001955daa8-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f05739e1f00a12ae7a2-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd0cd218f001955daaa-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f05739e1f00a12ae7a4-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd0cd218f001955daac-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f06739e1f00a12ae7a8-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd0cd218f001955daae-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f06739e1f00a12ae7aa-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd0cd218f001955dab0-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f06739e1f00a12ae7ac-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd1cd218f001955dab2-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f06739e1f00a12ae7ae-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd1cd218f001955dab4-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f06739e1f00a12ae7b0-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6fd1cd218f001955dab6-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T070000Z
+DTEND:20270510T090000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f07739e1f00a12ae7b2-420aa-data-mining-data-mining-advanced-topics-
+ and-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T160000Z
+SUMMARY:Data mining - data mining: advanced topics and applications
+LOCATION:Fib C
+DESCRIPTION:Docenti: Riccardo Guidotti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

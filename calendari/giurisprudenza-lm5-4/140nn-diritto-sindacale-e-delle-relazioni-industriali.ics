@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto sindacale e delle relazioni industriali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1125ce6a38870014b4297a-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113f212881d80019b7277b-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbfd223129400b5e13c8f-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b522-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251c98d79700931feb8b-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26648ebf2200881cba4d-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b524-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251c98d79700931feb8e-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26648ebf2200881cba4f-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b526-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251c98d79700931feb90-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26648ebf2200881cba51-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b528-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251d98d79700931feb92-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26648ebf2200881cba53-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b52a-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251d98d79700931feb94-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba55-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba57-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2321173b430014c6b52c-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251e98d79700931feb98-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba59-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2322173b430014c6b52e-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251e98d79700931feb9a-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba5b-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2322173b430014c6b530-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251f98d79700931feb9c-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba5d-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2322173b430014c6b532-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251f98d79700931feb9e-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26658ebf2200881cba5f-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2322173b430014c6b534-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251f98d79700931feba0-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26668ebf2200881cba61-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2322173b430014c6b536-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251f98d79700931feba2-140nn-diritto-sindacale-e-delle-relazioni-indu
+ striali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto sindacale e delle relazioni industriali
+LOCATION:Sap II
+DESCRIPTION:Docenti: Oronzo Mazzotta\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Matematica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11276e6a38870014b429c0-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1e020f71d00c30f6a2b-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T143000Z
+DTEND:20270219T163000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b4ba700000b05b47cc-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f2f53a1600aba235b0-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T143000Z
+DTEND:20270226T163000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b5ba700000b05b47ce-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f3f53a1600aba235b2-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T143000Z
+DTEND:20270305T163000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b5ba700000b05b47d0-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f3f53a1600aba235b4-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T143000Z
+DTEND:20270312T163000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b5ba700000b05b47d2-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f3f53a1600aba235b6-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T143000Z
+DTEND:20270319T163000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b5ba700000b05b47d4-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b5ba700000b05b47d8-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f4f53a1600aba235be-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T133000Z
+DTEND:20270416T153000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b6ba700000b05b47da-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f4f53a1600aba235c0-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T133000Z
+DTEND:20270423T153000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b6ba700000b05b47dc-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f4f53a1600aba235c2-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T133000Z
+DTEND:20270430T153000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b6ba700000b05b47de-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ae1f4f53a1600aba235c4-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T133000Z
+DTEND:20270507T153000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b6ba700000b05b47e0-234aa-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Matematica
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Lisca\, Luis Ferroni\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

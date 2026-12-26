@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genomica avanzata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112dcbe14f760014811f56-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11349be8445400146fd2f4-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79efca72f60014cc33d2-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac7287fec0014b66812-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f1ca72f60014cc33d4-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac7287fec0014b66814-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f1ca72f60014cc33d6-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac7287fec0014b66816-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f1ca72f60014cc33d8-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac8287fec0014b66818-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f1ca72f60014cc33da-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac8287fec0014b6681a-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f2ca72f60014cc33e0-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac8287fec0014b66820-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f2ca72f60014cc33e2-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac9287fec0014b66822-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f2ca72f60014cc33e4-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac9287fec0014b66824-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f2ca72f60014cc33e6-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac9287fec0014b66826-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR D1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f3ca72f60014cc33e8-362ee-genomica-avanzata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Genomica avanzata
+LOCATION:SR E1
+DESCRIPTION:Docenti: Matteo Dell'Acqua\, Leonardo Caproni\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

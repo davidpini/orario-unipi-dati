@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Linguistica italiana - elementi e ditattica di lingua e gramma
+ tica italiana
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b210c9dd5c31400c375abe3-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T091500Z
+DTEND:20270215T104500Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc46810c30014eaaaed-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T091500Z
+DTEND:20270222T104500Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc46810c30014eaaaef-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc46810c30014eaaaf1-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc46810c30014eaaaf3-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc56810c30014eaaaf5-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T123000Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc56810c30014eaaaf7-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T113000Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc66810c30014eaaafb-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T113000Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210cc66810c30014eaaafd-1216l-linguistica-italiana-elementi-e-ditattic
+ a-di-lingua-e-grammatica-italiana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T113000Z
+SUMMARY:Linguistica italiana - elementi e ditattica di lingua e grammatica 
+ italiana
+LOCATION:Fib F
+DESCRIPTION:Docenti: Kevin De Vecchis\, Roberta Cella\, Francesca Gallina\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

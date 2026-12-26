@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia\, fisica\, chimica e biochimica - biologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a732c1f6eb567001485cab6-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T151000Z
+DTEND:20270107T165000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732c1f6eb567001485cab4-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T151000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732c1f6eb567001485cab2-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T151000Z
+DTEND:20270114T165000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732c206eb567001485cab8-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T151000Z
+DTEND:20270121T165000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732c1f6eb567001485cab0-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T165000Z
+DTEND:20270121T183000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a7331e911ef0b00197b654d-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T151000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732c4665934600147b2381-019ef-biologia-fisica-chimica-e-biochimica-bio
+ logia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T151000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - biologia
+LOCATION:PN 1
+DESCRIPTION:Docenti: Gaetana Gambino\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

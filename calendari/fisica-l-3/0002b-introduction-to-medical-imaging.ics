@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduction to medical imaging
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af440b31d60330014aed929-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T153000Z
+DTEND:20270216T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44674201c1c00eb2364fa-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T103000Z
+DTEND:20270217T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c244054100192af99b-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T153000Z
+DTEND:20270223T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446804386da01012ffde7-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T103000Z
+DTEND:20270224T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c244054100192af99d-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T153000Z
+DTEND:20270302T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446804386da01012ffde9-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T103000Z
+DTEND:20270303T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c244054100192af99f-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T153000Z
+DTEND:20270309T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446814386da01012ffdeb-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T103000Z
+DTEND:20270310T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c244054100192af9a1-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T153000Z
+DTEND:20270316T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446814386da01012ffded-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T103000Z
+DTEND:20270317T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c344054100192af9a3-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T153000Z
+DTEND:20270323T173000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446814386da01012ffdef-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T103000Z
+DTEND:20270324T123000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446824386da01012ffdf1-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T093000Z
+DTEND:20270331T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c344054100192af9a5-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T143000Z
+DTEND:20270406T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446824386da01012ffdf3-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T093000Z
+DTEND:20270407T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c344054100192af9a7-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T143000Z
+DTEND:20270413T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446824386da01012ffdf5-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T093000Z
+DTEND:20270414T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c444054100192af9a9-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T143000Z
+DTEND:20270420T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446834386da01012ffdf7-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T093000Z
+DTEND:20270421T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c444054100192af9ab-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T143000Z
+DTEND:20270427T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446834386da01012ffdf9-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T093000Z
+DTEND:20270428T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c444054100192af9ad-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T143000Z
+DTEND:20270504T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446834386da01012ffdfb-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T093000Z
+DTEND:20270505T113000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af440c444054100192af9af-0002b-introduction-to-medical-imaging@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T143000Z
+DTEND:20270511T163000Z
+SUMMARY:Introduction to medical imaging
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Alessandra Retico\, Nicola Belcari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

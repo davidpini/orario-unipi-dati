@@ -1,0 +1,412 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodi matematici 1
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af3034aa0993300dbac9ddd-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T093000Z
+DTEND:20270201T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a7b41b184007db98785-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T113000Z
+DTEND:20270204T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30ba9bef95b00e2b0c5bb-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T073000Z
+DTEND:20270205T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16f0-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T093000Z
+DTEND:20270208T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a901d60330014aec322-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T113000Z
+DTEND:20270211T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb7ad5f960014dfc1b9-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T073000Z
+DTEND:20270212T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16f2-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a901d60330014aec324-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T113000Z
+DTEND:20270218T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb7ad5f960014dfc1bb-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16f4-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a911d60330014aec326-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T113000Z
+DTEND:20270225T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb8ad5f960014dfc1bd-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16f6-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a911d60330014aec328-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T113000Z
+DTEND:20270304T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb8ad5f960014dfc1bf-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16f8-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a911d60330014aec32a-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T113000Z
+DTEND:20270311T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb8ad5f960014dfc1c1-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16fa-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a911d60330014aec32c-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T113000Z
+DTEND:20270318T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bb8ad5f960014dfc1c3-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035ec17f4600ec1c16fc-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a921d60330014aec32e-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T113000Z
+DTEND:20270325T123000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a921d60330014aec330-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T103000Z
+DTEND:20270401T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbaad5f960014dfc1c7-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035fc17f4600ec1c16fe-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a921d60330014aec332-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T103000Z
+DTEND:20270408T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbaad5f960014dfc1c9-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035fc17f4600ec1c1700-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a921d60330014aec334-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T103000Z
+DTEND:20270415T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbaad5f960014dfc1cb-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035fc17f4600ec1c1702-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a921d60330014aec336-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T103000Z
+DTEND:20270422T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbaad5f960014dfc1cd-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035fc17f4600ec1c1704-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a931d60330014aec338-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T103000Z
+DTEND:20270429T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbaad5f960014dfc1cf-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3035fc17f4600ec1c1706-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a931d60330014aec33a-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T103000Z
+DTEND:20270506T113000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib A
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30bbbad5f960014dfc1d1-037bb-metodi-matematici-1@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Metodi matematici 1
+LOCATION:Fib E
+DESCRIPTION:Docenti: Stefano Bolognesi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

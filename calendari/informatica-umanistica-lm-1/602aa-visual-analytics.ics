@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Visual analytics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e9378fe9fb7007eeb4fed-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e93820a46e8007ef725bf-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e4287fec0014b66747-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8115f53a1600aba21907-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e4287fec0014b66749-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8116f53a1600aba21909-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e4287fec0014b6674b-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8116f53a1600aba2190b-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e4287fec0014b6674d-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8116f53a1600aba2190d-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5287fec0014b6674f-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8116f53a1600aba2190f-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5287fec0014b66751-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8117f53a1600aba21913-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5287fec0014b66753-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8117f53a1600aba21915-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5287fec0014b66755-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8117f53a1600aba21917-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5287fec0014b66757-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8117f53a1600aba21919-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e6287fec0014b66759-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8117f53a1600aba2191b-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e6287fec0014b6675b-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T140000Z
+SUMMARY:Visual analytics
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8118f53a1600aba2191d-602aa-visual-analytics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T160000Z
+SUMMARY:Visual analytics
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Rinzivillo\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

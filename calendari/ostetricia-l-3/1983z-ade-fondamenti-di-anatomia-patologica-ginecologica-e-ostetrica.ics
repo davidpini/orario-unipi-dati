@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - fondamenti di anatomia patologica\, ginecologica e ostet
+ rica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad71439dbce3e010b22dd10-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad71373b595f900d3049e1d-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad71390b595f900d3049e22-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T151000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6adef56baef0c8017e601f58-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T151000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad713b3c7e7bf0028d86644-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T160000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad71499c7e7bf0028d86674-1983z-ade-fondamenti-di-anatomia-patologica-gi
+ necologica-e-ostetrica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T160000Z
+SUMMARY:Ade - fondamenti di anatomia patologica\, ginecologica e ostetrica
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Antonio Giuseppe Naccarato\n\nOrario non ufficiale\, a
+ ggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

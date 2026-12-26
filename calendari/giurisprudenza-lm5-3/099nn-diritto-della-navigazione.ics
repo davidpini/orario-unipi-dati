@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto della navigazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113ed92881d80019b72769-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc130f53a1600aba23fd1-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T163000Z
+DTEND:20270217T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc46420f71d00c30f76d4-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T163000Z
+DTEND:20270218T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253a98d79700931fec7f-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb25-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T163000Z
+DTEND:20270224T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b70-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T163000Z
+DTEND:20270225T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253a98d79700931fec81-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb27-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T163000Z
+DTEND:20270303T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b72-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T163000Z
+DTEND:20270304T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253b98d79700931fec83-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb29-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T163000Z
+DTEND:20270310T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b74-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T163000Z
+DTEND:20270311T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253b98d79700931fec85-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb2b-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T163000Z
+DTEND:20270317T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b76-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T163000Z
+DTEND:20270318T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253b98d79700931fec87-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb2d-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T163000Z
+DTEND:20270324T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b78-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T163000Z
+DTEND:20270325T180000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26778ebf2200881cbb2f-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T153000Z
+DTEND:20270331T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b7a-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T153000Z
+DTEND:20270401T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253c98d79700931fec8b-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T153000Z
+DTEND:20270406T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26788ebf2200881cbb31-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T153000Z
+DTEND:20270407T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b7c-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T153000Z
+DTEND:20270408T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253d98d79700931fec8d-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26788ebf2200881cbb33-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T153000Z
+DTEND:20270414T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b7e-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T153000Z
+DTEND:20270415T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253d98d79700931fec8f-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26788ebf2200881cbb35-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T153000Z
+DTEND:20270421T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b80-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T153000Z
+DTEND:20270422T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253d98d79700931fec91-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26788ebf2200881cbb37-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T153000Z
+DTEND:20270428T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b82-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T153000Z
+DTEND:20270429T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253d98d79700931fec93-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26788ebf2200881cbb39-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T153000Z
+DTEND:20270505T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271a84feef0019b52b84-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T153000Z
+DTEND:20270506T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253d98d79700931fec95-099nn-diritto-della-navigazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T170000Z
+SUMMARY:Diritto della navigazione
+LOCATION:Sap I
+DESCRIPTION:Docenti: Stefano Covino\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,529 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto privato comparato
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11365e6810c30014e9cfb2-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb42723129400b5e13686-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcb928cef0600d21e8be1-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T144500Z
+DTEND:20270218T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2158f3d17f8a00ad971238-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T111500Z
+DTEND:20270219T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259e98d79700931fee5e-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25caeca33e0019b980e4-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b55-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T144500Z
+DTEND:20270225T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27de0a6da60089a788d6-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T111500Z
+DTEND:20270226T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259e98d79700931fee60-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cbeca33e0019b980e6-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b57-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T144500Z
+DTEND:20270304T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27de0a6da60089a788d8-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T111500Z
+DTEND:20270305T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259e98d79700931fee62-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cbeca33e0019b980e8-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b59-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T144500Z
+DTEND:20270311T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27de0a6da60089a788da-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T111500Z
+DTEND:20270312T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259e98d79700931fee64-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cbeca33e0019b980ea-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b5b-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T144500Z
+DTEND:20270318T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27de0a6da60089a788dc-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T111500Z
+DTEND:20270319T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259f98d79700931fee66-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cbeca33e0019b980ec-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b5d-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T144500Z
+DTEND:20270325T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cbeca33e0019b980ee-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b5f-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T134500Z
+DTEND:20270401T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788e0-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T101500Z
+DTEND:20270402T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a098d79700931fee6a-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cceca33e0019b980f0-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271884feef0019b52b61-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T134500Z
+DTEND:20270408T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788e2-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T101500Z
+DTEND:20270409T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a098d79700931fee6c-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cceca33e0019b980f2-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b63-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T134500Z
+DTEND:20270415T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788e4-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T101500Z
+DTEND:20270416T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a098d79700931fee6e-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cceca33e0019b980f4-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b65-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T134500Z
+DTEND:20270422T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788e6-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T101500Z
+DTEND:20270423T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a198d79700931fee70-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cceca33e0019b980f6-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b67-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T134500Z
+DTEND:20270429T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788e8-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T101500Z
+DTEND:20270430T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a198d79700931fee72-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cdeca33e0019b980f8-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271984feef0019b52b69-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T134500Z
+DTEND:20270506T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27df0a6da60089a788ea-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T101500Z
+DTEND:20270507T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Car 1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25a198d79700931fee74-510nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Caterina Murgo\, Giulia Puleio\, Filippo Morello\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+END:VCALENDAR

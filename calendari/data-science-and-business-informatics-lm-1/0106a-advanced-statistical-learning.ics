@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Advanced statistical learning
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8dcefe9fb7007eeb4e6d-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8de37604250014f67075-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff6ba700000b05b42c7-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6fe20f71d00c30f6417-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff6ba700000b05b42c9-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6fe20f71d00c30f6419-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff6ba700000b05b42cb-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6fe20f71d00c30f641b-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff7ba700000b05b42cd-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6fe20f71d00c30f641d-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff7ba700000b05b42cf-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6fe20f71d00c30f641f-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f6421-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff7ba700000b05b42d1-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f6423-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff7ba700000b05b42d3-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f6425-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff7ba700000b05b42d5-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f6427-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff8ba700000b05b42d7-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f6429-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff8ba700000b05b42d9-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab6ff20f71d00c30f642b-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a6ff8ba700000b05b42db-0106a-advanced-statistical-learning@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T090000Z
+DTEND:20270510T110000Z
+SUMMARY:Advanced statistical learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Francesca Chiaromonte\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,518 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica 1 (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af19a958354a300196487ed-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T093000Z
+DTEND:20270108T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ac4a7ff4f007cca1738-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T093000Z
+DTEND:20270108T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7054af2400144d4c93-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ecaa7ff4f007cca1816-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ed696774d00c86020ea-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19aada428cb0019539fc4-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T093000Z
+DTEND:20270115T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19adf44054100192aba4f-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T093000Z
+DTEND:20270115T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7ea428cb0019539fa1-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de654af2400144d4d47-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T093000Z
+DTEND:20270119T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f761d60330014ae9c87-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f97bef95b00e2b09f38-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19aada428cb0019539fc7-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T093000Z
+DTEND:20270122T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ae144054100192aba51-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T093000Z
+DTEND:20270122T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7fa428cb0019539fa3-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de654af2400144d4d49-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T093000Z
+DTEND:20270126T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f761d60330014ae9c89-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f97bef95b00e2b09f3a-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19aaea428cb0019539fc9-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T093000Z
+DTEND:20270129T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ae144054100192aba53-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T093000Z
+DTEND:20270129T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7fa428cb0019539fa5-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T133000Z
+DTEND:20270129T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de654af2400144d4d4b-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T093000Z
+DTEND:20270202T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f771d60330014ae9c8b-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T073000Z
+DTEND:20270203T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f98bef95b00e2b09f3c-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T073000Z
+DTEND:20270203T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19aaea428cb0019539fcb-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T093000Z
+DTEND:20270205T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ae344054100192aba55-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T093000Z
+DTEND:20270205T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7fa428cb0019539fa7-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T133000Z
+DTEND:20270205T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de654af2400144d4d4d-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T093000Z
+DTEND:20270209T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7fa428cb0019539fa9-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T133000Z
+DTEND:20270212T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de754af2400144d4d4f-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a7fa428cb0019539fab-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de754af2400144d4d51-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a80a428cb0019539fae-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de754af2400144d4d53-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a80a428cb0019539fb0-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de754af2400144d4d55-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a80a428cb0019539fb2-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de854af2400144d4d57-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a80a428cb0019539fb4-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de854af2400144d4d59-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a81a428cb0019539fb8-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de954af2400144d4d5d-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a82a428cb0019539fba-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de954af2400144d4d5f-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a82a428cb0019539fbc-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19de954af2400144d4d61-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a82a428cb0019539fbe-028bb-fisica-1-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Andrea Tomadin\, Laura Elisa Marcucci\, Andrea Rizzi\,
+  Daniele Barducci\, Riccardo Mannella\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

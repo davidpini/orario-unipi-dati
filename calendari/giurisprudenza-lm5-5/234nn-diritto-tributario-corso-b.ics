@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto tributario (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112cc86a38870014b42afd-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11412af586280014c0006d-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb83223129400b5e13929-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230a173b430014c6b441-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250598d79700931feab1-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26358ebf2200881cb854-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230a173b430014c6b443-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250698d79700931feab3-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26358ebf2200881cb856-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230a173b430014c6b445-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250698d79700931feab5-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26358ebf2200881cb858-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230b173b430014c6b447-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250698d79700931feab7-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26358ebf2200881cb85a-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230b173b430014c6b449-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250698d79700931feab9-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26368ebf2200881cb85c-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26368ebf2200881cb85e-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230b173b430014c6b44b-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250798d79700931feabe-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26368ebf2200881cb860-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230b173b430014c6b44d-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250798d79700931feac1-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26368ebf2200881cb862-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230b173b430014c6b44f-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250798d79700931feac3-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26368ebf2200881cb864-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230c173b430014c6b451-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250798d79700931feac5-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26378ebf2200881cb866-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230c173b430014c6b453-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250798d79700931feac7-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26378ebf2200881cb868-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap III
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a230d173b430014c6b455-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250898d79700931feac9-234nn-diritto-tributario-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Diritto tributario
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Boletto\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

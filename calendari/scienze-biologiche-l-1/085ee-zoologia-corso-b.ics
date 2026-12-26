@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoologia (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112cf7f566b50041503ef1-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2dca72f60014cc3744-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2dca72f60014cc3746-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2dca72f60014cc3748-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2dca72f60014cc374a-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2dca72f60014cc374c-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2eca72f60014cc3752-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2eca72f60014cc3754-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2fca72f60014cc3756-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2fca72f60014cc3758-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2fca72f60014cc375a-085ee-zoologia-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Filippo Barbanera\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

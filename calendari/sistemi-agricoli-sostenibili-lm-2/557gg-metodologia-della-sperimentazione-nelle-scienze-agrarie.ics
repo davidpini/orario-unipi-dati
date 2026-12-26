@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologia della sperimentazione nelle scienze agrarie
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21369ad5c31400c375bd56-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T090000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137235866c600e55e2826-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T104500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2136ab5866c600e55e2738-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T090000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213742b4062f01310e9086-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T104500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2136ab5866c600e55e273a-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T090000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213742b4062f01310e9088-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2136ac5866c600e55e2740-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T080000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213744b4062f01310e908e-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T081500Z
+DTEND:20270409T094500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2136ac5866c600e55e2746-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T080000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213744b4062f01310e9094-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T094500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2136ad5866c600e55e2748-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T080000Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213744b4062f01310e9096-557gg-metodologia-della-sperimentazione-nelle-
+ scienze-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Metodologia della sperimentazione nelle scienze agrarie (Esercitazi
+ one)
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Disturbi del comportamento alimentare\, malattie dell’appara
+ to respiratorio e nutraceutica - nutraceutica e sostanze naturali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6accc5f3b98f74003c09e9d5-014fe-disturbi-del-comportamento-alimentare-ma
+ lattie-dell-apparato-respiratorio-e-nutraceutica-nutraceutica-e-sostanze-n
+ aturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T105000Z
+DTEND:20270113T123000Z
+SUMMARY:Disturbi del comportamento alimentare\, malattie dell’apparato re
+ spiratorio e nutraceutica - nutraceutica e sostanze naturali
+LOCATION:CMed P2
+DESCRIPTION:Docenti: Marco Scarselli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6accc6c62612ac0019ae006d-014fe-disturbi-del-comportamento-alimentare-ma
+ lattie-dell-apparato-respiratorio-e-nutraceutica-nutraceutica-e-sostanze-n
+ aturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T105000Z
+DTEND:20270120T123000Z
+SUMMARY:Disturbi del comportamento alimentare\, malattie dell’apparato re
+ spiratorio e nutraceutica - nutraceutica e sostanze naturali
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Marco Scarselli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

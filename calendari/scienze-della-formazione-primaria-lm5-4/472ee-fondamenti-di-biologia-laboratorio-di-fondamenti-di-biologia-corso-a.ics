@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di biologia - laboratorio di fondamenti di biologia
+  (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22b9291caebb01595fa332-472ee-fondamenti-di-biologia-laboratorio-di-fo
+ ndamenti-di-biologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T121500Z
+DTEND:20270331T153000Z
+SUMMARY:Fondamenti di biologia - laboratorio di fondamenti di biologia (Lab
+ oratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ba321caebb01595fa350-472ee-fondamenti-di-biologia-laboratorio-di-fo
+ ndamenti-di-biologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T121500Z
+DTEND:20270407T153000Z
+SUMMARY:Fondamenti di biologia - laboratorio di fondamenti di biologia (Lab
+ oratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ba409584a2014fb64ba2-472ee-fondamenti-di-biologia-laboratorio-di-fo
+ ndamenti-di-biologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T121500Z
+DTEND:20270428T153000Z
+SUMMARY:Fondamenti di biologia - laboratorio di fondamenti di biologia (Lab
+ oratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genomica\, trascrittomica ed epigenomica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b213a396810c30014eac6e0-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fc9d17f8a00ad97206d-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225370d17f8a00ad9721dc-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213a559584a2014fb61815-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada05-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225396d17f8a00ad9721ee-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213a559584a2014fb61817-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada07-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225396d17f8a00ad9721f0-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada09-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225396d17f8a00ad9721f2-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T110000Z
+DTEND:20270326T123000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada0b-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225396d17f8a00ad9721f4-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada0d-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225397d17f8a00ad9721f6-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe56810c30014eada0f-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225397d17f8a00ad9721f8-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe66810c30014eada11-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225397d17f8a00ad9721fa-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe66810c30014eada13-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225397d17f8a00ad9721fc-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe66810c30014eada15-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b225398d17f8a00ad9721fe-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224fe66810c30014eada17-0001g-genomica-trascrittomica-ed-epigenomica@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Genomica\, trascrittomica ed epigenomica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Vangelisti\, Gabriele Usai\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

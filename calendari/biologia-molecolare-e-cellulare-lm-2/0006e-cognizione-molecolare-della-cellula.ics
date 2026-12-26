@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cognizione molecolare della cellula
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11381fb48fa20019b00bca-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7baeca72f60014cc3c04-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c06-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c08-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c0a-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c12-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c14-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bafca72f60014cc3c16-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb0ca72f60014cc3c18-0006e-cognizione-molecolare-della-cellula@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Cognizione molecolare della cellula
+LOCATION:Nob B
+DESCRIPTION:Docenti: Ugo Borello\, Ranieri Bizzarri\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

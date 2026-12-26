@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Progettazione e valutazione dell'attività motoria nella scuol
+ a - progettazione didattica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ac773ba9a4e7601204e94e9-0028m-progettazione-e-valutazione-dell-attivit
+ a-motoria-nella-scuola-progettazione-didattica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T100000Z
+SUMMARY:Progettazione e valutazione dell'attività motoria nella scuola - p
+ rogettazione didattica
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Ida Nicolini\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac773c2d8065b0049be4e0c-0028m-progettazione-e-valutazione-dell-attivit
+ a-motoria-nella-scuola-progettazione-didattica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T100000Z
+DTEND:20270119T123000Z
+SUMMARY:Progettazione e valutazione dell'attività motoria nella scuola - p
+ rogettazione didattica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Cristina Ricci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac773f6d0c312008ddd8af9-0028m-progettazione-e-valutazione-dell-attivit
+ a-motoria-nella-scuola-progettazione-didattica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Progettazione e valutazione dell'attività motoria nella scuola - p
+ rogettazione didattica
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Ida Nicolini\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac773fcd8065b0049be4e16-0028m-progettazione-e-valutazione-dell-attivit
+ a-motoria-nella-scuola-progettazione-didattica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T100000Z
+DTEND:20270126T123000Z
+SUMMARY:Progettazione e valutazione dell'attività motoria nella scuola - p
+ rogettazione didattica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Cristina Ricci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

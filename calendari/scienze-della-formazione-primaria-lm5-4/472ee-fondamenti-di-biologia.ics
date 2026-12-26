@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di biologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2121d76810c30014eab4cb-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21618c5866c600e55e3598-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T110000Z
+DTEND:20270219T123000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123d9b4062f01310e84ef-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c223129400b5e1b2c2-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T110000Z
+DTEND:20270226T123000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123d9b4062f01310e84f1-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c223129400b5e1b2c4-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dab4062f01310e84f3-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c223129400b5e1b2c6-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dab4062f01310e84f5-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c223129400b5e1b2c8-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dab4062f01310e84f7-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T090000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c323129400b5e1b2cc-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dab4062f01310e84f9-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c323129400b5e1b2d0-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dbb4062f01310e84fd-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c423129400b5e1b2d2-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dbb4062f01310e84ff-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c423129400b5e1b2d4-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dcb4062f01310e8501-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2161c423129400b5e1b2d6-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib F
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2123dcb4062f01310e8503-472ee-fondamenti-di-biologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Fondamenti di biologia
+LOCATION:Fib L
+DESCRIPTION:Docenti: Graziano Di Giuseppe\, Sergio Tofanelli\, Erika Bellin
+ i\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

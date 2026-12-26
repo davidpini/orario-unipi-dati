@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viticoltura generale ed ampelografia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1be5e66810c30014ea6e0a-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be63c20f71d00c30f8581-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be68220f71d00c30f8590-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be606de12d700f06881ee-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be65823129400b5e14cf8-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be6a05866c600e55dd007-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be606de12d700f06881f0-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be65923129400b5e14cfa-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be6a05866c600e55dd009-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be6a15866c600e55dd00f-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be6a15866c600e55dd015-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be6a15866c600e55dd017-0050g-viticoltura-generale-ed-ampelografia@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Viticoltura generale ed ampelografia
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Claudio D'Onofrio\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

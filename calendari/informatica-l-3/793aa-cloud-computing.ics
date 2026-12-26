@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cloud computing
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afecb23c5781001da2cd0e8-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T130000Z
+DTEND:20270202T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecad4b9218401f0067aa7-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T080000Z
+DTEND:20270204T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c482466d01b4eb9812-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T130000Z
+DTEND:20270209T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2260e46e0249e37586-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T080000Z
+DTEND:20270211T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c482466d01b4eb9814-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2260e46e0249e37588-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c482466d01b4eb9816-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2260e46e0249e3758a-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c582466d01b4eb9818-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2260e46e0249e3758c-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c582466d01b4eb981a-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2260e46e0249e3758e-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c582466d01b4eb981c-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e37590-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c582466d01b4eb981e-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e37592-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e37594-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c682466d01b4eb9822-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e37596-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c782466d01b4eb9824-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e37598-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c782466d01b4eb9826-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e3759a-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c782466d01b4eb9828-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e3759c-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18c782466d01b4eb982a-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a2360e46e0249e3759e-793aa-cloud-computing@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Cloud computing
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Antonio Brogi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

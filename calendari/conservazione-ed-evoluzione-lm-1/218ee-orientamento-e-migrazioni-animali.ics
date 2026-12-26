@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Orientamento e migrazioni animali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112fbcf566b50041504127-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11367fb48fa20019b00b14-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35c1-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2b287fec0014b66c1b-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35c3-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2b287fec0014b66c1e-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35c5-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2b287fec0014b66c20-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35c7-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2c287fec0014b66c22-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35c9-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2c287fec0014b66c24-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35cf-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2c287fec0014b66c2a-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a14ca72f60014cc35d1-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2d287fec0014b66c2c-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a15ca72f60014cc35d3-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2d287fec0014b66c2e-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a15ca72f60014cc35d5-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b2d287fec0014b66c30-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a15ca72f60014cc35d7-218ee-orientamento-e-migrazioni-animali@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Orientamento e migrazioni animali
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

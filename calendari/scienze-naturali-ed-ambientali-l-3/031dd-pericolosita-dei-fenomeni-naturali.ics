@@ -1,0 +1,264 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pericolosità dei fenomeni naturali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112f5a0d2d84001987ee26-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11359dca72f60014cbc7d5-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3bca72f60014cc37fe-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afa287fec0014b66a27-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc3800-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afa287fec0014b66a29-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc3802-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afa287fec0014b66a2b-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc3804-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afb287fec0014b66a2d-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc3806-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afb287fec0014b66a2f-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc380c-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afb287fec0014b66a35-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3cca72f60014cc380f-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afc287fec0014b66a37-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3dca72f60014cc3811-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afc287fec0014b66a39-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3dca72f60014cc3813-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7afc287fec0014b66a3b-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob B
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3dca72f60014cc3815-031dd-pericolosita-dei-fenomeni-naturali@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Pericolosità dei fenomeni naturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Roberto Giannecchini\, Marco Pistolesi\, Laura Gulia\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

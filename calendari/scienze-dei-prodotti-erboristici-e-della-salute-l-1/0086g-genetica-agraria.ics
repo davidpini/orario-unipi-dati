@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genetica agraria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc963413cea004d53f130-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bca045866c600e55dc50c-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bca8a5866c600e55dc528-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc996cd218f00195607d7-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bca3120f71d00c30f7a44-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab1de12d700f06878e0-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc996cd218f00195607d9-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bca3120f71d00c30f7a46-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab1de12d700f06878e2-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc999cd218f00195607df-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab2de12d700f06878e8-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc99acd218f00195607e5-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab2de12d700f06878ee-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc99acd218f00195607e7-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab2de12d700f06878f0-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc99acd218f00195607e9-0086g-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Claudio Pugliesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

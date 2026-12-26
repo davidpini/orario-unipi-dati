@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cell biophysics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d66f893620019def7bf-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc363d-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1cca72f60014cc363f-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1dca72f60014cc3641-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1dca72f60014cc3643-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1dca72f60014cc3645-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1eca72f60014cc364b-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1eca72f60014cc364d-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1eca72f60014cc364f-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1eca72f60014cc3651-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1eca72f60014cc3653-0039e-cell-biophysics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Cell biophysics
+LOCATION:SR D
+DESCRIPTION:Docenti: Ranieri Bizzarri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

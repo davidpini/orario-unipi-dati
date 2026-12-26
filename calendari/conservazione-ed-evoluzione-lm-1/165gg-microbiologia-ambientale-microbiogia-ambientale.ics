@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiologia ambientale - microbiogia ambientale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112f25512b7600142bb2cf-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113341ca72f60014cbc6fb-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f8ca72f60014cc342a-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aae739e1f00a12ae05d-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f8ca72f60014cc342c-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aae739e1f00a12ae062-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f8ca72f60014cc342e-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae067-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f8ca72f60014cc3430-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae06b-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f8ca72f60014cc3432-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae06d-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f9ca72f60014cc3438-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae073-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f9ca72f60014cc343a-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae075-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f9ca72f60014cc343c-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae077-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f9ca72f60014cc343e-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaf739e1f00a12ae079-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f9ca72f60014cc3440-165gg-microbiologia-ambientale-microbiogia-amb
+ ientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Microbiologia ambientale - microbiogia ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Luciano Avio\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

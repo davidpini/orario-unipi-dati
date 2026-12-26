@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiopatologia generale e patologia clinica - fisiopatologia g
+ enerale (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69c389a4f1a400149176ae-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T091000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\, Alfonso Pompella\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c54cdc447e00142abf9d-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T091000Z
+DTEND:20270115T114000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\, Alfonso Pompella\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c6ab8d967b0014f88ef1-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T100000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c38aa4f1a400149176b0-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T091000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\, Alfonso Pompella\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c54cdc447e00142abf9f-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T091000Z
+DTEND:20270122T114000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Alfonso Pompella\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c6ab8d967b0014f88ef3-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T100000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c38aa4f1a400149176b2-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T091000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\, Alfonso Pompella\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c54cdc447e00142abfa1-359ff-fisiopatologia-generale-e-patologia-clin
+ ica-fisiopatologia-generale-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T091000Z
+DTEND:20270129T114000Z
+SUMMARY:Fisiopatologia generale e patologia clinica - fisiopatologia genera
+ le
+LOCATION:PN 2
+DESCRIPTION:Docenti: Federico Pratesi\, Alfonso Pompella\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

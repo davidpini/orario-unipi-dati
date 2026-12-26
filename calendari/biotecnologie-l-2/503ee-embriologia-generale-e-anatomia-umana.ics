@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Embriologia generale e anatomia umana
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b116322280fb1001923c257-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113793f586280014bffe99-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T143000Z
+DTEND:20270219T163000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9c739e1f00a12adf2c-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbcca72f60014cc3cbe-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T143000Z
+DTEND:20270226T163000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9c739e1f00a12adf2e-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbcca72f60014cc3cc0-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T143000Z
+DTEND:20270305T163000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf30-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbcca72f60014cc3cc2-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T143000Z
+DTEND:20270312T163000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf32-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbcca72f60014cc3cc4-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T143000Z
+DTEND:20270319T163000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf34-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf3a-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbeca72f60014cc3ccc-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T133000Z
+DTEND:20270416T153000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf3c-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbeca72f60014cc3cce-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T133000Z
+DTEND:20270423T153000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9d739e1f00a12adf3e-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbeca72f60014cc3cd0-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T133000Z
+DTEND:20270430T153000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9e739e1f00a12adf40-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bbeca72f60014cc3cd2-503ee-embriologia-generale-e-anatomia-umana@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T133000Z
+DTEND:20270507T153000Z
+SUMMARY:Embriologia generale e anatomia umana
+LOCATION:SR D
+DESCRIPTION:Docenti: Nunzia Bernardini\, Michela Ferrucci\, Gabriele Colozz
+ a\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i ca
+ mbi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

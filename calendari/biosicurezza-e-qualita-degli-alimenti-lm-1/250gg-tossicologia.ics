@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tossicologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22734e6810c30014eae52f-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2273cc45a46e00e5784d5d-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T163000Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275069584a2014fb63849-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227382b4062f01310eb28d-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2273f06810c30014eae592-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T163000Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275219584a2014fb6384e-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227382b4062f01310eb28f-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2273f06810c30014eae594-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T163000Z
+SUMMARY:Tossicologia
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Valentina Meucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275219584a2014fb63850-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1967b9ca72f60014cc21c3-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T163000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275219584a2014fb63852-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T110000Z
+DTEND:20270326T123000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275219584a2014fb63854-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1967cd6810c30014ea252b-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T153000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275219584a2014fb63856-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1967dc6810c30014ea252e-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T153000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275229584a2014fb63858-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1967e8f53a1600aba201c6-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T153000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275229584a2014fb6385a-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275229584a2014fb6385c-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275229584a2014fb6385e-250gg-tossicologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Tossicologia (Esercitazione)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Lucia De Marchi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

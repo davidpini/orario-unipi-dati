@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algorithmic game theory
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04155db06e9c0141b38bb5-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04157660e46e0249e3a200-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T150000Z
+DTEND:20270217T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7958ba700000b05b49e2-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66d6810c30014ea43e8-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T150000Z
+DTEND:20270224T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7958ba700000b05b49e4-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66d6810c30014ea43ea-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7958ba700000b05b49e6-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66d6810c30014ea43ec-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7958ba700000b05b49e8-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66d6810c30014ea43ee-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7958ba700000b05b49ea-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66d6810c30014ea43f0-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T170000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43f2-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49ec-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43f4-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49ee-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43f6-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49f0-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43f8-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49f2-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43fa-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49f4-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab66e6810c30014ea43fc-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T160000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7959ba700000b05b49f6-759aa-algorithmic-game-theory@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T140000Z
+SUMMARY:Algorithmic game theory
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giancarlo Bigi\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Statistica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec756c5781001da2ccfde-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T130000Z
+DTEND:20270204T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec59882466d01b4eb861a-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T130000Z
+DTEND:20270205T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bcb06e9c0141b35d10-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T130000Z
+DTEND:20270211T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb98f6-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T130000Z
+DTEND:20270212T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bdb06e9c0141b35d12-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb98f8-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bdb06e9c0141b35d14-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb98fa-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bdb06e9c0141b35d16-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb98fc-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bdb06e9c0141b35d18-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb98fe-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bdb06e9c0141b35d1a-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad582466d01b4eb9900-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19beb06e9c0141b35d1c-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19beb06e9c0141b35d1e-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad782466d01b4eb9904-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19beb06e9c0141b35d20-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad782466d01b4eb9906-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19beb06e9c0141b35d22-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad782466d01b4eb9908-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19beb06e9c0141b35d24-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad782466d01b4eb990a-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bfb06e9c0141b35d26-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad882466d01b4eb990c-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19bfb06e9c0141b35d28-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1ad882466d01b4eb990e-737aa-statistica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Mario Maurelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

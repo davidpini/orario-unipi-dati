@@ -1,0 +1,398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Istituzioni di diritto privato - istituzioni di diritto privat
+ o II
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bbe4c23129400b5e13c44-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc5d220f71d00c30f7726-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2154fed5c31400c375c4e1-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26378ebf2200881cb86f-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ec84feef0019b528c6-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c40a6da60089a7875c-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb871-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528c8-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c40a6da60089a7875e-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb873-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528ca-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c40a6da60089a78760-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb875-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528cc-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c40a6da60089a78762-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb877-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528ce-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb879-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528d0-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c40a6da60089a78766-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26388ebf2200881cb87b-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528d2-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c50a6da60089a78768-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26398ebf2200881cb87d-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528d4-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c50a6da60089a7876a-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26398ebf2200881cb87f-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528d6-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c50a6da60089a7876c-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26398ebf2200881cb881-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ed84feef0019b528d8-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c50a6da60089a7876e-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T064500Z
+DTEND:20270430T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26398ebf2200881cb883-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ee84feef0019b528da-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27c50a6da60089a78770-508nn-istituzioni-di-diritto-privato-istituzio
+ ni-di-diritto-privato-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Istituzioni di diritto privato - istituzioni di diritto privato II
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Francesca Cristiani\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

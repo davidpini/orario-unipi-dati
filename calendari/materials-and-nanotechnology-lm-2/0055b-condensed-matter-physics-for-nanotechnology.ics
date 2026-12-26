@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Condensed matter physics for nanotechnology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac55f7cbec00192ebb646-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fa3de12d700f068b2bd-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea730b06e9c0141b33c15-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56d4e4dd70157f1dbc0-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb3de12d700f068b2c6-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfbc-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56d4e4dd70157f1dbc2-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb3de12d700f068b2c8-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfbe-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56d4e4dd70157f1dbc4-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb3de12d700f068b2ca-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfc0-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56d4e4dd70157f1dbc6-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb3de12d700f068b2cc-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfc2-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56e4e4dd70157f1dbc8-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb3de12d700f068b2ce-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfc4-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7414750e50229a3dfc6-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56e4e4dd70157f1dbca-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb4de12d700f068b2d2-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7424750e50229a3dfc8-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56e4e4dd70157f1dbcc-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb4de12d700f068b2d4-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7424750e50229a3dfca-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56e4e4dd70157f1dbce-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb4de12d700f068b2d6-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7424750e50229a3dfcc-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56f4e4dd70157f1dbd0-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb5de12d700f068b2d8-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7424750e50229a3dfcf-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56f4e4dd70157f1dbd2-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb5de12d700f068b2da-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea7424750e50229a3dfd1-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac56f4e4dd70157f1dbd4-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200fb5de12d700f068b2dc-0055b-condensed-matter-physics-for-nanotechnol
+ ogy@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Condensed matter physics for nanotechnology
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Andrea Tomadin\, Marco Polini\, Davide Rossini\, Fabio
+  Taddei\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

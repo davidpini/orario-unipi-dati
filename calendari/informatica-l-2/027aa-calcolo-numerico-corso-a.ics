@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calcolo numerico (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec69b82466d01b4eb8652-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T100000Z
+DTEND:20270201T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec787adb6790233714f00-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T080000Z
+DTEND:20270204T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff107fa1cab10212c3ca64-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T100000Z
+DTEND:20270208T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cb4899b002084d995e-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T080000Z
+DTEND:20270211T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1080a1cab10212c3ca66-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cc4899b002084d9960-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1080a1cab10212c3ca68-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cc4899b002084d9962-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1080a1cab10212c3ca6a-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cc4899b002084d9964-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1081a1cab10212c3ca6c-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cc4899b002084d9966-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1081a1cab10212c3ca6e-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cd4899b002084d9968-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1081a1cab10212c3ca70-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cd4899b002084d996a-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cd4899b002084d996c-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1081a1cab10212c3ca72-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cd4899b002084d996e-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1081a1cab10212c3ca74-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16cd4899b002084d9970-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1082a1cab10212c3ca76-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16ce4899b002084d9972-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1082a1cab10212c3ca78-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16ce4899b002084d9974-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1082a1cab10212c3ca7a-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16ce4899b002084d9976-027aa-calcolo-numerico-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Gianna Maria Del Corso\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

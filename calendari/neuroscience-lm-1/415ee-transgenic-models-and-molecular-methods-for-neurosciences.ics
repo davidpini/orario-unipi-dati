@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Transgenic models and molecular methods for neurosciences
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11308ee14f760014811ff9-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11340bca72f60014cbc73a-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8c739e1f00a12ade24-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aeb287fec0014b6698c-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8c739e1f00a12ade26-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aeb287fec0014b6698e-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8c739e1f00a12ade28-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aeb287fec0014b66990-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8c739e1f00a12ade2a-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aeb287fec0014b66992-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8c739e1f00a12ade2c-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aeb287fec0014b66994-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8d739e1f00a12ade35-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aec287fec0014b6699a-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8d739e1f00a12ade37-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aec287fec0014b6699c-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8d739e1f00a12ade39-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aec287fec0014b6699e-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a8d739e1f00a12ade3b-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C1
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aec287fec0014b669a0-415ee-transgenic-models-and-molecular-methods-
+ for-neurosciences@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Transgenic models and molecular methods for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Massimo Pasqualetti\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

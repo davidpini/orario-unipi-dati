@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bioinformatica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0d2e393d35a2001938a286-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T123000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e56e1a7e90019bc812a-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T123000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e56e1a7e90019bc812c-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T123000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e56e1a7e90019bc812e-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T123000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12b57033843000286af717-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e56e1a7e90019bc8130-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e57e1a7e90019bc8133-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e57e1a7e90019bc8135-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e57e1a7e90019bc8137-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d2e57e1a7e90019bc8139-303gg-bioinformatica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T113000Z
+SUMMARY:Bioinformatica (Esercitazione)
+LOCATION:Eco Lab Win (26 PC)
+DESCRIPTION:Docenti: Flavia Mascagni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

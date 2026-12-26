@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d030d2d84001987edaa-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11302a44071c0019aabe69-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a42ca72f60014cc385c-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9e739e1f00a12adf49-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a43ca72f60014cc385e-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9e739e1f00a12adf4b-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a43ca72f60014cc3860-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9e739e1f00a12adf4d-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a43ca72f60014cc3862-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9e739e1f00a12adf4f-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a43ca72f60014cc3864-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T183000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9f739e1f00a12adf51-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a44ca72f60014cc386a-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T173000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9f739e1f00a12adf57-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a44ca72f60014cc386c-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T173000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9f739e1f00a12adf59-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a44ca72f60014cc386e-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T173000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9f739e1f00a12adf5b-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a44ca72f60014cc3870-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T173000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9f739e1f00a12adf5d-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a44ca72f60014cc3872-021bb-fisica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T173000Z
+SUMMARY:Fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Pier Giorgio Prada Moroni\n\nOrario non ufficiale\, ag
+ giornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

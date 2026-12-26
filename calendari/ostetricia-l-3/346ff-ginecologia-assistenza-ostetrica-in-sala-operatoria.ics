@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ginecologia - assistenza ostetrica in sala operatoria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a42775ba69f330152b5a654-346ff-ginecologia-assistenza-ostetrica-in-sala
+ -operatoria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Ginecologia - assistenza ostetrica in sala operatoria
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Eleonora Masoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9ed271d9a30b001994b102-346ff-ginecologia-assistenza-ostetrica-in-sala
+ -operatoria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T105000Z
+DTEND:20270113T123000Z
+SUMMARY:Ginecologia - assistenza ostetrica in sala operatoria
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Eleonora Masoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

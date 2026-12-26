@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Implantologia - chirurgia orale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a9a747e1b466a00199e39e2-296ff-implantologia-chirurgia-orale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T183000Z
+SUMMARY:Implantologia - chirurgia orale
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Antonio Barone\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9a74895a39480069690625-296ff-implantologia-chirurgia-orale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T183000Z
+SUMMARY:Implantologia - chirurgia orale
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Antonio Barone\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

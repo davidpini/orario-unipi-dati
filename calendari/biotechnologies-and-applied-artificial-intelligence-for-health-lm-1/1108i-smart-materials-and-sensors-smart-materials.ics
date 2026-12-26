@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smart materials and sensors - smart materials
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112de4512b7600142bb29a-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135056810c30014e9cf58-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a21ca72f60014cc367c-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3d287fec0014b66cd7-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a21ca72f60014cc367e-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3d287fec0014b66cd9-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a22ca72f60014cc3680-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3e287fec0014b66cdb-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a22ca72f60014cc3682-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3e287fec0014b66cdd-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a22ca72f60014cc3684-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3e287fec0014b66cdf-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a23ca72f60014cc368a-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3f287fec0014b66ce5-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a23ca72f60014cc368e-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3f287fec0014b66ce7-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a23ca72f60014cc3695-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3f287fec0014b66ce9-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a23ca72f60014cc3699-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3f287fec0014b66ceb-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a23ca72f60014cc369b-1108i-smart-materials-and-sensors-smart-materi
+ als@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Smart materials and sensors - smart materials
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giovanni Vozzi\, Mauro Di Stasi\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

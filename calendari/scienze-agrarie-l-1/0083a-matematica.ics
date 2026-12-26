@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Matematica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fb8555866c600e55debfb-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89d6810c30014ea85a0-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89d6810c30014ea85a2-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89d6810c30014ea85a4-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89d6810c30014ea85a6-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89d6810c30014ea85a8-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89e6810c30014ea85aa-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89e6810c30014ea85ac-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89e6810c30014ea85ae-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fb89e6810c30014ea85b0-0083a-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Agnese Prinari\, Elisabetta Chiodaroli\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+END:VCALENDAR

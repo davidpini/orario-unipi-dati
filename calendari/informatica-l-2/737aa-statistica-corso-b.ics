@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Statistica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec75c82466d01b4eb8678-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T130000Z
+DTEND:20270204T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec5a4759ec9020f58a6ff-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T130000Z
+DTEND:20270205T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a54899b002084d9a0b-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T130000Z
+DTEND:20270211T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9e82466d01b4eb989c-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T130000Z
+DTEND:20270212T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a64899b002084d9a0d-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9e82466d01b4eb989e-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a64899b002084d9a0f-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9e82466d01b4eb98a0-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a64899b002084d9a11-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9e82466d01b4eb98a2-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a64899b002084d9a13-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9e82466d01b4eb98a4-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a64899b002084d9a15-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a9f82466d01b4eb98a6-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a74899b002084d9a17-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a74899b002084d9a19-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa082466d01b4eb98aa-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a74899b002084d9a1b-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa082466d01b4eb98ac-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a74899b002084d9a1d-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa182466d01b4eb98ae-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a74899b002084d9a1f-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa182466d01b4eb98b0-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a84899b002084d9a21-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa182466d01b4eb98b2-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19a84899b002084d9a23-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1aa182466d01b4eb98b4-737aa-statistica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Statistica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Silvia Benvenuti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

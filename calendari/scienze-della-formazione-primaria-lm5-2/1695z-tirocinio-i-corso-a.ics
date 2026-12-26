@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tirocinio I (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2295f2d17f8a00ad9735b6-1695z-tirocinio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T131500Z
+DTEND:20270222T181500Z
+SUMMARY:Tirocinio I (Stage)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Mariagiuseppina Basile\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2296486810c30014eaee71-1695z-tirocinio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T181500Z
+SUMMARY:Tirocinio I (Stage)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Mariagiuseppina Basile\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22967db4062f01310ebacc-1695z-tirocinio-i-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T171500Z
+SUMMARY:Tirocinio I (Stage)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Mariagiuseppina Basile\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

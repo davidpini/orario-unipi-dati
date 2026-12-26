@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sociologia e statistica applicate alla sanità - sociologia de
+ i processi culturali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad73a1ebeceea015cb76850-0012q-sociologia-e-statistica-applicate-alla-s
+ anita-sociologia-dei-processi-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T093000Z
+DTEND:20270107T123000Z
+SUMMARY:Sociologia e statistica applicate alla sanità - sociologia dei pro
+ cessi culturali
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2245016810c30014ead6d8-0012q-sociologia-e-statistica-applicate-alla-s
+ anita-sociologia-dei-processi-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T100000Z
+SUMMARY:Sociologia e statistica applicate alla sanità - sociologia dei pro
+ cessi culturali
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2245e2d17f8a00ad971c57-0012q-sociologia-e-statistica-applicate-alla-s
+ anita-sociologia-dei-processi-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T160000Z
+DTEND:20270120T183000Z
+SUMMARY:Sociologia e statistica applicate alla sanità - sociologia dei pro
+ cessi culturali
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Rosella Fascetti\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Social behaviour and cognition in mammals
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c82e14f760014811dc6-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113656e8445400146fd440-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76caba700000b05b48b5-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b54287fec0014b66d95-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76caba700000b05b48b7-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b54287fec0014b66d97-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76caba700000b05b48b9-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b54287fec0014b66d99-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76caba700000b05b48bb-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b54287fec0014b66d9b-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76caba700000b05b48bd-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b55287fec0014b66d9d-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cbba700000b05b48c1-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b55287fec0014b66da5-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cbba700000b05b48c3-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b55287fec0014b66da7-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cbba700000b05b48c5-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b56287fec0014b66da9-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cbba700000b05b48c7-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b56287fec0014b66dab-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cbba700000b05b48c9-500ee-social-behaviour-and-cognition-in-mammal
+ s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Social behaviour and cognition in mammals
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisabetta Palagi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

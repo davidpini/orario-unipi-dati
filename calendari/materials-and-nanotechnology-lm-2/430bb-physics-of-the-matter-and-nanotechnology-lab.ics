@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Physics of the matter and nanotechnology lab
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc20be01804c0161850f35-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc379d01804c0161851603-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae19ff38f7012d8702ea-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d1b06e9c0141b3024c-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b3793e580177f22fd2-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2b82466d01b4eb7e6e-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d1b06e9c0141b3024f-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b3793e580177f22fd4-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2b82466d01b4eb7e70-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d1b06e9c0141b30251-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b3793e580177f22fd6-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2b82466d01b4eb7e72-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d2b06e9c0141b30253-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b4793e580177f22fd8-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2b82466d01b4eb7e74-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d2b06e9c0141b30255-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b4793e580177f22fda-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T113000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2b82466d01b4eb7e76-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T173000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b4793e580177f22fdc-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2c82466d01b4eb7e78-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d2b06e9c0141b30259-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b4793e580177f22fde-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2c82466d01b4eb7e7a-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d2b06e9c0141b3025b-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b5793e580177f22fe0-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2c82466d01b4eb7e7c-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d3b06e9c0141b3025d-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b5793e580177f22fe2-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2c82466d01b4eb7e7e-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d3b06e9c0141b3025f-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b5793e580177f22fe4-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2c82466d01b4eb7e80-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d3b06e9c0141b30261-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37b5793e580177f22fe6-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T103000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fib O
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeae2d82466d01b4eb7e82-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc20d4b06e9c0141b30263-430bb-physics-of-the-matter-and-nanotechnology
+ -lab@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T163000Z
+SUMMARY:Physics of the matter and nanotechnology lab
+LOCATION:Fis Lab IV OQ
+DESCRIPTION:Docenti: Dario Pisignano\, Francesca Cella Zanacchi\n\nOrario n
+ on ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orar
+ io Unipi.
+END:VEVENT
+END:VCALENDAR

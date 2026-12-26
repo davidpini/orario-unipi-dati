@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia viticola e certificazione genetico-sanitaria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fde95de12d700f068a835-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea5b6810c30014ea6f3f-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beaecde12d700f068830e-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bee8d5866c600e55dd200-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1e20f71d00c30fa9f7-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7b20f71d00c30f86ac-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb07413cea004d53fe26-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea68cef0600d21e95d5-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1e20f71d00c30fa9f9-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7b20f71d00c30f86ae-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb08413cea004d53fe28-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea68cef0600d21e95d7-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1e20f71d00c30fa9fb-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7b20f71d00c30f86b0-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb08413cea004d53fe2a-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T110000Z
+DTEND:20270322T123000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea78cef0600d21e95d9-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea78cef0600d21e95db-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1e20f71d00c30fa9fd-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7b20f71d00c30f86b2-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb08413cea004d53fe2c-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea78cef0600d21e95dd-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1f20f71d00c30fa9ff-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7b20f71d00c30f86b4-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb08413cea004d53fe2e-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beea78cef0600d21e95df-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fdf1f20f71d00c30faa01-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bea7c20f71d00c30f86b6-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb09413cea004d53fe30-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1becd0cd218f00195615c0-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed5a20f71d00c30f873a-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bedb2cd218f00195615f8-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bee14de12d700f06883c2-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1becea6810c30014ea7033-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed8c8cef0600d21e95b0-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bedda5866c600e55dd1e0-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bee375866c600e55dd1f8-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1becea6810c30014ea7035-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed8c8cef0600d21e95b4-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bedda5866c600e55dd1e2-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bee375866c600e55dd1fa-192gg-patologia-viticola-e-certificazione-gene
+ tico-sanitaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:Patologia viticola e certificazione genetico-sanitaria (Esercitazio
+ ne)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Cristina Nali\, Samuele Risoli\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

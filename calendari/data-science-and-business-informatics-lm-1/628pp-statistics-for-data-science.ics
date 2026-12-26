@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Statistics for data science
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e9010d1409e00198b2663-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e903e7604250014f6713f-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T100000Z
+DTEND:20270218T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e909213cfec007dc6adfb-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed56810c30014ea3771-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77923129400b5e127e4-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T100000Z
+DTEND:20270225T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb4cd218f001956154e-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed56810c30014ea3773-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77923129400b5e127e6-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T100000Z
+DTEND:20270304T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb4cd218f0019561550-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed56810c30014ea3775-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77923129400b5e127e8-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T100000Z
+DTEND:20270311T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb5cd218f0019561552-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed56810c30014ea3777-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127ea-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T100000Z
+DTEND:20270318T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb5cd218f0019561554-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed56810c30014ea3779-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127ec-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T100000Z
+DTEND:20270325T120000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127ee-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb7cd218f0019561558-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed76810c30014ea377d-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127f0-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb7cd218f001956155b-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed76810c30014ea377f-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127f2-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb7cd218f001956155d-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed76810c30014ea3781-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127f4-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb7cd218f001956155f-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed86810c30014ea3783-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127f6-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T090000Z
+DTEND:20270429T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb8cd218f0019561561-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed86810c30014ea3785-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab77a23129400b5e127f8-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T090000Z
+DTEND:20270506T110000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bebb8cd218f0019561563-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T070000Z
+DTEND:20270507T090000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ed86810c30014ea3787-628pp-statistics-for-data-science@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T140000Z
+SUMMARY:Statistics for data science
+LOCATION:Fib C
+DESCRIPTION:Docenti: Salvatore Ruggieri\, Valentina Lorenzoni\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hadron collider physics / fisica AI collisionatori adronici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b200adad17f8a00ad96dc13-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae947793e580177f20dd0-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afc23129400b5e18392-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9547cbec00192ebc281-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afc23129400b5e18394-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9557cbec00192ebc283-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afc23129400b5e18396-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9557cbec00192ebc285-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e18398-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9557cbec00192ebc287-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e1839a-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9557cbec00192ebc289-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e1839c-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9567cbec00192ebc28d-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e1839e-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9567cbec00192ebc28f-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e183a0-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9567cbec00192ebc291-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e183a2-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9577cbec00192ebc293-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afd23129400b5e183a4-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9577cbec00192ebc295-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200afe23129400b5e183a6-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9577cbec00192ebc297-201bb-hadron-collider-physics-fisica-ai-collis
+ ionatori-adronici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Hadron collider physics / fisica AI collisionatori adronici
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Sandra Leone\, Vincenzo Cavasinni\, Silvio Donato\n\nO
+ rario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi ap
+ ri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

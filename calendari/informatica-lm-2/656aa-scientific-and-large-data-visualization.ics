@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scientific and large data visualization
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04194482466d01b4ebc7c4-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0418eb82466d01b4ebc798-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a356810c30014ea35d2-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f76810c30014ea48ce-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a356810c30014ea35d4-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f76810c30014ea48d0-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a356810c30014ea35d6-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f86810c30014ea48d2-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a356810c30014ea35d8-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f86810c30014ea48d4-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a356810c30014ea35da-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f86810c30014ea48d6-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f86810c30014ea48d8-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a366810c30014ea35dc-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f96810c30014ea48da-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a366810c30014ea35de-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f96810c30014ea48dc-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a366810c30014ea35e0-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f96810c30014ea48de-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a366810c30014ea35e2-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f96810c30014ea48e0-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a376810c30014ea35e4-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3f96810c30014ea48e2-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a376810c30014ea35e6-656aa-scientific-and-large-data-visualization@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T160000Z
+SUMMARY:Scientific and large data visualization
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Massimiliano Corsini\, Daniela Giorgi\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

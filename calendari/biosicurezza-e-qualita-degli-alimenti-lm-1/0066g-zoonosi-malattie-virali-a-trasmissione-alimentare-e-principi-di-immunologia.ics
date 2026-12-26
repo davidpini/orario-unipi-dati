@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoonosi\, malattie virali a trasmissione alimentare e principi
+  di immunologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2269f520f71d00c30ff854-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226b5420f71d00c30ff88e-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274bf6810c30014eae60b-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a1f1caebb01595f9094-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd6d17f8a00ad97287c-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d5b4062f01310eb3ae-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f9096-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd6d17f8a00ad97287e-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d6b4062f01310eb3b0-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f9098-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T110000Z
+DTEND:20270322T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd7d17f8a00ad972880-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T131500Z
+DTEND:20270322T144500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d6b4062f01310eb3b2-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d6b4062f01310eb3b4-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f909a-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd7d17f8a00ad972882-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d6b4062f01310eb3b6-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f909c-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd7d17f8a00ad972884-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T121500Z
+DTEND:20270412T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d6b4062f01310eb3b8-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f909e-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd8d17f8a00ad972886-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d7b4062f01310eb3ba-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f90a0-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd8d17f8a00ad972888-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d7b4062f01310eb3bc-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f90a2-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd8d17f8a00ad97288a-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2274d7b4062f01310eb3be-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226a201caebb01595f90a4-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226bd8d17f8a00ad97288c-0066g-zoonosi-malattie-virali-a-trasmissione-a
+ limentare-e-principi-di-immunologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T134500Z
+SUMMARY:Zoonosi\, malattie virali a trasmissione alimentare e principi di i
+ mmunologia
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Mario Forzan\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduzione alla fisica subnucleare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af44ed81d60330014aee438-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f4e45de850119c10c26-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T153000Z
+DTEND:20270219T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee545de850119c10bf1-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f59e592e301083eca30-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T153000Z
+DTEND:20270226T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bf3-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f59e592e301083eca32-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T153000Z
+DTEND:20270305T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bf5-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5ae592e301083eca34-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T153000Z
+DTEND:20270312T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bf7-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5ae592e301083eca36-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bf9-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bfb-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5be592e301083eca3a-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T143000Z
+DTEND:20270402T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee645de850119c10bfd-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5ce592e301083eca3c-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T143000Z
+DTEND:20270409T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee745de850119c10bff-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5ce592e301083eca3e-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T143000Z
+DTEND:20270416T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee745de850119c10c01-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5ce592e301083eca40-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T143000Z
+DTEND:20270423T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee745de850119c10c03-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5de592e301083eca42-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T143000Z
+DTEND:20270430T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ee745de850119c10c05-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44f5de592e301083eca45-250bb-introduzione-alla-fisica-subnucleare@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T143000Z
+DTEND:20270507T163000Z
+SUMMARY:Introduzione alla fisica subnucleare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Gianluca Lamanna\, Eugenio Paoloni\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

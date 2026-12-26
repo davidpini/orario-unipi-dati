@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduzione all'intelligenza artificiale (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec7f3b9218401f00679db-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T100000Z
+DTEND:20270202T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec854c5781001da2cd025-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T100000Z
+DTEND:20270204T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e37524-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T100000Z
+DTEND:20270209T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ca1cab10212c3ccb5-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T100000Z
+DTEND:20270211T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e37526-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ca1cab10212c3ccb7-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T100000Z
+DTEND:20270218T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e37528-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0da1cab10212c3ccb9-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T100000Z
+DTEND:20270225T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e3752a-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0da1cab10212c3ccbb-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T100000Z
+DTEND:20270304T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e3752c-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0da1cab10212c3ccbd-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T100000Z
+DTEND:20270311T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e3752e-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0da1cab10212c3ccbf-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T100000Z
+DTEND:20270318T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189c60e46e0249e37530-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0da1cab10212c3ccc1-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T100000Z
+DTEND:20270325T120000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ea1cab10212c3ccc3-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189d60e46e0249e37534-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ea1cab10212c3ccc5-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189d60e46e0249e37536-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ea1cab10212c3ccc7-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189d60e46e0249e37538-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ea1cab10212c3ccc9-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189e60e46e0249e3753a-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0ea1cab10212c3cccb-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T090000Z
+DTEND:20270429T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff189e60e46e0249e3753c-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T090000Z
+DTEND:20270504T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a0fa1cab10212c3cccd-586aa-introduzione-all-intelligenza-artificial
+ e-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T090000Z
+DTEND:20270506T110000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Claudio Gallicchio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

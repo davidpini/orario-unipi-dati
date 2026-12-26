@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia e patologia generale - fisiologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a3a3fac5f978a007956ec10-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T151000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a3ffb5f978a007956ec16-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 2
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a4004fd718d0061069316-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T151000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:PN 6
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a40bebb83850019f10a0f-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T160000Z
+DTEND:20270119T183000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a40c3568bd200144a69ae-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T151000Z
+DTEND:20270121T165000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a40ca66217d0056ae458b-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T151000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a40cf66217d0056ae458d-006fe-fisiologia-e-patologia-generale-fisiolog
+ ia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T151000Z
+SUMMARY:Fisiologia e patologia generale - fisiologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Laura Sebastiani\, Ugo Faraguna\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

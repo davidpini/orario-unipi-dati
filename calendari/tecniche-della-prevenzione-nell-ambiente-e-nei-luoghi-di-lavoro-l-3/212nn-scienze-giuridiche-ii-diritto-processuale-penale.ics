@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze giuridiche II - diritto processuale penale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b041ad8b06e9c0141b38d9e-212nn-scienze-giuridiche-ii-diritto-processual
+ e-penale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T151000Z
+SUMMARY:Scienze giuridiche II - diritto processuale penale
+LOCATION:SMed Pat
+DESCRIPTION:Docenti: Nicola Di Noia\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041ad9b06e9c0141b38da0-212nn-scienze-giuridiche-ii-diritto-processual
+ e-penale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T151000Z
+SUMMARY:Scienze giuridiche II - diritto processuale penale
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Nicola Di Noia\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041ad9b06e9c0141b38da4-212nn-scienze-giuridiche-ii-diritto-processual
+ e-penale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T151000Z
+SUMMARY:Scienze giuridiche II - diritto processuale penale
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Nicola Di Noia\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041ad8b06e9c0141b38d98-212nn-scienze-giuridiche-ii-diritto-processual
+ e-penale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T165000Z
+SUMMARY:Scienze giuridiche II - diritto processuale penale
+LOCATION:SMed Pat
+DESCRIPTION:Docenti: Nicola Di Noia\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

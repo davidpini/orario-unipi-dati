@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto internazionale (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112111512b7600142baffe-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1132716810c30014e9ce9d-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb0cbcd218f001955fbfb-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23daeca33e0019b97f03-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259a98d79700931fee43-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a0eca33e0019b982be-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dbeca33e0019b97f05-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259a98d79700931fee45-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a1eca33e0019b982c0-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dbeca33e0019b97f07-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259a98d79700931fee47-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a1eca33e0019b982c2-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dbeca33e0019b97f09-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259a98d79700931fee49-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a1eca33e0019b982c4-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dbeca33e0019b97f0b-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259a98d79700931fee4b-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a1eca33e0019b982c6-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a2eca33e0019b982c8-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dbeca33e0019b97f0d-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259c98d79700931fee4f-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a2eca33e0019b982ca-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dceca33e0019b97f0f-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259c98d79700931fee51-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a2eca33e0019b982cc-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dceca33e0019b97f11-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259d98d79700931fee53-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a2eca33e0019b982ce-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dceca33e0019b97f13-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259d98d79700931fee55-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a3eca33e0019b982d0-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dceca33e0019b97f15-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259d98d79700931fee57-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a3eca33e0019b982d2-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ddeca33e0019b97f17-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259d98d79700931fee59-483nn-diritto-internazionale-corso-b@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto internazionale
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Matteo Del Chicca\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

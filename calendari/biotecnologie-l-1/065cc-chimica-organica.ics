@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica organica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1128d80d2d84001987ec64-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1133ebf586280014bffdb6-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T123000Z
+DTEND:20270218T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76baba700000b05b4806-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0c287fec0014b66ae2-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T123000Z
+DTEND:20270225T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76baba700000b05b4808-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0c287fec0014b66ae4-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T123000Z
+DTEND:20270304T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76baba700000b05b480a-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0d287fec0014b66ae6-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T123000Z
+DTEND:20270311T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76baba700000b05b480c-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0d287fec0014b66ae8-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T123000Z
+DTEND:20270318T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76baba700000b05b480e-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0d287fec0014b66aea-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T123000Z
+DTEND:20270325T143000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bbba700000b05b4812-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0e287fec0014b66af0-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T113000Z
+DTEND:20270415T133000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bbba700000b05b4814-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0e287fec0014b66af2-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T113000Z
+DTEND:20270422T133000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bbba700000b05b4816-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0e287fec0014b66af5-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T113000Z
+DTEND:20270429T133000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bcba700000b05b4818-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0e287fec0014b66af7-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bcba700000b05b481a-065cc-chimica-organica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Chimica organica
+LOCATION:SR C1
+DESCRIPTION:Docenti: Mauro Pineschi\, Andrea Mezzetta\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

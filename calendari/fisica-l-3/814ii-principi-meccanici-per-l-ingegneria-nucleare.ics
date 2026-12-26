@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi meccanici per l'ingegneria nucleare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af44b0e45de850119c10b1e-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20113d413cea004d54310c-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b23e592e301083ec940-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201149d17f8a00ad96dd58-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b23e592e301083ec942-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201149d17f8a00ad96dd5a-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b23e592e301083ec944-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114ad17f8a00ad96dd5c-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b23e592e301083ec946-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114ad17f8a00ad96dd5e-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b24e592e301083ec948-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b24e592e301083ec94a-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114bd17f8a00ad96dd62-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b24e592e301083ec94c-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114cd17f8a00ad96dd64-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b24e592e301083ec94e-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114cd17f8a00ad96dd66-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b24e592e301083ec950-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114cd17f8a00ad96dd68-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b25e592e301083ec952-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114cd17f8a00ad96dd6a-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44b25e592e301083ec954-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20114cd17f8a00ad96dd6c-814ii-principi-meccanici-per-l-ingegneria-nucl
+ eare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Principi meccanici per l'ingegneria nucleare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Rosa Lo Frano\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

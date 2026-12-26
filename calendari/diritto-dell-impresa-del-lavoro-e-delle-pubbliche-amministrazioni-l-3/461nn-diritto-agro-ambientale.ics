@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto agro-ambientale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11391c2881d80019b724e5-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb30c413cea004d53eabc-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc8e2413cea004d53f114-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b198d79700931feee7-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269ceca33e0019b982a3-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a275e173b430014c6b753-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b298d79700931feee9-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269ceca33e0019b982a5-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a275f173b430014c6b755-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b298d79700931feeeb-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269deca33e0019b982a7-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a275f173b430014c6b757-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b298d79700931feeed-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269deca33e0019b982a9-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a275f173b430014c6b759-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b298d79700931feeef-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269deca33e0019b982ab-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a275f173b430014c6b75b-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269eeca33e0019b982ad-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2760173b430014c6b75d-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b498d79700931feef3-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269eeca33e0019b982af-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2760173b430014c6b75f-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b498d79700931feef5-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269eeca33e0019b982b1-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2760173b430014c6b761-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b498d79700931feef7-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269feca33e0019b982b3-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2760173b430014c6b763-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b498d79700931feef9-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269feca33e0019b982b5-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2761173b430014c6b765-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b598d79700931feefb-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a269feca33e0019b982b7-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2761173b430014c6b767-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b598d79700931feefd-461nn-diritto-agro-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto agro-ambientale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Eloisa Cristiani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

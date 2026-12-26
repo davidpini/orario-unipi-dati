@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ordinamento giudiziario italiano e comparato
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1127e3c4f5d30014ad5f45-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113ffee8445400146fd8c5-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb74123129400b5e13908-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2308173b430014c6b428-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24ff98d79700931fea7b-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26308ebf2200881cb81e-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2308173b430014c6b42a-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250098d79700931fea7d-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26308ebf2200881cb820-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2308173b430014c6b42c-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250098d79700931fea7f-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb822-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2308173b430014c6b42e-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250098d79700931fea81-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb824-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2308173b430014c6b430-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250098d79700931fea83-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb826-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb828-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b432-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea87-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb82a-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b434-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea89-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26318ebf2200881cb82c-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b436-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea8b-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26328ebf2200881cb82e-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b438-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea8d-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26328ebf2200881cb830-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b43a-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea8f-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26328ebf2200881cb832-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap II
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2309173b430014c6b43c-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap III
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250198d79700931fea91-148nn-ordinamento-giudiziario-italiano-e-compa
+ rato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Ordinamento giudiziario italiano e comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Francesco Dal Canto\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

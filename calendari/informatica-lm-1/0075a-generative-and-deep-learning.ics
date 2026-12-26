@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Generative and deep learning
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04094b82466d01b4ebc1ef-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b040940a1cab10212c3f8a6-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04093ab06e9c0141b38797-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T100000Z
+DTEND:20270218T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8090ba700000b05b4be0-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b4739e1f00a12ae8e5-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2526810c30014ea4815-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T100000Z
+DTEND:20270225T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8091ba700000b05b4be2-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b4739e1f00a12ae8e7-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2526810c30014ea4817-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T100000Z
+DTEND:20270304T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8091ba700000b05b4be4-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b4739e1f00a12ae8e9-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2526810c30014ea4819-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T100000Z
+DTEND:20270311T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8091ba700000b05b4be6-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b4739e1f00a12ae8eb-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea481b-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T100000Z
+DTEND:20270318T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8091ba700000b05b4be8-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b4739e1f00a12ae8ed-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T150000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea481d-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T100000Z
+DTEND:20270325T120000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8ef-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea481f-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8093ba700000b05b4bec-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8f1-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea4821-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8093ba700000b05b4bef-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8f3-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea4823-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8093ba700000b05b4bf4-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8f5-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2536810c30014ea4825-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8094ba700000b05b4bf6-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8f7-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2546810c30014ea4827-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T090000Z
+DTEND:20270429T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8094ba700000b05b4bf8-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a81b5739e1f00a12ae8f9-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2546810c30014ea4829-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T090000Z
+DTEND:20270506T110000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8094ba700000b05b4bfa-0075a-generative-and-deep-learning@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T140000Z
+SUMMARY:Generative and deep learning
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

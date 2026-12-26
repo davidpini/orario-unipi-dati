@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia e patologia generale - patologia generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a3a25b0bb83850019f10644-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a2608f11f41005636cc61-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a25fc3bda95005692b555-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a261566217d0056ae42dc-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a262f568bd200144a676e-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a263b454e6a001928ff04-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a26473bda95005692b55c-012ef-fisiologia-e-patologia-generale-patologi
+ a-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T151000Z
+SUMMARY:Fisiologia e patologia generale - patologia generale
+LOCATION:PN 4
+DESCRIPTION:Docenti: Gabriella Cavallini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Organizzazione aziendale e biomateriali e tecnologie biomedich
+ e - biomateriali e tecnologie biomediche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b06f82c4f4c7902e2b88190-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-biomateriali-e-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T160000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - b
+ iomateriali e tecnologie biomediche
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Serena Danti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06f82c4f4c7902e2b8818e-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-biomateriali-e-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - b
+ iomateriali e tecnologie biomediche
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Serena Danti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06f82c4f4c7902e2b88192-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-biomateriali-e-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T160000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - b
+ iomateriali e tecnologie biomediche
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Serena Danti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06f82c4f4c7902e2b88194-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-biomateriali-e-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - b
+ iomateriali e tecnologie biomediche
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Serena Danti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06f82c4f4c7902e2b88196-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-biomateriali-e-tecnologie-biomediche@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T160000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - b
+ iomateriali e tecnologie biomediche
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Serena Danti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotecnologie per il risanamento ambientale - biotecnologie pe
+ r il recupero ambientale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113354f586280014bffd54-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T163000Z
+DTEND:20270217T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae254-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T163000Z
+DTEND:20270224T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae256-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T163000Z
+DTEND:20270303T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae258-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T163000Z
+DTEND:20270310T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae25a-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T163000Z
+DTEND:20270317T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae25c-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T163000Z
+DTEND:20270324T183000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ace739e1f00a12ae262-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T153000Z
+DTEND:20270414T173000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acf739e1f00a12ae264-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T153000Z
+DTEND:20270421T173000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acf739e1f00a12ae266-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T153000Z
+DTEND:20270428T173000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acf739e1f00a12ae268-150ee-biotecnologie-per-il-risanamento-ambient
+ ale-biotecnologie-per-il-recupero-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T153000Z
+DTEND:20270505T173000Z
+SUMMARY:Biotecnologie per il risanamento ambientale - biotecnologie per il 
+ recupero ambientale
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Simona Di Gregorio\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

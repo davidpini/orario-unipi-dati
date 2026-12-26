@@ -1,0 +1,396 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto penale d'impresa
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1126240d2d84001987ec04-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T163000Z
+DTEND:20270215T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113ef7ca72f60014cbcb80-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb97d23129400b5e13962-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2337173b430014c6b61c-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T163000Z
+DTEND:20270222T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253e98d79700931fec9a-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265f8ebf2200881cb9f7-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2337173b430014c6b61e-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T163000Z
+DTEND:20270301T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253e98d79700931fec9c-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265f8ebf2200881cb9f9-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2337173b430014c6b620-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T163000Z
+DTEND:20270308T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253e98d79700931fec9e-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265f8ebf2200881cb9fb-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2337173b430014c6b622-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T163000Z
+DTEND:20270315T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253e98d79700931feca0-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265f8ebf2200881cb9fd-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2337173b430014c6b624-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T163000Z
+DTEND:20270322T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253e98d79700931feca2-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T180000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a265f8ebf2200881cb9ff-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26608ebf2200881cba01-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2338173b430014c6b626-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T153000Z
+DTEND:20270405T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254098d79700931feca6-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T153000Z
+DTEND:20270406T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26608ebf2200881cba04-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2338173b430014c6b628-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T153000Z
+DTEND:20270412T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254098d79700931feca8-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26608ebf2200881cba08-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2338173b430014c6b62a-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T153000Z
+DTEND:20270419T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254098d79700931fecaa-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26608ebf2200881cba0d-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2338173b430014c6b62c-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T153000Z
+DTEND:20270426T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254098d79700931fecac-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26618ebf2200881cba12-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2338173b430014c6b62e-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T153000Z
+DTEND:20270503T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254198d79700931fecae-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26618ebf2200881cba17-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap I
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2339173b430014c6b630-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T153000Z
+DTEND:20270510T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap II
+DESCRIPTION:Docenti: Alberto Gargani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a254198d79700931fecb0-558nn-diritto-penale-d-impresa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T170000Z
+SUMMARY:Diritto penale d'impresa
+LOCATION:Sap III
+DESCRIPTION:Docenti: Alberto Gargani\, Riccardo Martini\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

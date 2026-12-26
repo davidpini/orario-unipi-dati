@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di chimica organica III
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab25251efa271001463eff2-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T080000Z
+DTEND:20270107T120000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab253241bf2b10019672665-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T173000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab2529261afd10014f192e8-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T080000Z
+DTEND:20270108T120000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab253471bf2b10019672678-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T173000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab2529261afd10014f192ea-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T080000Z
+DTEND:20270111T120000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab253471bf2b1001967267a-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T173000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab2529261afd10014f192ec-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T080000Z
+DTEND:20270112T120000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab253471bf2b1001967267c-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T173000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab2529261afd10014f192ee-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T080000Z
+DTEND:20270113T120000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab253471bf2b1001967267e-196cc-laboratorio-di-chimica-organica-iii@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T173000Z
+SUMMARY:Laboratorio di chimica organica III (Laboratorio)
+LOCATION:Chimica - Laboratorio 128
+DESCRIPTION:Docenti: Alessandro Mandoli\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

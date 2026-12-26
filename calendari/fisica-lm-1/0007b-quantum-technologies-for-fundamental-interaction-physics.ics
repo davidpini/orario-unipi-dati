@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum technologies for fundamental interaction physics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afade78ff38f7012d869fb6-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d80405663b00142586cb-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa79413cea004d542b00-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T153000Z
+DTEND:20270216T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8b793e580177f209d7-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81b84feef0019b503f0-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf58b9218401f0067181-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T153000Z
+DTEND:20270223T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8b793e580177f209d9-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81b84feef0019b503f2-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf59b9218401f0067183-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T153000Z
+DTEND:20270302T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8b793e580177f209db-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81c84feef0019b503f4-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5bb9218401f0067185-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T153000Z
+DTEND:20270309T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8c793e580177f209dd-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81c84feef0019b503f6-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5bb9218401f0067187-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T153000Z
+DTEND:20270316T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8c793e580177f209df-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T153000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81c84feef0019b503f8-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T123000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5cb9218401f0067189-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T153000Z
+DTEND:20270323T183000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8c793e580177f209e1-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T113000Z
+DTEND:20270405T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81d84feef0019b503fc-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5cb9218401f006718d-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T143000Z
+DTEND:20270406T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8c793e580177f209e3-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81d84feef0019b503fe-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5db9218401f006718f-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T143000Z
+DTEND:20270413T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8d793e580177f209e5-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81d84feef0019b50400-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5db9218401f0067191-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T143000Z
+DTEND:20270420T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8d793e580177f209e7-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81e84feef0019b50402-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5db9218401f0067193-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T143000Z
+DTEND:20270427T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8d793e580177f209e9-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81e84feef0019b50404-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5eb9218401f0067197-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T143000Z
+DTEND:20270504T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afade8d793e580177f209eb-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T143000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28d81e84feef0019b50406-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T113000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf5eb9218401f00671a4-0007b-quantum-technologies-for-fundamental-int
+ eraction-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T143000Z
+DTEND:20270511T173000Z
+SUMMARY:Quantum technologies for fundamental interaction physics
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giovanni Signorelli\, Andrea Tartari\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

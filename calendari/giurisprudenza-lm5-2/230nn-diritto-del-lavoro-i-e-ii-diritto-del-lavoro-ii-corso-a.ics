@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto del lavoro I e II - diritto del lavoro II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11215d512b7600142bb004-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc6a423129400b5e13f06-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21516e23129400b5e1b00e-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f35-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2765173b430014c6b789-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b71eca33e0019b98595-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f37-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2765173b430014c6b78b-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b71eca33e0019b98597-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f39-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2765173b430014c6b78d-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b71eca33e0019b98599-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f3b-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2765173b430014c6b78f-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b71eca33e0019b9859b-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f3d-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2766173b430014c6b791-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2766173b430014c6b793-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b73eca33e0019b9859f-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e0eca33e0019b97f3f-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2766173b430014c6b795-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b73eca33e0019b985a1-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e1eca33e0019b97f41-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2766173b430014c6b797-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b73eca33e0019b985a3-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e1eca33e0019b97f43-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2766173b430014c6b799-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b73eca33e0019b985a5-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e1eca33e0019b97f45-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2767173b430014c6b79b-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b74eca33e0019b985a7-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e1eca33e0019b97f47-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2767173b430014c6b79d-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b74eca33e0019b985a9-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e1eca33e0019b97f49-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia B1
+DESCRIPTION:Docenti: Simone D'Ascola\, Pasqualino Albi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Medicina legale e audiologia applicata - medicina legale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a67636c4a2373001968b199-225ff-medicina-legale-e-audiologia-applicata-m
+ edicina-legale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160000Z
+SUMMARY:Medicina legale e audiologia applicata - medicina legale
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Marco Di Paolo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6762ef6c4315011a2d2da9-225ff-medicina-legale-e-audiologia-applicata-m
+ edicina-legale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Medicina legale e audiologia applicata - medicina legale
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Marco Di Paolo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6763a64a2373001968b1b8-225ff-medicina-legale-e-audiologia-applicata-m
+ edicina-legale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Medicina legale e audiologia applicata - medicina legale
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Marco Di Paolo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a67603f90ea4600da308100-225ff-medicina-legale-e-audiologia-applicata-m
+ edicina-legale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T100000Z
+DTEND:20270121T123000Z
+SUMMARY:Medicina legale e audiologia applicata - medicina legale
+LOCATION:SMed Onc
+DESCRIPTION:Docenti: Marco Di Paolo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Instrumentation for fundamental interactions physics
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afeac1eff38f7012d8701c3-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20102f20f71d00c30fb691-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T153000Z
+DTEND:20270219T173000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2cb06e9c0141b33da1-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20103fde12d700f068b2f8-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T153000Z
+DTEND:20270226T173000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2cb06e9c0141b33da3-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20103fde12d700f068b2fa-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T153000Z
+DTEND:20270305T173000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2cb06e9c0141b33da5-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20103fde12d700f068b2fc-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T153000Z
+DTEND:20270312T173000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2cb06e9c0141b33da7-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20103fde12d700f068b2fe-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2cb06e9c0141b33dab-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2db06e9c0141b33dad-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201040de12d700f068b302-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T143000Z
+DTEND:20270402T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2db06e9c0141b33daf-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201040de12d700f068b304-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T143000Z
+DTEND:20270409T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2db06e9c0141b33db1-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201040de12d700f068b306-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T143000Z
+DTEND:20270416T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2db06e9c0141b33db3-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201041de12d700f068b308-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T143000Z
+DTEND:20270423T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2eb06e9c0141b33db5-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201041de12d700f068b30a-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T143000Z
+DTEND:20270430T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeac2eb06e9c0141b33db7-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201041de12d700f068b30c-380bb-instrumentation-for-fundamental-interact
+ ions-physics@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T143000Z
+DTEND:20270507T163000Z
+SUMMARY:Instrumentation for fundamental interactions physics
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Sandra Leone\, Franco Spinella\, Giovanni Signorelli\,
+  Francesco Forti\, Fabrizio Palla\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

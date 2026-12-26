@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Preclinical and clinical drug development
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112db1c4f5d30014ad612d-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a45ca72f60014cc387b-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a45ca72f60014cc387d-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a45ca72f60014cc387f-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a45ca72f60014cc3881-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a45ca72f60014cc3883-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T183000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a46ca72f60014cc3889-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T173000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a46ca72f60014cc388b-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T173000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a46ca72f60014cc388d-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T173000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a46ca72f60014cc388f-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T173000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a46ca72f60014cc3891-0038e-preclinical-and-clinical-drug-developmen
+ t@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T173000Z
+SUMMARY:Preclinical and clinical drug development
+LOCATION:SR D1
+DESCRIPTION:Docenti: Luca Antonioli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Architetture e sistemi operativi (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec3ad759ec9020f58a63a-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T080000Z
+DTEND:20270201T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec435b06e9c0141b3450e-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T100000Z
+DTEND:20270202T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec445b9218401f0067816-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T100000Z
+DTEND:20270204T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101382466d01b4eb9634-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T080000Z
+DTEND:20270208T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b5b06e9c0141b35c67-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T100000Z
+DTEND:20270209T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ed82466d01b4eb9840-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T100000Z
+DTEND:20270211T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101382466d01b4eb9636-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b5b06e9c0141b35c69-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb9842-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T100000Z
+DTEND:20270218T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101382466d01b4eb9638-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b6b06e9c0141b35c6b-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb9844-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T100000Z
+DTEND:20270225T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101382466d01b4eb963a-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b6b06e9c0141b35c6d-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb9846-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T100000Z
+DTEND:20270304T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101382466d01b4eb963c-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b6b06e9c0141b35c6f-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb9848-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T100000Z
+DTEND:20270311T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb963e-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b6b06e9c0141b35c71-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb984a-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T100000Z
+DTEND:20270318T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb9640-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b6b06e9c0141b35c73-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ee82466d01b4eb984c-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T100000Z
+DTEND:20270325T120000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ef82466d01b4eb984e-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb9642-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b8b06e9c0141b35c77-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ef82466d01b4eb9850-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb9644-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b8b06e9c0141b35c79-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ef82466d01b4eb9852-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb9646-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b9b06e9c0141b35c7b-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ef82466d01b4eb9854-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101482466d01b4eb9648-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b9b06e9c0141b35c7d-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19ef82466d01b4eb9856-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T090000Z
+DTEND:20270429T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff101582466d01b4eb964a-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff15b9b06e9c0141b35c7f-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T090000Z
+DTEND:20270504T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff19f082466d01b4eb9858-725aa-architetture-e-sistemi-operativi-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T090000Z
+DTEND:20270506T110000Z
+SUMMARY:Architetture e sistemi operativi
+LOCATION:Fib D5
+DESCRIPTION:Docenti: Marco Danelutto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

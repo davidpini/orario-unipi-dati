@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arte\, media e educazione all'immagine - laboratorio di arte\,
+  media e educazione all'immagine (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22abc09584a2014fb6487d-1214l-arte-media-e-educazione-all-immagine-lab
+ oratorio-di-arte-media-e-educazione-all-immagine-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T153000Z
+SUMMARY:Arte\, media e educazione all'immagine - laboratorio di arte\, medi
+ a e educazione all'immagine (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cosimo Chiarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22acda1caebb01595fa189-1214l-arte-media-e-educazione-all-immagine-lab
+ oratorio-di-arte-media-e-educazione-all-immagine-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T153000Z
+SUMMARY:Arte\, media e educazione all'immagine - laboratorio di arte\, medi
+ a e educazione all'immagine (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cosimo Chiarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ace120f71d00c3101173-1214l-arte-media-e-educazione-all-immagine-lab
+ oratorio-di-arte-media-e-educazione-all-immagine-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T153000Z
+SUMMARY:Arte\, media e educazione all'immagine - laboratorio di arte\, medi
+ a e educazione all'immagine (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cosimo Chiarelli\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

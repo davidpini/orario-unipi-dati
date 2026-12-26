@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New breeding technologies
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b224e6420f71d00c30ff099-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22514d20f71d00c30ff15e-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:New breeding technologies
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8845a46e00e5783edf-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22517e23129400b5e1bffd-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:New breeding technologies
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8945a46e00e5783ee1-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22517e23129400b5e1bfff-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:New breeding technologies
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8945a46e00e5783ee3-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8945a46e00e5783ee5-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8945a46e00e5783ee7-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8a45a46e00e5783ee9-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8a45a46e00e5783eeb-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8a45a46e00e5783eed-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8a45a46e00e5783eef-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224e8a45a46e00e5783ef1-384gg-new-breeding-technologies@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:New breeding technologies
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Claudio Pugliesi\, Tommaso Giordani\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

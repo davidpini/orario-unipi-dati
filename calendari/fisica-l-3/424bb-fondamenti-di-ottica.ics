@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di ottica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af445854386da01012ffdc1-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T103000Z
+DTEND:20270217T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ac944054100192afcb6-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44596e592e301083ec6ed-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T103000Z
+DTEND:20270224T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad51d60330014aee30a-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44597e592e301083ec6ef-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T103000Z
+DTEND:20270303T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad51d60330014aee30c-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44597e592e301083ec6f4-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T103000Z
+DTEND:20270310T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad51d60330014aee30e-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44597e592e301083ec6f6-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T103000Z
+DTEND:20270317T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad51d60330014aee310-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44598e592e301083ec6f8-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T103000Z
+DTEND:20270324T123000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad61d60330014aee312-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44598e592e301083ec6fa-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T093000Z
+DTEND:20270331T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad61d60330014aee314-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44598e592e301083ec6fc-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T093000Z
+DTEND:20270407T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad61d60330014aee316-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44599e592e301083ec6fe-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T093000Z
+DTEND:20270414T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad71d60330014aee318-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4459ae592e301083ec700-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T093000Z
+DTEND:20270421T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad71d60330014aee31a-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4459be592e301083ec702-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T093000Z
+DTEND:20270428T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad71d60330014aee31c-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4459be592e301083ec704-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T093000Z
+DTEND:20270505T113000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ad81d60330014aee31e-424bb-fondamenti-di-ottica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Fondamenti di ottica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Donatella Ciampini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

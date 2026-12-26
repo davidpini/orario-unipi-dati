@@ -1,0 +1,462 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi matematica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af19738c03fd500197ec55b-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198a696774d00c8601fa6-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T093000Z
+DTEND:20270108T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c8841b184007db95d56-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1974e44054100192ab8d0-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b6a7ff4f007cca16da-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T093000Z
+DTEND:20270115T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c96a0993300dbac7747-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1974f44054100192ab8d2-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b6a7ff4f007cca16dc-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T093000Z
+DTEND:20270122T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c96a0993300dbac7749-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1974f44054100192ab8d4-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T073000Z
+DTEND:20270128T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16de-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T093000Z
+DTEND:20270129T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c96a0993300dbac774b-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T073000Z
+DTEND:20270202T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975044054100192ab8d6-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T073000Z
+DTEND:20270204T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16e0-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T093000Z
+DTEND:20270205T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c97a0993300dbac774d-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T073000Z
+DTEND:20270209T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975044054100192ab8d8-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T073000Z
+DTEND:20270211T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16e2-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T093000Z
+DTEND:20270212T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c97a0993300dbac774f-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975044054100192ab8da-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16e4-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c97a0993300dbac7751-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975044054100192ab8dc-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16e6-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c97a0993300dbac7753-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975144054100192ab8de-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b7a7ff4f007cca16e8-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c98a0993300dbac7755-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975144054100192ab8e0-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b8a7ff4f007cca16ea-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c98a0993300dbac7757-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975244054100192ab8e2-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b8a7ff4f007cca16ec-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c98a0993300dbac7759-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975244054100192ab8e4-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975244054100192ab8e6-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b8a7ff4f007cca16f0-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c9aa0993300dbac775d-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975244054100192ab8e8-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b9a7ff4f007cca16f2-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c9aa0993300dbac775f-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975244054100192ab8ea-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b9a7ff4f007cca16f4-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c9aa0993300dbac7761-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1975344054100192ab8ec-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af198b9a7ff4f007cca16f6-632aa-analisi-matematica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Aldo Pratelli\, Matteo Novaga\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

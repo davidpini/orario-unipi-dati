@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuroengineering
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc35979163c801abc22617-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffef28cef0600d21ebb75-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35a97cbec00192ebe306-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0820f71d00c30fb1ab-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35a97cbec00192ebe308-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0820f71d00c30fb1ad-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35a97cbec00192ebe30a-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0820f71d00c30fb1af-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35a97cbec00192ebe30c-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0820f71d00c30fb1b1-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe30e-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe310-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0920f71d00c30fb1b5-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe312-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0920f71d00c30fb1b7-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe314-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0920f71d00c30fb1b9-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe316-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0920f71d00c30fb1bb-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35aa7cbec00192ebe318-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0a20f71d00c30fb1bd-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc35ab7cbec00192ebe31a-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fff0a20f71d00c30fb1bf-0020b-neuroengineering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Neuroengineering
+LOCATION:Fib O
+DESCRIPTION:Docenti: Nicolò Meneghetti\, Eleonora Russo\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

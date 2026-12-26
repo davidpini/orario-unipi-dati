@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Relatività
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b224bcd20f71d00c30ff020-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e4f201c1c00eb2366ee-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdc1caebb01595f84f3-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6345de850119c10bc2-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84f5-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6345de850119c10bc4-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84f7-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6345de850119c10bc6-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84f9-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6345de850119c10bc8-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84fb-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84fd-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6445de850119c10bcf-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bdd1caebb01595f84ff-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6445de850119c10bd1-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bde1caebb01595f8501-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6445de850119c10bd3-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bde1caebb01595f8503-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6445de850119c10bd5-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bde1caebb01595f8505-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6545de850119c10bd7-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224bde1caebb01595f8507-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Relatività
+LOCATION:Fib A
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44e6545de850119c10bd9-0001b-relativita@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Relatività
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Omar Zanusso\, Ettore Vicari\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

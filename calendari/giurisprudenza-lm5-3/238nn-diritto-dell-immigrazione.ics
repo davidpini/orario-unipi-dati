@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto dell'immigrazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1128730d2d84001987ec56-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113f3b280fb1001923b809-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc11af53a1600aba23fcb-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5d1-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252e98d79700931fec13-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26728ebf2200881cbaef-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5d3-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252f98d79700931fec15-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbaf1-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5d5-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252f98d79700931fec17-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbaf3-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5d7-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252f98d79700931fec19-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbaf5-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5d9-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a252f98d79700931fec1b-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbaf7-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbaf9-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2331173b430014c6b5db-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec1f-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26738ebf2200881cbafb-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2332173b430014c6b5dd-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec21-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26748ebf2200881cbafd-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2332173b430014c6b5df-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec23-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26748ebf2200881cbaff-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2332173b430014c6b5e1-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec25-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26748ebf2200881cbb01-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2332173b430014c6b5e3-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec27-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26748ebf2200881cbb03-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2332173b430014c6b5e5-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253198d79700931fec29-238nn-diritto-dell-immigrazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Diritto dell'immigrazione
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

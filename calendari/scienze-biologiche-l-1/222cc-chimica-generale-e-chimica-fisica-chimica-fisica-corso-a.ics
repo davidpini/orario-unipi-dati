@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica generale e chimica fisica - chimica fisica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112cdf44071c0019aabcf0-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113400ca72f60014cbc736-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T163000Z
+DTEND:20270218T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79fdca72f60014cc3487-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b57287fec0014b66db6-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T163000Z
+DTEND:20270225T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79fdca72f60014cc3489-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b57287fec0014b66db8-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T163000Z
+DTEND:20270304T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79fdca72f60014cc348b-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b57287fec0014b66dba-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T163000Z
+DTEND:20270311T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79fdca72f60014cc348d-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b57287fec0014b66dbc-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T163000Z
+DTEND:20270318T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79feca72f60014cc348f-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b58287fec0014b66dbe-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T163000Z
+DTEND:20270325T183000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79feca72f60014cc3495-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b58287fec0014b66dc4-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T153000Z
+DTEND:20270415T173000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79feca72f60014cc3497-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b58287fec0014b66dc6-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T153000Z
+DTEND:20270422T173000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ffca72f60014cc3499-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b59287fec0014b66dc8-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T153000Z
+DTEND:20270429T173000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ffca72f60014cc349b-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b59287fec0014b66dca-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T153000Z
+DTEND:20270506T173000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79ffca72f60014cc349d-222cc-chimica-generale-e-chimica-fisica-chimic
+ a-fisica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Chimica generale e chimica fisica - chimica fisica
+LOCATION:SR B
+DESCRIPTION:Docenti: Franca Maria Floris\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

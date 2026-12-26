@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Obiettivi\, difficoltà e metodi dell'educazione matematica pr
+ imaria e pre-primaria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b210b029584a2014fb5fa67-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1bb4062f01310e7bfe-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1bb4062f01310e7c00-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1bb4062f01310e7c02-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1bb4062f01310e7c04-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1bb4062f01310e7c06-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T104500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1cb4062f01310e7c08-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T094500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1cb4062f01310e7c0c-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T094500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1cb4062f01310e7c0e-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T094500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1cb4062f01310e7c10-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T094500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210b1db4062f01310e7c12-684aa-obiettivi-difficolta-e-metodi-dell-educa
+ zione-matematica-primaria-e-pre-primaria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T094500Z
+SUMMARY:Obiettivi\, difficoltà e metodi dell'educazione matematica primari
+ a e pre-primaria
+LOCATION:Fib L
+DESCRIPTION:Docenti: Pietro Di Martino\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

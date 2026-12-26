@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Audiologia infantile e riabilitativa - audiologia infantile
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a7069cc83af3e0014aa84bc-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T100000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia infantile
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Francesca Forli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a7069274211110014234187-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T160000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia infantile
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Francesca Forli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a706a55d9c27d001912b22c-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T100000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia infantile
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Francesca Forli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a706a4357988e0014cc7509-223ff-audiologia-infantile-e-riabilitativa-aud
+ iologia-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T133000Z
+DTEND:20270120T160000Z
+SUMMARY:Audiologia infantile e riabilitativa - audiologia infantile
+LOCATION:Cis M1
+DESCRIPTION:Docenti: Francesca Forli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

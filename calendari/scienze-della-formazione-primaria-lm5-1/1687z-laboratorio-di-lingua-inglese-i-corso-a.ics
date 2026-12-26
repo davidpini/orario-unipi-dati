@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di lingua inglese I (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22c0519584a2014fb64c26-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T131500Z
+DTEND:20270223T163000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23bebf45a46e00e57871bc-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T163000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c1a16810c30014eb055f-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T163000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c1b223129400b5e1ecd4-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T153000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c1f3b4062f01310ed9c9-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T153000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c1ff9584a2014fb65fe3-1687z-laboratorio-di-lingua-inglese-i-corso-a@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T153000Z
+SUMMARY:Laboratorio di lingua inglese I (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Silvia Bruti\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

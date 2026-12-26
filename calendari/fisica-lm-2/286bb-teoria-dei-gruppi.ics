@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Teoria dei gruppi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af4412df7b069010fbdcf11-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446b9f7b069010fbddb89-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44139201c1c00eb2360d1-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446ce201c1c00eb23651f-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44139201c1c00eb2360d3-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446cf201c1c00eb236521-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44139201c1c00eb2360d5-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446cf201c1c00eb236523-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44139201c1c00eb2360d7-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446cf201c1c00eb236525-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44139201c1c00eb2360d9-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446cf201c1c00eb236527-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446cf201c1c00eb236529-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413a201c1c00eb2360db-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446d0201c1c00eb23652b-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413a201c1c00eb2360dd-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446d0201c1c00eb23652d-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413a201c1c00eb2360e0-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446d0201c1c00eb23652f-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413a201c1c00eb2360e2-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446d0201c1c00eb236531-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413a201c1c00eb2360e4-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af446d1201c1c00eb236533-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4413b201c1c00eb2360e6-286bb-teoria-dei-gruppi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Teoria dei gruppi
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Kenichi Konishi\, Stefano Bolognesi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

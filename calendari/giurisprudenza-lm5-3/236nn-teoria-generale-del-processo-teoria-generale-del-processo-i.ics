@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Teoria generale del processo - teoria generale del processo I
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b102b34c4f5d30014ad5436-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113a7e280fb1001923b6fe-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb2586810c30014ea5b1b-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97f99-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bc98d79700931fef3b-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b1eca33e0019b98345-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97f9b-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bd98d79700931fef3d-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b1eca33e0019b98347-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97f9d-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bd98d79700931fef3f-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b1eca33e0019b98349-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97f9f-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bd98d79700931fef41-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b1eca33e0019b9834b-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97fa1-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bd98d79700931fef43-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b1eca33e0019b9834d-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b9834f-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23eaeca33e0019b97fa3-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bf98d79700931fef47-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b98351-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ebeca33e0019b97fa5-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bf98d79700931fef49-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b98353-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ebeca33e0019b97fa7-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bf98d79700931fef4b-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b98355-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ebeca33e0019b97fa9-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bf98d79700931fef4d-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b98357-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ebeca33e0019b97fab-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bf98d79700931fef4f-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26b2eca33e0019b98359-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ebeca33e0019b97fad-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c098d79700931fef51-236nn-teoria-generale-del-processo-teoria-gene
+ rale-del-processo-i@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Teoria generale del processo - teoria generale del processo I
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Enrico Marzaduri\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

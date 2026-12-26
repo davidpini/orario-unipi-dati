@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2286e8b4062f01310eb872-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228750b4062f01310eb881-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2287089584a2014fb63e80-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2287711caebb01595f98f4-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2287099584a2014fb63e82-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2287711caebb01595f98f6-1715z-gestione-e-sicurezza-delle-alberature-ur
+ bane-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Gestione e sicurezza delle alberature urbane (lavoro guidato)
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Damiano Remorini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

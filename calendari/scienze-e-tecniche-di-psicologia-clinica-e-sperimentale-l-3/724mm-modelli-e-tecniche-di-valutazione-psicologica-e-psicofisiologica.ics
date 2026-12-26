@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Modelli e tecniche di valutazione psicologica e psicofisiologi
+ ca
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a6318ea0d6d2800a7aaff2d-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T130000Z
+DTEND:20270107T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6318f607eff6007b7c3af4-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T130000Z
+DTEND:20270108T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad07f51839a150014ac5204-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T130000Z
+DTEND:20270112T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad07f5954f92000d6cfaa8e-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T130000Z
+DTEND:20270114T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad07dbdae369000ea18959b-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T130000Z
+DTEND:20270119T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b127ff16810c30014e9ec0f-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T130000Z
+DTEND:20270120T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad07dc4fe0a2000de85960c-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T130000Z
+DTEND:20270121T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad0806178a40800f498e067-724mm-modelli-e-tecniche-di-valutazione-psicol
+ ogica-e-psicofisiologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T130000Z
+DTEND:20270122T150500Z
+SUMMARY:Modelli e tecniche di valutazione psicologica e psicofisiologica
+LOCATION:PN 5
+DESCRIPTION:Docenti: Graziella Orru'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

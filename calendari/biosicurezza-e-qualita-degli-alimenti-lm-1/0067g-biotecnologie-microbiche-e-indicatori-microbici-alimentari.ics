@@ -1,0 +1,705 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotecnologie microbiche e indicatori microbici alimentari
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2267c86810c30014eae1a3-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271721caebb01595f920d-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271bc23129400b5e1c8c9-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227207d17f8a00ad972a58-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268086810c30014eae1bb-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22688645a46e00e57848ba-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267dc23129400b5e1c663-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718923129400b5e1c8ab-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d6b4062f01310eb1cd-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227255b4062f01310eb1f7-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682e20f71d00c30ff796-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a5b4062f01310eafd4-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267dc23129400b5e1c665-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8ad-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d6b4062f01310eb1cf-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227255b4062f01310eb1f9-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682e20f71d00c30ff798-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a5b4062f01310eafd6-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267dc23129400b5e1c667-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8af-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d6b4062f01310eb1d1-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227256b4062f01310eb1fb-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682e20f71d00c30ff79a-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a5b4062f01310eafd8-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T091500Z
+DTEND:20270326T104500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8b1-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d6b4062f01310eb1d3-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227256b4062f01310eb1fd-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682e20f71d00c30ff79c-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a6b4062f01310eafda-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T081500Z
+DTEND:20270402T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267dc23129400b5e1c669-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8b3-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d6b4062f01310eb1d5-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227256b4062f01310eb1ff-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682f20f71d00c30ff79e-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a6b4062f01310eafdc-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T081500Z
+DTEND:20270409T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267dc23129400b5e1c66b-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8b5-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d7b4062f01310eb1d7-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227256b4062f01310eb201-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22682f20f71d00c30ff7a0-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2268a6b4062f01310eafde-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T081500Z
+DTEND:20270416T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2266d823129400b5e1c625-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8b7-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d7b4062f01310eb1d9-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227257b4062f01310eb203-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22671820f71d00c30ff757-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226743d17f8a00ad972764-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2266f19584a2014fb6337a-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718a23129400b5e1c8b9-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d7b4062f01310eb1db-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227257b4062f01310eb205-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2267299584a2014fb6339e-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22675b6810c30014eae173-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2266f19584a2014fb6337c-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718b23129400b5e1c8bb-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d7b4062f01310eb1dd-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227257b4062f01310eb207-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22672a9584a2014fb633a0-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22675b6810c30014eae175-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2266f19584a2014fb6337e-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22718b23129400b5e1c8bd-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2271d8b4062f01310eb1e0-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b227257b4062f01310eb209-0067g-biotecnologie-microbiche-e-indicatori-mi
+ crobici-alimentari@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Biotecnologie microbiche e indicatori microbici alimentari
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Monica Agnolucci\, Federico Rossi\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

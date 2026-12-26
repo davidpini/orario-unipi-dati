@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia e fisiologia della riproduzione - storia dell'ostetri
+ cia e della ginecologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6abcc6c4fdba14001426b9b1-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc6b5fdba14001426b9af-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T151000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc6dafb6a7b0014bb0451-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T151000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc54bdf7ad900343333af-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T151000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc70dfb6a7b0014bb045a-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc71339074f001435eccd-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T160000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc71a84a7b200192c6890-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T160000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Pa
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abcc71fe5fc090019011cf5-021fe-anatomia-e-fisiologia-della-riproduzione
+ -storia-dell-ostetricia-e-della-ginecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T133000Z
+DTEND:20270129T160000Z
+SUMMARY:Anatomia e fisiologia della riproduzione - storia dell'ostetricia e
+  della ginecologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Antonio Fornaciari\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica tecnica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1be3b820f71d00c30f841f-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4c0413cea004d53fb6a-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be3de6810c30014ea6d7a-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4e620f71d00c30f845d-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be3de6810c30014ea6d7c-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4e620f71d00c30f845f-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4e720f71d00c30f8465-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4e720f71d00c30f846b-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1be4e720f71d00c30f846d-0050b-fisica-tecnica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Fisica tecnica
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Andrea Pallottini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fertilità biochimica e microbiologica del suolo
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22b0a11caebb01595fa250-546gg-fertilita-biochimica-e-microbiologica-de
+ l-suolo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Fertilità biochimica e microbiologica del suolo
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Luciano Avio\, Roberto Cardelli\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b0dd45a46e00e5785ca3-546gg-fertilita-biochimica-e-microbiologica-de
+ l-suolo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Fertilità biochimica e microbiologica del suolo
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Luciano Avio\, Roberto Cardelli\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b0dd45a46e00e5785ca5-546gg-fertilita-biochimica-e-microbiologica-de
+ l-suolo@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Fertilità biochimica e microbiologica del suolo
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Luciano Avio\, Roberto Cardelli\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

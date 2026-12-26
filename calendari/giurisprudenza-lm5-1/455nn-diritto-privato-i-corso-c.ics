@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto privato I (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b10282ef893620019dee507-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112f5c512b7600142bb2f6-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb52c20f71d00c30f72f1-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e1ac089b0019c525cf-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a2ac089b0019c52707-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bceca33e0019b9803b-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525d1-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a2ac089b0019c52709-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bceca33e0019b9803d-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525d3-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a2ac089b0019c5270b-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bceca33e0019b9803f-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525d5-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a3ac089b0019c5270d-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bceca33e0019b98041-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525d7-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a3ac089b0019c5270f-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bceca33e0019b98043-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bdeca33e0019b98045-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525d9-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a4ac089b0019c52713-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bdeca33e0019b98047-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e2ac089b0019c525db-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a5ac089b0019c52715-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bdeca33e0019b98049-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e3ac089b0019c525dd-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a5ac089b0019c52717-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bdeca33e0019b9804b-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e3ac089b0019c525df-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a5ac089b0019c52719-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25bdeca33e0019b9804d-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e3ac089b0019c525e1-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a5ac089b0019c5271b-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25beeca33e0019b9804f-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e3ac089b0019c525e3-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24a5ac089b0019c5271d-455nn-diritto-privato-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Enza Pellecchia\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

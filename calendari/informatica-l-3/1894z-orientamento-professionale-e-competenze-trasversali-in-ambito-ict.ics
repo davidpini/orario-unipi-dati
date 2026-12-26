@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Orientamento professionale e competenze trasversali in ambito 
+ ict
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0fda98512b7600142b8de1-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T130000Z
+DTEND:20270201T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaae44071c0019aa96d3-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaae44071c0019aa96d5-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaae44071c0019aa96d7-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaae44071c0019aa96d9-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaae44071c0019aa96db-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaaf44071c0019aa96dd-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaaf44071c0019aa96df-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T150000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaaf44071c0019aa96e1-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T140000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdaaf44071c0019aa96e3-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T140000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdab044071c0019aa96e5-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T140000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdab044071c0019aa96e7-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T140000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0fdab044071c0019aa96e9-1894z-orientamento-professionale-e-competenze-
+ trasversali-in-ambito-ict@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T140000Z
+SUMMARY:Orientamento professionale e competenze trasversali in ambito ict (
+ Seminario)
+LOCATION:Fib C
+DESCRIPTION:Docenti: Paolo Milazzo\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

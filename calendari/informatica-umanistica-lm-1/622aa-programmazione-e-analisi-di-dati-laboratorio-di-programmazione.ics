@@ -1,0 +1,697 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Programmazione e analisi di dati - laboratorio di programmazio
+ ne
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a54fc3b3dbe2f0019198dda-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20261224T150000Z
+DTEND:20261224T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb481aa6c0019b34aeb-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20261229T131500Z
+DTEND:20261229T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf906-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20261230T091500Z
+DTEND:20261230T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb481aa6c0019b34aed-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270105T131500Z
+DTEND:20270105T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3b3dbe2f0019198ddc-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T150000Z
+DTEND:20270107T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb481aa6c0019b34aef-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T131500Z
+DTEND:20270112T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf90d-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T091500Z
+DTEND:20270113T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3b3dbe2f0019198dde-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T150000Z
+DTEND:20270114T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb481aa6c0019b34af1-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T131500Z
+DTEND:20270119T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf910-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T091500Z
+DTEND:20270120T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3b3dbe2f0019198de0-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T150000Z
+DTEND:20270121T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb581aa6c0019b34af3-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T131500Z
+DTEND:20270126T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf913-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T091500Z
+DTEND:20270127T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198de2-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T150000Z
+DTEND:20270128T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb581aa6c0019b34af5-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T131500Z
+DTEND:20270202T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf917-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T091500Z
+DTEND:20270203T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198de4-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T150000Z
+DTEND:20270204T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb581aa6c0019b34af7-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T131500Z
+DTEND:20270209T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf91a-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T091500Z
+DTEND:20270210T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198de6-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T150000Z
+DTEND:20270211T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb581aa6c0019b34af9-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T131500Z
+DTEND:20270216T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2cbfe8b9004b3bf91d-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T091500Z
+DTEND:20270217T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198de8-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T150000Z
+DTEND:20270218T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb581aa6c0019b34afb-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T131500Z
+DTEND:20270223T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf921-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T091500Z
+DTEND:20270224T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198dea-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T150000Z
+DTEND:20270225T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34afd-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf925-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198dec-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34aff-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf927-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3c3dbe2f0019198dee-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34b01-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf929-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198df0-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34b03-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf92b-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198df2-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T163000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34b05-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a577faec3c72f0040bd15ed-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198df4-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb681aa6c0019b34b07-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf92d-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198df6-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb781aa6c0019b34b09-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf92f-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198df8-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb781aa6c0019b34b0b-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2dbfe8b9004b3bf931-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198dfa-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb781aa6c0019b34b0d-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2ebfe8b9004b3bf933-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3d3dbe2f0019198dfc-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb781aa6c0019b34b0f-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fb2ebfe8b9004b3bf935-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fc3e3dbe2f0019198dfe-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T153000Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54fbb881aa6c0019b34b11-622aa-programmazione-e-analisi-di-dati-laborat
+ orio-di-programmazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Programmazione e analisi di dati - laboratorio di programmazione (L
+ aboratorio)
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Susanna Pelagatti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

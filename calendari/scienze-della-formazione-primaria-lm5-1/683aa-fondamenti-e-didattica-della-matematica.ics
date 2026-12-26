@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti e didattica della matematica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b20ed075866c600e55e0b81-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T110000Z
+DTEND:20270216T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21019c6810c30014eaa69c-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T091500Z
+DTEND:20270218T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2820f71d00c30fba1a-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T110000Z
+DTEND:20270223T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101bf6810c30014eaa6a0-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T091500Z
+DTEND:20270225T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2820f71d00c30fba1c-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101bf6810c30014eaa6a2-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2820f71d00c30fba1e-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101bf6810c30014eaa6a4-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2820f71d00c30fba20-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c06810c30014eaa6a6-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2820f71d00c30fba22-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c06810c30014eaa6a8-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c06810c30014eaa6aa-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2920f71d00c30fba26-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c16810c30014eaa6ae-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2920f71d00c30fba2a-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c16810c30014eaa6b0-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2920f71d00c30fba2c-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c16810c30014eaa6b2-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2920f71d00c30fba2e-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2101c26810c30014eaa6b4-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20ed2920f71d00c30fba30-683aa-fondamenti-e-didattica-della-matematica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Fondamenti e didattica della matematica
+LOCATION:Fib F
+DESCRIPTION:Docenti: Anna Ethelwyn Baccaglini-Frank\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

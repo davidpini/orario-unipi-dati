@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di lingua inglese IV (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2297a2b4062f01310ebae2-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T131500Z
+DTEND:20270222T163000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib F
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b4569584a2014fb64ad9-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T163000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b53c9584a2014fb64ae9-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T163000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b55e23129400b5e1d8b5-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T153000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b5691caebb01595fa2c0-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T153000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b576d17f8a00ad973ce4-1690z-laboratorio-di-lingua-inglese-iv-corso-a
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T153000Z
+SUMMARY:Laboratorio di lingua inglese IV (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gloria Cappelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

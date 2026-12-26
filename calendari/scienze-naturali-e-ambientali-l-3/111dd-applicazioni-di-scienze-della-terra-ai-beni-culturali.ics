@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Applicazioni di scienze della terra AI beni culturali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c1d6a38870014b42ad1-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1132fab48fa20019b00a3d-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7664ba700000b05b44c8-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac5739e1f00a12ae1c2-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7665ba700000b05b44ca-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac5739e1f00a12ae1c4-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7665ba700000b05b44cc-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac5739e1f00a12ae1c6-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7665ba700000b05b44ce-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac5739e1f00a12ae1c8-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7665ba700000b05b44d0-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac5739e1f00a12ae1ca-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7666ba700000b05b44d8-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac6739e1f00a12ae1d0-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7667ba700000b05b44dd-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac6739e1f00a12ae1d2-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7667ba700000b05b44e0-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac6739e1f00a12ae1d4-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7667ba700000b05b44e2-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac6739e1f00a12ae1d7-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7667ba700000b05b44e6-111dd-applicazioni-di-scienze-della-terra-ai-b
+ eni-culturali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Applicazioni di scienze della terra AI beni culturali
+LOCATION:Nob C
+DESCRIPTION:Docenti: Marco Lezzerini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

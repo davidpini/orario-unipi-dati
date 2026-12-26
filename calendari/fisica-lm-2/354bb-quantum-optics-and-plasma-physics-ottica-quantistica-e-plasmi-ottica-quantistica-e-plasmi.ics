@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum optics and plasma physics / ottica quantistica e plasm
+ i - ottica quantistica e plasmi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadd957cbec00192ebbe00-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb957b06e9c0141b341d6-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T153000Z
+DTEND:20270219T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda4793e580177f20955-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb964adb6790233714a6f-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T153000Z
+DTEND:20270226T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda4793e580177f20957-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb964adb6790233714a71-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T153000Z
+DTEND:20270305T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda4793e580177f20959-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb964adb6790233714a73-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T153000Z
+DTEND:20270312T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda4793e580177f2095b-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb964adb6790233714a75-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T153000Z
+DTEND:20270319T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda5793e580177f2095d-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb965adb6790233714a79-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T143000Z
+DTEND:20270402T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda5793e580177f2095f-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb965adb6790233714a7b-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T143000Z
+DTEND:20270409T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda5793e580177f20961-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb965adb6790233714a7d-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T143000Z
+DTEND:20270416T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda6793e580177f20963-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb965adb6790233714a7f-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T143000Z
+DTEND:20270423T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda6793e580177f20965-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb966adb6790233714a81-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T143000Z
+DTEND:20270430T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda6793e580177f20967-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb966adb6790233714a83-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T143000Z
+DTEND:20270507T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadda6793e580177f20969-354bb-quantum-optics-and-plasma-physics-ottica
+ -quantistica-e-plasmi-ottica-quantistica-e-plasmi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Quantum optics and plasma physics / ottica quantistica e plasmi - o
+ ttica quantistica e plasmi
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Danilo Giulietti\, Marco Galimberti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

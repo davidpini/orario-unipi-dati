@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sviluppo applicazioni web
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afecf2fb9218401f0067bb3-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T100000Z
+DTEND:20270201T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecf44b06e9c0141b3488d-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T080000Z
+DTEND:20270204T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1030b06e9c0141b35b51-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T100000Z
+DTEND:20270208T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b648-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T080000Z
+DTEND:20270211T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1031b06e9c0141b35b53-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b64a-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1031b06e9c0141b35b55-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b64c-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1031b06e9c0141b35b57-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b64e-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1031b06e9c0141b35b59-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b650-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1032b06e9c0141b35b5b-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174a24dddc0253b4b652-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1032b06e9c0141b35b5d-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b654-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b656-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1032b06e9c0141b35b5f-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b658-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1032b06e9c0141b35b61-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b65a-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1032b06e9c0141b35b63-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b65c-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1033b06e9c0141b35b65-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b65e-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1033b06e9c0141b35b67-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff174b24dddc0253b4b660-738aa-sviluppo-applicazioni-web@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Sviluppo applicazioni web
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Simone Zenzaro\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

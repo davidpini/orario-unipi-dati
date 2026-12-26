@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Epidemiologia\, organizzazione e analisi dei processi - lean t
+ hinking
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af318ad96774d00c8604abb-0113p-epidemiologia-organizzazione-e-analisi-d
+ ei-processi-lean-thinking@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T165000Z
+SUMMARY:Epidemiologia\, organizzazione e analisi dei processi - lean thinki
+ ng
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Valeria Lorenzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af318e496774d00c8604aca-0113p-epidemiologia-organizzazione-e-analisi-d
+ ei-processi-lean-thinking@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T165000Z
+SUMMARY:Epidemiologia\, organizzazione e analisi dei processi - lean thinki
+ ng
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Valeria Lorenzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af31907bef95b00e2b0c77a-0113p-epidemiologia-organizzazione-e-analisi-d
+ ei-processi-lean-thinking@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T133000Z
+DTEND:20270129T165000Z
+SUMMARY:Epidemiologia\, organizzazione e analisi dei processi - lean thinki
+ ng
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Valeria Lorenzi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

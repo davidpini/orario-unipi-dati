@@ -1,0 +1,496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geobotanica e cartografia della vegetazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b212ede23129400b5e1a3b4-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f7c23129400b5e1a3ce-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fbe5866c600e55e2400-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T163000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ffcd17f8a00ad970122-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T164500Z
+DTEND:20270302T181500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef8d5c31400c375b888-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9b9584a2014fb6122e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd76810c30014eac11c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T163000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130175866c600e55e243c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T164500Z
+DTEND:20270309T181500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef8d5c31400c375b88a-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9b9584a2014fb61230-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd76810c30014eac11e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T163000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130175866c600e55e2440-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T164500Z
+DTEND:20270316T181500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef8d5c31400c375b88c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9b9584a2014fb61232-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd76810c30014eac120-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T163000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130175866c600e55e2442-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T164500Z
+DTEND:20270323T181500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef8d5c31400c375b88e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9b9584a2014fb61234-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd76810c30014eac122-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T140000Z
+DTEND:20270330T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130175866c600e55e2444-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T154500Z
+DTEND:20270330T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef9d5c31400c375b890-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9c9584a2014fb61236-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd86810c30014eac124-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e2446-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T154500Z
+DTEND:20270406T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef9d5c31400c375b892-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9c9584a2014fb61238-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd86810c30014eac126-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e2448-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T154500Z
+DTEND:20270413T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef9d5c31400c375b894-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9c9584a2014fb6123a-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd86810c30014eac128-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e244a-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T154500Z
+DTEND:20270420T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ef9d5c31400c375b896-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9c9584a2014fb6123c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd86810c30014eac12a-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e244c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T154500Z
+DTEND:20270427T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212efad5c31400c375b898-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9d9584a2014fb6123e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd86810c30014eac12c-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e244e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T154500Z
+DTEND:20270504T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212efad5c31400c375b89a-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212f9d9584a2014fb61240-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212fd96810c30014eac12e-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T153000Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2130185866c600e55e2450-392ee-geobotanica-e-cartografia-della-vegetazi
+ one@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T154500Z
+DTEND:20270511T171500Z
+SUMMARY:Geobotanica e cartografia della vegetazione
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Iduna Arduini\, Tiziana Lombardi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

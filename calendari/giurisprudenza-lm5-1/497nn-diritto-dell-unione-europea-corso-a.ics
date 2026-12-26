@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto dell'unione europea (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1026f80d2d84001987dd0a-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112f23f893620019def837-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb56c739e1f00a12b09ce-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f3ac089b0019c52697-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c1ac089b0019c527fe-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dceca33e0019b981a1-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c52699-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c1ac089b0019c52800-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ddeca33e0019b981a3-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c5269b-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c2ac089b0019c52802-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ddeca33e0019b981a5-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c5269d-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c2ac089b0019c52804-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ddeca33e0019b981a7-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c5269f-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c2ac089b0019c52806-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ddeca33e0019b981aa-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ddeca33e0019b981ae-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c526a1-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c5280a-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25deeca33e0019b981b0-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f4ac089b0019c526a3-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c5280c-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25deeca33e0019b981b2-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f5ac089b0019c526a5-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c5280e-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25deeca33e0019b981b4-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f5ac089b0019c526a7-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c52810-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25deeca33e0019b981b6-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f5ac089b0019c526a9-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c52812-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25deeca33e0019b981b8-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f5ac089b0019c526ab-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c4ac089b0019c52814-497nn-diritto-dell-unione-europea-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto dell'unione europea
+LOCATION:Car 2
+DESCRIPTION:Docenti: Simone Marinai\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

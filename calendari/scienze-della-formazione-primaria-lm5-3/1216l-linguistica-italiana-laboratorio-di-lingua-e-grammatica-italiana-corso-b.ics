@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Linguistica italiana - laboratorio di lingua e grammatica ital
+ iana (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22aaec20f71d00c3101140-1216l-linguistica-italiana-laboratorio-di-ling
+ ua-e-grammatica-italiana-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T131500Z
+DTEND:20270225T163000Z
+SUMMARY:Linguistica italiana - laboratorio di lingua e grammatica italiana 
+ (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Kevin De Vecchis\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ab39b4062f01310ec0a3-1216l-linguistica-italiana-laboratorio-di-ling
+ ua-e-grammatica-italiana-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T163000Z
+SUMMARY:Linguistica italiana - laboratorio di lingua e grammatica italiana 
+ (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Kevin De Vecchis\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22ab3eb4062f01310ec0a5-1216l-linguistica-italiana-laboratorio-di-ling
+ ua-e-grammatica-italiana-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T163000Z
+SUMMARY:Linguistica italiana - laboratorio di lingua e grammatica italiana 
+ (Laboratorio)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Kevin De Vecchis\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

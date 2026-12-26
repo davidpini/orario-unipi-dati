@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di agroecologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22afa6b4062f01310ec14a-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b0031caebb01595fa22e-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T163000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd16810c30014eaf35b-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b025d17f8a00ad973b7c-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T163000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd16810c30014eaf35d-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b025d17f8a00ad973b7e-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T163000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd16810c30014eaf35f-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b025d17f8a00ad973b80-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T163000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd16810c30014eaf361-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b025d17f8a00ad973b82-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T140000Z
+DTEND:20270330T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd26810c30014eaf363-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b025d17f8a00ad973b84-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd26810c30014eaf365-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b026d17f8a00ad973b86-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd26810c30014eaf367-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b026d17f8a00ad973b88-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd26810c30014eaf369-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b026d17f8a00ad973b8a-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd26810c30014eaf36b-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b026d17f8a00ad973b8c-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22afd36810c30014eaf36d-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b027d17f8a00ad973b8e-550gg-laboratorio-di-agroecologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T153000Z
+SUMMARY:Laboratorio di agroecologia (Laboratorio)
+LOCATION:Agr Museo
+DESCRIPTION:Docenti: Alberto Mantino\, Angela Puig Sirera\, Daniele Antichi
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

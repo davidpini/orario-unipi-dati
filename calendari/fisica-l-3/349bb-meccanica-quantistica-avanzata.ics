@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meccanica quantistica avanzata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b200dbd20f71d00c30fb640-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e04d17f8a00ad96dcab-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T153000Z
+DTEND:20270218T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dca413cea004d542ffc-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e126810c30014ea9e52-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T153000Z
+DTEND:20270225T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dca413cea004d542ffe-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e136810c30014ea9e54-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T153000Z
+DTEND:20270304T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dca413cea004d543000-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e136810c30014ea9e56-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T153000Z
+DTEND:20270311T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dca413cea004d543002-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e136810c30014ea9e58-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T153000Z
+DTEND:20270318T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dca413cea004d543004-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e136810c30014ea9e5a-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T153000Z
+DTEND:20270325T173000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d543006-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e136810c30014ea9e5c-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T143000Z
+DTEND:20270401T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d543008-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e146810c30014ea9e5e-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T143000Z
+DTEND:20270408T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d54300a-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e146810c30014ea9e60-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T143000Z
+DTEND:20270415T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d54300c-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e146810c30014ea9e62-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T143000Z
+DTEND:20270422T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d54300e-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e146810c30014ea9e64-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T143000Z
+DTEND:20270429T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200dcb413cea004d543010-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e146810c30014ea9e66-349bb-meccanica-quantistica-avanzata@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T143000Z
+DTEND:20270506T163000Z
+SUMMARY:Meccanica quantistica avanzata
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Vichi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

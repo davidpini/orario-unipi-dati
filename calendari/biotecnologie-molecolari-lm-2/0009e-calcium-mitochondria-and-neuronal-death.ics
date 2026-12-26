@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calcium\, mitochondria and neuronal death
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112fc244071c0019aabe4c-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2bca72f60014cc3725-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2bca72f60014cc3727-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2bca72f60014cc3729-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc372b-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc372d-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc3733-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc3735-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc3737-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc3739-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2cca72f60014cc373b-0009e-calcium-mitochondria-and-neuronal-death@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Calcium\, mitochondria and neuronal death
+LOCATION:Nob ES2
+DESCRIPTION:Docenti: Beatrice D'Orsi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

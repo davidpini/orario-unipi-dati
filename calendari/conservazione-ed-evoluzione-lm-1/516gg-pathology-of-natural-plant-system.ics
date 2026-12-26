@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pathology of natural plant system
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112f97f566b50041504120-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T163000Z
+DTEND:20270216T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1135646810c30014e9cf6d-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a49ca72f60014cc38bb-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T163000Z
+DTEND:20270223T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b43287fec0014b66d15-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a49ca72f60014cc38bd-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T163000Z
+DTEND:20270302T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b44287fec0014b66d17-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a49ca72f60014cc38bf-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T163000Z
+DTEND:20270309T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b44287fec0014b66d19-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38c1-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T163000Z
+DTEND:20270316T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b44287fec0014b66d1b-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38c3-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T163000Z
+DTEND:20270323T183000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b44287fec0014b66d1d-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38ca-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T153000Z
+DTEND:20270413T173000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b45287fec0014b66d24-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38cc-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T153000Z
+DTEND:20270420T173000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b45287fec0014b66d26-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38ce-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T153000Z
+DTEND:20270427T173000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b45287fec0014b66d28-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38d0-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T153000Z
+DTEND:20270504T173000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b45287fec0014b66d2a-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:SR Lab PC
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a4aca72f60014cc38d2-516gg-pathology-of-natural-plant-system@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T153000Z
+DTEND:20270511T173000Z
+SUMMARY:Pathology of natural plant system
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elisa Pellegrini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agronomia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc7e7413cea004d53f0a4-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc71123129400b5e13f19-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc80f8cef0600d21e8ae2-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc73223129400b5e13f21-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc8108cef0600d21e8ae4-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc73223129400b5e13f23-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc73323129400b5e13f29-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T080000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc73323129400b5e13f2f-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T080000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc73323129400b5e13f31-0047g-agronomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T080000Z
+SUMMARY:Agronomia
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

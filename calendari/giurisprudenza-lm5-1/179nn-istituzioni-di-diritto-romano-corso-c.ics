@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Istituzioni di diritto romano (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1029289959c90019fcba36-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113039e14f760014811fe8-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb4cb8cef0600d21e8565-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f7ac089b0019c526c9-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c8ac089b0019c52834-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25daeca33e0019b98186-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f8ac089b0019c526cb-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c8ac089b0019c52836-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25daeca33e0019b98188-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f8ac089b0019c526cd-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c8ac089b0019c52838-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25daeca33e0019b9818a-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f8ac089b0019c526cf-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c9ac089b0019c5283a-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b9818c-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f8ac089b0019c526d1-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24c9ac089b0019c5283c-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b9818e-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T143000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b98190-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f8ac089b0019c526d3-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24caac089b0019c52840-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b98192-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f9ac089b0019c526d5-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24caac089b0019c52842-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b98194-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f9ac089b0019c526d7-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24cbac089b0019c52844-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dbeca33e0019b98196-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f9ac089b0019c526d9-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24cbac089b0019c52846-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dceca33e0019b98198-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f9ac089b0019c526db-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24cbac089b0019c52848-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25dceca33e0019b9819a-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T120000Z
+DTEND:20270505T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f9ac089b0019c526dd-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24cbac089b0019c5284a-179nn-istituzioni-di-diritto-romano-corso-c@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Istituzioni di diritto romano
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Michele Pedone\, Aldo Petrucci\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

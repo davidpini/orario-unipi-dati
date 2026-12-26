@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Semeiotica\, metodologia clinica e tecniche di imaging e di si
+ mulazione in medicina - semeiotica medica (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a994dc0d9a30b0019941eaa-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-medica-l-z@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T100000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica medica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Stefano Masi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a994df01b466a00199e23cc-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-medica-l-z@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T091000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica medica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Domenico Trico'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a994e1a61f3ef006354b8b4-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-medica-l-z@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T091000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica medica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Domenico Trico'\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

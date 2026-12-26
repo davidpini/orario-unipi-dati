@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Antropologia e tafonomia forense
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11331f6810c30014e9cec5-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T163000Z
+DTEND:20270217T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae237-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T163000Z
+DTEND:20270224T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae239-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T163000Z
+DTEND:20270303T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae23b-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T163000Z
+DTEND:20270310T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae23d-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T163000Z
+DTEND:20270317T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae23f-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T163000Z
+DTEND:20270324T183000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acd739e1f00a12ae245-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T153000Z
+DTEND:20270414T173000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acd739e1f00a12ae247-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T153000Z
+DTEND:20270421T173000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acd739e1f00a12ae249-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T153000Z
+DTEND:20270428T173000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acd739e1f00a12ae24b-0073e-antropologia-e-tafonomia-forense@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T153000Z
+DTEND:20270505T173000Z
+SUMMARY:Antropologia e tafonomia forense
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

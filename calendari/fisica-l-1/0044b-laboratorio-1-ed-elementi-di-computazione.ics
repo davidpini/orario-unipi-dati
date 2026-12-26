@@ -1,0 +1,1169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio 1 ed elementi di computazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af197e8a7ff4f007cca1695-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1985d44054100192ab9b9-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T133000Z
+DTEND:20270107T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c3ea428cb001953a035-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19bcfa0993300dbac770d-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e06a428cb001953a090-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a042a0993300dbac784a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T153000Z
+DTEND:20270113T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983aad5f960014df9a8d-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987741b184007db95c6f-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5da428cb001953a042-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c06ad5f960014df9ba3-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e2f41b184007db95da9-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06641b184007db95e3e-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T153000Z
+DTEND:20270120T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983bad5f960014df9a8f-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987741b184007db95c71-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5ea428cb001953a044-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c07ad5f960014df9ba5-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3041b184007db95dab-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06741b184007db95e40-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T153000Z
+DTEND:20270127T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983bad5f960014df9a91-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T073000Z
+DTEND:20270128T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987841b184007db95c73-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5ea428cb001953a046-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T073000Z
+DTEND:20270201T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c07ad5f960014df9ba7-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T133000Z
+DTEND:20270201T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3041b184007db95dad-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T133000Z
+DTEND:20270202T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06741b184007db95e42-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T153000Z
+DTEND:20270203T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983cad5f960014df9a94-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T073000Z
+DTEND:20270204T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987841b184007db95c75-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T133000Z
+DTEND:20270204T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5fa428cb001953a048-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T073000Z
+DTEND:20270208T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c08ad5f960014df9ba9-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T133000Z
+DTEND:20270208T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3141b184007db95daf-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T133000Z
+DTEND:20270209T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06841b184007db95e44-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T153000Z
+DTEND:20270210T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983cad5f960014df9a96-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T073000Z
+DTEND:20270211T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987841b184007db95c77-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T133000Z
+DTEND:20270211T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5fa428cb001953a04a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c08ad5f960014df9bab-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3141b184007db95db1-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06841b184007db95e46-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983dad5f960014df9a98-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987941b184007db95c79-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c5fa428cb001953a04c-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c09ad5f960014df9bad-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3241b184007db95db3-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06941b184007db95e48-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983dad5f960014df9a9a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987941b184007db95c7b-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c60a428cb001953a04e-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c09ad5f960014df9baf-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3241b184007db95db8-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06941b184007db95e4a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983ead5f960014df9a9c-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987a41b184007db95c7d-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c60a428cb001953a050-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0aad5f960014df9bb1-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3341b184007db95dba-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06a41b184007db95e4c-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983ead5f960014df9a9e-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987a41b184007db95c7f-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c61a428cb001953a052-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0aad5f960014df9bb3-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3341b184007db95dbc-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06a41b184007db95e4e-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983fad5f960014df9aa0-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987b41b184007db95c81-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c61a428cb001953a054-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0bad5f960014df9bb5-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3341b184007db95dbe-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06b41b184007db95e51-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1983fad5f960014df9aa3-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T113000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987b41b184007db95c83-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T173000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06b41b184007db95e53-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19840ad5f960014df9aa5-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987d41b184007db95c86-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c62a428cb001953a056-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0bad5f960014df9bb7-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3441b184007db95dc4-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06c41b184007db95e55-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19841ad5f960014df9aa7-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987d41b184007db95c8a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c62a428cb001953a058-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0cad5f960014df9bb9-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3541b184007db95dc6-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06d41b184007db95e57-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19841ad5f960014df9aad-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987e41b184007db95c8c-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c63a428cb001953a05a-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19c0dad5f960014df9bbb-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e3541b184007db95dc8-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1a06d41b184007db95e59-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19842ad5f960014df9aaf-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T103000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1987e41b184007db95c8e-0044b-laboratorio-1-ed-elementi-di-computazion
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T163000Z
+SUMMARY:Laboratorio 1 ed elementi di computazione (Laboratorio)
+LOCATION:Fis Lab I
+DESCRIPTION:Docenti: Giuliana Rizzo\, Valerio Boschi\, Carmelo Sgro'\, Ange
+ la Papa\, Elena Graverini\, Esther Ciarrocchi\, Luca Baldini\, Giulia Casa
+ rosa\, Stefano Silvestri\n\nOrario non ufficiale\, aggiornato il 26 dicemb
+ re alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

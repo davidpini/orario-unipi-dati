@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Psicofisiologia integrata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b12945ee8445400146ff637-0079m-psicofisiologia-integrata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T130000Z
+DTEND:20270108T162000Z
+SUMMARY:Psicofisiologia integrata
+LOCATION:PN 2
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1295066810c30014e9f0c8-0079m-psicofisiologia-integrata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T160000Z
+DTEND:20270114T183000Z
+SUMMARY:Psicofisiologia integrata
+LOCATION:PN 2
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1295ce7ab0300019976035-0079m-psicofisiologia-integrata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T124000Z
+DTEND:20270118T151000Z
+SUMMARY:Psicofisiologia integrata
+LOCATION:PN 5
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12974133843000286aeef4-0079m-psicofisiologia-integrata@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T130000Z
+DTEND:20270122T162000Z
+SUMMARY:Psicofisiologia integrata
+LOCATION:PN 2
+DESCRIPTION:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

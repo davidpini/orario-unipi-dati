@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Group theory for material science/teoria dei gruppi per la sci
+ enza dei materiali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af445c74386da01012ffdcc-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T133000Z
+DTEND:20270217T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445d9a76f2e01124f89ca-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T133000Z
+DTEND:20270224T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445d9a76f2e01124f89cc-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T133000Z
+DTEND:20270303T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445d9a76f2e01124f89ce-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T133000Z
+DTEND:20270310T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445daa76f2e01124f89d0-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T133000Z
+DTEND:20270317T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445daa76f2e01124f89d2-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T133000Z
+DTEND:20270324T153000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445daa76f2e01124f89d4-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T123000Z
+DTEND:20270331T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445daa76f2e01124f89d6-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T123000Z
+DTEND:20270407T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445dba76f2e01124f89d8-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T123000Z
+DTEND:20270414T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445dba76f2e01124f89da-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T123000Z
+DTEND:20270421T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445dba76f2e01124f89dc-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T123000Z
+DTEND:20270428T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af445dba76f2e01124f89e0-0045b-group-theory-for-material-science-teoria
+ -dei-gruppi-per-la-scienza-dei-materiali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T123000Z
+DTEND:20270505T143000Z
+SUMMARY:Group theory for material science/teoria dei gruppi per la scienza 
+ dei materiali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Alessandra Toncelli\, Davide Baiocco\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

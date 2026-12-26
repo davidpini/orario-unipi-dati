@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Matematica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112781512b7600142bb164-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11279af893620019def617-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769aba700000b05b46a5-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5ca72f60014cc3356-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769aba700000b05b46a7-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5ca72f60014cc3358-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769aba700000b05b46a9-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5ca72f60014cc335a-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769aba700000b05b46ab-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e5ca72f60014cc335c-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769bba700000b05b46ad-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e6ca72f60014cc335e-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769bba700000b05b46b1-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e7ca72f60014cc3364-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769bba700000b05b46b3-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e7ca72f60014cc3366-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769bba700000b05b46b5-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e7ca72f60014cc3368-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769cba700000b05b46b7-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e7ca72f60014cc336a-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769cba700000b05b46b9-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e7ca72f60014cc336c-279aa-matematica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Matematica (Esercitazione)
+LOCATION:SR C1
+DESCRIPTION:Docenti: Guido Franchetti\, Ettore Minguzzi\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

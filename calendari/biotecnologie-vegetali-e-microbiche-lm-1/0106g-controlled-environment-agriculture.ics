@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Controlled environment agriculture
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b227595b4062f01310eb431-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T131500Z
+DTEND:20270305T144500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22549c6810c30014eadbd3-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T163000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22552545a46e00e57841fb-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T164500Z
+DTEND:20270305T181500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b4d17f8a00ad972cda-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T131500Z
+DTEND:20270312T144500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254cd1caebb01595f8867-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T163000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255606810c30014eadbe9-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T164500Z
+DTEND:20270312T181500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b4d17f8a00ad972cdc-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T131500Z
+DTEND:20270319T144500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254ce1caebb01595f8869-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T163000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255606810c30014eadbeb-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T164500Z
+DTEND:20270319T181500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b4d17f8a00ad972cde-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T131500Z
+DTEND:20270326T144500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254ce1caebb01595f886b-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T150000Z
+DTEND:20270326T163000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255616810c30014eadbed-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T164500Z
+DTEND:20270326T181500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b5d17f8a00ad972ce0-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T121500Z
+DTEND:20270402T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254ce1caebb01595f886d-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T140000Z
+DTEND:20270402T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255616810c30014eadbef-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T154500Z
+DTEND:20270402T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b5d17f8a00ad972ce2-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T121500Z
+DTEND:20270409T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254ce1caebb01595f886f-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255616810c30014eadbf6-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T154500Z
+DTEND:20270409T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b5d17f8a00ad972ce4-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T121500Z
+DTEND:20270416T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254ce1caebb01595f8871-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T140000Z
+DTEND:20270416T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255616810c30014eadbfb-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T154500Z
+DTEND:20270416T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b6d17f8a00ad972ce6-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T121500Z
+DTEND:20270423T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254cf1caebb01595f8873-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T140000Z
+DTEND:20270423T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255626810c30014eadbfd-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T154500Z
+DTEND:20270423T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b6d17f8a00ad972cea-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T121500Z
+DTEND:20270430T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254cf1caebb01595f8875-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255626810c30014eadbff-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T154500Z
+DTEND:20270430T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2275b6d17f8a00ad972cec-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T121500Z
+DTEND:20270507T134500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2254cf1caebb01595f8877-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T153000Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2255626810c30014eadc01-0106g-controlled-environment-agriculture@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T154500Z
+DTEND:20270507T171500Z
+SUMMARY:Controlled environment agriculture
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alberto Pardossi\, Alice Trivellini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di analisi alimentare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b211240d5c31400c375aebe-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T150000Z
+DTEND:20270305T163000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21127e23129400b5e193df-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T164500Z
+DTEND:20270305T181500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125a20f71d00c30fc45f-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T150000Z
+DTEND:20270312T163000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129cb4062f01310e7ecf-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T164500Z
+DTEND:20270312T181500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc461-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T150000Z
+DTEND:20270319T163000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129cb4062f01310e7ed1-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T164500Z
+DTEND:20270319T181500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc463-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T150000Z
+DTEND:20270326T163000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129cb4062f01310e7ed3-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T164500Z
+DTEND:20270326T181500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc465-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T140000Z
+DTEND:20270402T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129cb4062f01310e7ed5-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T154500Z
+DTEND:20270402T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc467-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T140000Z
+DTEND:20270409T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129cb4062f01310e7ed7-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T154500Z
+DTEND:20270409T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc469-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T140000Z
+DTEND:20270416T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129db4062f01310e7ed9-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T154500Z
+DTEND:20270416T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc46b-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T140000Z
+DTEND:20270423T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129db4062f01310e7edb-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T154500Z
+DTEND:20270423T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125b20f71d00c30fc46d-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T140000Z
+DTEND:20270430T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129db4062f01310e7edd-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T154500Z
+DTEND:20270430T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21125c20f71d00c30fc46f-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T140000Z
+DTEND:20270507T153000Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21129db4062f01310e7edf-2233z-laboratorio-di-analisi-alimentare@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T154500Z
+DTEND:20270507T171500Z
+SUMMARY:Laboratorio di analisi alimentare (Esercitazione)
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Andrea Serra\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

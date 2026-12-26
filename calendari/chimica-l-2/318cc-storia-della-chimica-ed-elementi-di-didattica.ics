@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Storia della chimica ed elementi di didattica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1293302881d80019b7449f-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c599e8445400147000a7-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c599e8445400147000a9-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c599e8445400147000ab-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T133000Z
+DTEND:20270202T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi B/032
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000ad-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T133000Z
+DTEND:20270209T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000af-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000b1-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000b3-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000b5-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000b7-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59ae8445400147000b9-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59be8445400147000bb-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T123000Z
+DTEND:20270330T143000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59be8445400147000bd-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T143000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59be8445400147000bf-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T143000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59be8445400147000c1-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T143000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b12c59be8445400147000c3-318cc-storia-della-chimica-ed-elementi-di-dida
+ ttica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T143000Z
+SUMMARY:Storia della chimica ed elementi di didattica
+LOCATION:Chi H/020
+DESCRIPTION:Docenti: Valentina Domenici\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

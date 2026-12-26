@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TIROCINIO III - Tirocinio III (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22b7cd23129400b5e1d8f7-1697z-tirocinio-iii-tirocinio-iii-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T131500Z
+DTEND:20270224T163000Z
+SUMMARY:TIROCINIO III - Tirocinio III (Stage)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gabriele Recchia\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22b7f4d17f8a00ad973d51-1697z-tirocinio-iii-tirocinio-iii-corso-a@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T131500Z
+DTEND:20270317T163000Z
+SUMMARY:TIROCINIO III - Tirocinio III (Stage)
+LOCATION:Fib L
+DESCRIPTION:Docenti: Gabriele Recchia\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

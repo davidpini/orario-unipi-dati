@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Entomologia viticola
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bef1f23129400b5e14edf-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef6ede12d700f06883e6-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1befc38cef0600d21e95f5-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf05823129400b5e14f01-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3c5866c600e55dd206-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9023129400b5e14ee3-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beff9cd218f0019561628-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0705866c600e55dd245-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd208-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9223129400b5e14ee5-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beff9cd218f001956162a-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0705866c600e55dd247-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd20a-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T131500Z
+DTEND:20270322T144500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9223129400b5e14ee7-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffacd218f001956162c-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0705866c600e55dd249-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffacd218f001956162e-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd24b-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd20c-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9223129400b5e14ee9-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffacd218f0019561630-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd24d-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd20e-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T121500Z
+DTEND:20270412T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9223129400b5e14eeb-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffacd218f0019561632-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd24f-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd210-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9323129400b5e14eed-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffacd218f0019561634-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd251-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd212-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9323129400b5e14eef-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffbcd218f0019561636-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd253-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd214-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9323129400b5e14ef1-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffbcd218f0019561638-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd255-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef3d5866c600e55dd216-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T134500Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bef9323129400b5e14ef3-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Entomologia viticola
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Renato Ricciardi\, Andrea Lucchi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beffbcd218f001956163a-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bf0715866c600e55dd257-010gg-entomologia-viticola@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Entomologia viticola (Esercitazione)
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Andrea Lucchi\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

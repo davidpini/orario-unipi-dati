@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elementi di calcolo e di fisica tecnica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ff9afde12d700f068ae3a-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T131500Z
+DTEND:20270324T144500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffcf25866c600e55e03cb-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c720f71d00c30faf5d-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T121500Z
+DTEND:20270331T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0d413cea004d542c65-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c720f71d00c30faf5f-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T121500Z
+DTEND:20270407T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0d413cea004d542c67-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c820f71d00c30faf61-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T121500Z
+DTEND:20270414T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0e413cea004d542c69-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c820f71d00c30faf63-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T121500Z
+DTEND:20270421T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0e413cea004d542c6b-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c820f71d00c30faf65-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T121500Z
+DTEND:20270428T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0e413cea004d542c6d-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff9c820f71d00c30faf67-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T121500Z
+DTEND:20270505T134500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffd0e413cea004d542c6f-0035a-elementi-di-calcolo-e-di-fisica-tecnica@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Elementi di calcolo e di fisica tecnica
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Paola Boito\, Grazia Salerno\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

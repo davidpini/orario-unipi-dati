@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Struttura della materia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af4290044054100192af26b-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4448544054100192afb1f-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291344054100192af270-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44494201c1c00eb23642e-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291344054100192af272-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44494201c1c00eb236430-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291344054100192af274-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44494201c1c00eb236432-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291344054100192af278-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44494201c1c00eb236434-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291344054100192af27a-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44495201c1c00eb236436-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44495201c1c00eb236438-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291444054100192af27c-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44495201c1c00eb23643a-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291444054100192af27e-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44495201c1c00eb23643c-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291444054100192af280-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44496201c1c00eb23643e-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291444054100192af282-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44496201c1c00eb236440-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291444054100192af284-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44496201c1c00eb236442-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4291544054100192af286-041bb-struttura-della-materia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Struttura della materia
+LOCATION:Fib A
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Valentina Tozzini\n\nOrario no
+ n ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+END:VCALENDAR

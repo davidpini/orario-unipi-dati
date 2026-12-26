@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecniche avanzate di radiodiagnostica e medicina nucleare - sp
+ ect-pet
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ace02986196c100284042bc-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T091000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace023e73d4e20092594bb5-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T151000Z
+DTEND:20270122T165000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace02e22612ac0019ae2412-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T091000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace041a73d4e20092594c29-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T151000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acdff2c206c9f007cf3cd65-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T133000Z
+DTEND:20270128T151000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0571206c9f007cf3cf35-231ff-tecniche-avanzate-di-radiodiagnostica-e-
+ medicina-nucleare-spect-pet@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T133000Z
+DTEND:20270129T160000Z
+SUMMARY:Tecniche avanzate di radiodiagnostica e medicina nucleare - spect-p
+ et
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Giacomo Aringhieri\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

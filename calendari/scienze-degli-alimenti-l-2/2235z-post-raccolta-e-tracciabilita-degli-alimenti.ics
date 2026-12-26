@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Post-raccolta e tracciabilità degli alimenti
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2107d1d5c31400c375a8a4-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21084fb4062f01310e7b66-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21099a23129400b5e18ff8-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e85866c600e55e124d-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210865d5c31400c375a90d-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cad17f8a00ad96e920-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211af523129400b5e197ee-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T123000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e85866c600e55e124f-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210865d5c31400c375a90f-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cad17f8a00ad96e922-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e85866c600e55e1251-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210865d5c31400c375a911-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cbd17f8a00ad96e924-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T091500Z
+DTEND:20270326T104500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e85866c600e55e1253-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210866d5c31400c375a913-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cbd17f8a00ad96e926-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T081500Z
+DTEND:20270402T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211b11d17f8a00ad96efc5-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e95866c600e55e1255-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210866d5c31400c375a915-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cbd17f8a00ad96e928-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T081500Z
+DTEND:20270409T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e95866c600e55e1257-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210866d5c31400c375a917-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cbd17f8a00ad96e92a-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T081500Z
+DTEND:20270416T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e95866c600e55e1259-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210866d5c31400c375a919-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109cbd17f8a00ad96e92c-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T081500Z
+DTEND:20270423T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e95866c600e55e125b-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210866d5c31400c375a91b-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109ccd17f8a00ad96e92e-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107e95866c600e55e125d-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210867d5c31400c375a91d-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109ccd17f8a00ad96e930-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211b2723129400b5e19857-2235z-post-raccolta-e-tracciabilita-degli-alim
+ enti@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T113000Z
+SUMMARY:Post-raccolta e tracciabilità degli alimenti (Esercitazione)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Laura Pistelli\, Alberto Vangelisti\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto costituzionale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b215611d5c31400c375c52b-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cf0a6da60089a787fe-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cf0a6da60089a78800-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cf0a6da60089a78802-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27cf0a6da60089a78804-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a78808-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a7880a-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a7880c-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a7880e-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a78810-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a78812-157nn-diritto-costituzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Diritto costituzionale
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

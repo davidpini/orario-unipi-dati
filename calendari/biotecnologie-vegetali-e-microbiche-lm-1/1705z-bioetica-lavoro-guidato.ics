@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bioetica (lavoro guidato)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b224f1ed17f8a00ad97204e-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4cb4062f01310ea7bd-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4cb4062f01310ea7bf-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4db4062f01310ea7c1-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4db4062f01310ea7c3-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4db4062f01310ea7c5-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4db4062f01310ea7c7-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4db4062f01310ea7c9-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4eb4062f01310ea7cb-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4eb4062f01310ea7cd-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f4eb4062f01310ea7cf-1705z-bioetica-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Bioetica (lavoro guidato)
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

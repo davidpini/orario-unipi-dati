@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Storia del diritto I e II - storia del diritto I (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1027999959c90019fcba15-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e9ac089b0019c5261a-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e9ac089b0019c5261c-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21e9ac089b0019c5261e-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eaac089b0019c52620-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eaac089b0019c52622-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T110000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eaac089b0019c52624-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eaac089b0019c52626-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eaac089b0019c52628-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21ebac089b0019c5262a-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21ebac089b0019c5262c-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21ebac089b0019c5262e-206nn-storia-del-diritto-i-e-ii-storia-del-dir
+ itto-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T100000Z
+SUMMARY:Storia del diritto I e II - storia del diritto I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Andrea Landi\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atom optics / ottica atomica - atom optics / ottica atomica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac4ef7cbec00192ebb5e1-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc32e8b06e9c0141b30887-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb391b06e9c0141b3405b-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fb01804c016184e72e-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333c01804c016185144a-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb39db9218401f00672f8-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fb01804c016184e730-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333d01804c016185144c-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb39eb9218401f00672fa-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fb01804c016184e732-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333d01804c016185144e-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb39eb9218401f00672fc-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fc01804c016184e734-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333d01804c0161851450-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb39eb9218401f00672fe-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fc01804c016184e736-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333d01804c0161851452-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333d01804c0161851454-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a0b9218401f0067303-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fc01804c016184e738-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333e01804c0161851456-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a0b9218401f0067305-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fc01804c016184e73a-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333e01804c0161851458-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a0b9218401f0067307-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fc01804c016184e73c-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333e01804c016185145a-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a1b9218401f0067309-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fd01804c016184e73e-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333e01804c016185145c-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a1b9218401f006730b-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fd01804c016184e740-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc333f01804c016185145e-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3a1b9218401f006730d-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac4fd01804c016184e742-221bb-atom-optics-ottica-atomica-atom-optics-o
+ ttica-atomica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Atom optics / ottica atomica - atom optics / ottica atomica
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Ennio Arimondo\, Donatella Ciampini\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

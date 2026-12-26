@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Difesa biologica e integrata dagli artropodi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22857cb4062f01310eb82b-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2285ff9584a2014fb63e41-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22882c23129400b5e1cf8d-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2285971caebb01595f9897-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22861c9584a2014fb63e45-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22885d1caebb01595f9932-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2285971caebb01595f9899-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22861d9584a2014fb63e47-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22885d1caebb01595f9934-545gg-difesa-biologica-e-integrata-dagli-artro
+ podi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Difesa biologica e integrata dagli artropodi
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Angelo Canale\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

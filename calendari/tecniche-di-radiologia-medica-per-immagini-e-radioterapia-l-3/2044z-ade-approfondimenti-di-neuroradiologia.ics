@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - approfondimenti di neuroradiologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec7b6adb6790233714f0f-2044z-ade-approfondimenti-di-neuroradiologia@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T142000Z
+DTEND:20270114T160000Z
+SUMMARY:Ade - approfondimenti di neuroradiologia
+LOCATION:Cis 3_4
+DESCRIPTION:Docenti: Mirco Cosottini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b07e20631c8ec029767314a-2044z-ade-approfondimenti-di-neuroradiologia@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Ade - approfondimenti di neuroradiologia
+LOCATION:Cis 3_4
+DESCRIPTION:Docenti: Mirco Cosottini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1960d3739e1f00a12ab70b-2044z-ade-approfondimenti-di-neuroradiologia@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T160000Z
+SUMMARY:Ade - approfondimenti di neuroradiologia
+LOCATION:Cis 3_4
+DESCRIPTION:Docenti: Mirco Cosottini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b07e19c4899b002084e2898-2044z-ade-approfondimenti-di-neuroradiologia@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T105000Z
+DTEND:20270128T123000Z
+SUMMARY:Ade - approfondimenti di neuroradiologia
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Mirco Cosottini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ecologia e gestione delle piante invasive a tutela della biodi
+ versità (lavoro guidato)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21378fb4062f01310e90a5-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137e19584a2014fb61715-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137b06810c30014eac556-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137f823129400b5e1a81c-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137b16810c30014eac558-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2137f823129400b5e1a81e-2087z-ecologia-e-gestione-delle-piante-invasiv
+ e-a-tutela-della-biodiversita-lavoro-guidato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Ecologia e gestione delle piante invasive a tutela della biodiversi
+ tà (lavoro guidato)
+LOCATION:Pia H2
+DESCRIPTION:Docenti: Iduna Arduini\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

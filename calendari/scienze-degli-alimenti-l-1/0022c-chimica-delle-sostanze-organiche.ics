@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica delle sostanze organiche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ff8d15866c600e55e0291-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdec6810c30014ea9981-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e0296-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe0fde12d700f068af5a-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e0298-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe0fde12d700f068af5c-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e029a-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe0fde12d700f068af5e-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e029c-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe0fde12d700f068af60-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e029e-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe10de12d700f068af62-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e02a0-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe10de12d700f068af64-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e02a2-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe10de12d700f068af66-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8ef5866c600e55e02a4-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe10de12d700f068af68-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ff8f05866c600e55e02a6-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffe10de12d700f068af6a-0022c-chimica-delle-sostanze-organiche@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Chimica delle sostanze organiche
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Alessandra Operamolla\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

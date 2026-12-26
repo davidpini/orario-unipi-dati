@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Processi dell'apprendimento e metodologie della formazione - m
+ etodologie della formazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad080e8db51490019d56ab8-0079f-processi-dell-apprendimento-e-metodologi
+ e-della-formazione-metodologie-della-formazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T100000Z
+SUMMARY:Processi dell'apprendimento e metodologie della formazione - metodo
+ logie della formazione
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Francesco Germini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad08127c7e7bf0028d7feeb-0079f-processi-dell-apprendimento-e-metodologi
+ e-della-formazione-metodologie-della-formazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T100000Z
+DTEND:20270108T123000Z
+SUMMARY:Processi dell'apprendimento e metodologie della formazione - metodo
+ logie della formazione
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Francesco Germini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad0812d2612ac0019ae6454-0079f-processi-dell-apprendimento-e-metodologi
+ e-della-formazione-metodologie-della-formazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T100000Z
+SUMMARY:Processi dell'apprendimento e metodologie della formazione - metodo
+ logie della formazione
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Francesco Germini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad0813554f92000d6cfaaf9-0079f-processi-dell-apprendimento-e-metodologi
+ e-della-formazione-metodologie-della-formazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T100000Z
+SUMMARY:Processi dell'apprendimento e metodologie della formazione - metodo
+ logie della formazione
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Francesco Germini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad0813c78a40800f498e0a8-0079f-processi-dell-apprendimento-e-metodologi
+ e-della-formazione-metodologie-della-formazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T073000Z
+DTEND:20270129T100000Z
+SUMMARY:Processi dell'apprendimento e metodologie della formazione - metodo
+ logie della formazione
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Francesco Germini\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Semeiotica\, metodologia clinica e tecniche di imaging e di si
+ mulazione in medicina - semeiotica chirurgica (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a994cb061f3ef006354b7c9-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-l-z@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T100000Z
+DTEND:20270113T105000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Niccolo' Napoli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a994de403caae0014e63fa9-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-l-z@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T105000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Niccolo' Napoli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a994e2f4baa9b0035d8ce62-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-l-z@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T105000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 3
+DESCRIPTION:Docenti: Niccolo' Napoli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

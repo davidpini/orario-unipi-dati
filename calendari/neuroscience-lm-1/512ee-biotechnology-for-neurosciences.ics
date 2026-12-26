@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotechnology for neurosciences
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1131dc280fb1001923b18f-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1134ba7ab0300019973fb9-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa5739e1f00a12adfbd-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aca287fec0014b66831-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa5739e1f00a12adfbf-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aca287fec0014b66833-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa5739e1f00a12adfc1-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb287fec0014b66835-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa5739e1f00a12adfc3-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb287fec0014b66837-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa6739e1f00a12adfc5-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb287fec0014b66839-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa6739e1f00a12adfcb-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc287fec0014b6683f-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa6739e1f00a12adfcd-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc287fec0014b66841-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa6739e1f00a12adfcf-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc287fec0014b66843-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa6739e1f00a12adfd1-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR E1
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc287fec0014b66845-512ee-biotechnology-for-neurosciences@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Biotechnology for neurosciences
+LOCATION:SR C
+DESCRIPTION:Docenti: Andrea Cerase\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

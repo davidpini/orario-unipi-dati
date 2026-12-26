@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Medicina fisica e riabilitativa II e riabilitazione neurologic
+ a - medicina fisica e riabilitativa
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0421e7759ec9020f58f68c-255ff-medicina-fisica-e-riabilitativa-ii-e-ria
+ bilitazione-neurologica-medicina-fisica-e-riabilitativa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T100000Z
+SUMMARY:Medicina fisica e riabilitativa II e riabilitazione neurologica - m
+ edicina fisica e riabilitativa
+LOCATION:SCh Oc
+DESCRIPTION:Docenti: Carmelo Chisari\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

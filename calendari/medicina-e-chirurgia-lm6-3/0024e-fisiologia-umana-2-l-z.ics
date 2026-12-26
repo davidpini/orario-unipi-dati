@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia umana 2 (L-Z)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69c96935993b0019f557d1-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c9953593870014b470c8-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c988f00ea40014e22284-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T105000Z
+DTEND:20270113T123000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Lorenzo Cangiano\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c96935993b0019f557d3-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Lorenzo Cangiano\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c9963593870014b470ca-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Lorenzo Cangiano\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c988f00ea40014e22286-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T105000Z
+DTEND:20270120T123000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c96a35993b0019f557d5-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c9963593870014b470cc-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c988f00ea40014e22288-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T105000Z
+DTEND:20270127T123000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c96a35993b0019f557d7-0024e-fisiologia-umana-2-l-z@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T073000Z
+DTEND:20270128T091000Z
+SUMMARY:Fisiologia umana 2
+LOCATION:PN 3
+DESCRIPTION:Docenti: Paola Binda\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

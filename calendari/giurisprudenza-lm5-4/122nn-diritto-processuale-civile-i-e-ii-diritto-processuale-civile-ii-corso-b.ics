@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto processuale civile I e II - diritto processuale civile
+  II (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bcb30413cea004d53f190-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2159295866c600e55e336f-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52b04-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a7895d-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52b06-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a7895f-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271384feef0019b52b08-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78961-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b0a-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ec0a6da60089a78963-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b0c-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b0e-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ed0a6da60089a78967-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b10-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ed0a6da60089a78969-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b12-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ed0a6da60089a7896b-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b14-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ed0a6da60089a7896e-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b16-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ed0a6da60089a78971-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a271484feef0019b52b18-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ee0a6da60089a78973-122nn-diritto-processuale-civile-i-e-ii-diritt
+ o-processuale-civile-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto processuale civile I e II - diritto processuale civile II
+LOCATION:Car 2
+DESCRIPTION:Docenti: Davide Amadei\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

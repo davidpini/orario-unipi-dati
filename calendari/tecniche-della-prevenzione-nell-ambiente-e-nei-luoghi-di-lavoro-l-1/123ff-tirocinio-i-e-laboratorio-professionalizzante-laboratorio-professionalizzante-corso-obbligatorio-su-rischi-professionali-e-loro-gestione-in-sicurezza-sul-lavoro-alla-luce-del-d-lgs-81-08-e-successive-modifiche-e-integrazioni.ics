@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tirocinio I e laboratorio professionalizzante - laboratorio pr
+ ofessionalizzante+ corso obbligatorio su “rischi professionali e loro ge
+ stione in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive m
+ odifiche e integrazioni”.
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afff93db22a42021b009941-123ff-tirocinio-i-e-laboratorio-professionaliz
+ zante-laboratorio-professionalizzante-corso-obbligatorio-su-rischi-profess
+ ionali-e-loro-gestione-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e
+ -successive-modifiche-e-integrazioni@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Tirocinio I e laboratorio professionalizzante - laboratorio profess
+ ionalizzante+ corso obbligatorio su “rischi professionali e loro gestion
+ e in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive modifi
+ che e integrazioni”. (Laboratorio)
+LOCATION:SMed MAS
+DESCRIPTION:Docenti: Paola Valentini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afffc8482466d01b4eb9d4c-123ff-tirocinio-i-e-laboratorio-professionaliz
+ zante-laboratorio-professionalizzante-corso-obbligatorio-su-rischi-profess
+ ionali-e-loro-gestione-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e
+ -successive-modifiche-e-integrazioni@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T133000Z
+DTEND:20270111T160000Z
+SUMMARY:Tirocinio I e laboratorio professionalizzante - laboratorio profess
+ ionalizzante+ corso obbligatorio su “rischi professionali e loro gestion
+ e in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive modifi
+ che e integrazioni”. (Laboratorio)
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Paola Valentini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afffca2759ec9020f58c73d-123ff-tirocinio-i-e-laboratorio-professionaliz
+ zante-laboratorio-professionalizzante-corso-obbligatorio-su-rischi-profess
+ ionali-e-loro-gestione-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e
+ -successive-modifiche-e-integrazioni@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Tirocinio I e laboratorio professionalizzante - laboratorio profess
+ ionalizzante+ corso obbligatorio su “rischi professionali e loro gestion
+ e in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive modifi
+ che e integrazioni”. (Laboratorio)
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Paola Valentini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afffcb682466d01b4eb9d54-123ff-tirocinio-i-e-laboratorio-professionaliz
+ zante-laboratorio-professionalizzante-corso-obbligatorio-su-rischi-profess
+ ionali-e-loro-gestione-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e
+ -successive-modifiche-e-integrazioni@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Tirocinio I e laboratorio professionalizzante - laboratorio profess
+ ionalizzante+ corso obbligatorio su “rischi professionali e loro gestion
+ e in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive modifi
+ che e integrazioni”. (Laboratorio)
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Paola Valentini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afffcd882466d01b4eb9d5c-123ff-tirocinio-i-e-laboratorio-professionaliz
+ zante-laboratorio-professionalizzante-corso-obbligatorio-su-rischi-profess
+ ionali-e-loro-gestione-in-sicurezza-sul-lavoro-alla-luce-del-d-lgs-81-08-e
+ -successive-modifiche-e-integrazioni@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T160000Z
+SUMMARY:Tirocinio I e laboratorio professionalizzante - laboratorio profess
+ ionalizzante+ corso obbligatorio su “rischi professionali e loro gestion
+ e in sicurezza sul lavoro alla luce del d. lgs . 81/08 e successive modifi
+ che e integrazioni”. (Laboratorio)
+LOCATION:SMed MAS
+DESCRIPTION:Docenti: Paola Valentini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

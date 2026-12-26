@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica 2 (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af300bbbef95b00e2b0c3e1-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T133000Z
+DTEND:20270201T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3020a44054100192adfe6-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T073000Z
+DTEND:20270202T093000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a0a1d60330014aec2fd-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T073000Z
+DTEND:20270204T093000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cb1d60330014aec130-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T133000Z
+DTEND:20270208T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3021cc17f4600ec1c1681-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T073000Z
+DTEND:20270209T093000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af30a17a0993300dbac9f1f-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T073000Z
+DTEND:20270211T093000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cb1d60330014aec132-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cb1d60330014aec134-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cb1d60330014aec136-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cb1d60330014aec138-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cc1d60330014aec13a-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cc1d60330014aec13c-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cc1d60330014aec13e-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cc1d60330014aec140-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cd1d60330014aec142-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cd1d60330014aec144-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af300cd1d60330014aec146-029bb-fisica-2-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Fisica 2
+LOCATION:Fib B
+DESCRIPTION:Docenti: Maria Luisa Chiofalo\, Andrea Carlo Marini\, Francesco
+  Forti\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per
+  i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

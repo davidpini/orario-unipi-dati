@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genetica e genomica - genomica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1130c044071c0019aabe8e-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1137892881d80019b72451-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa3739e1f00a12adfa0-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba7ca72f60014cc3b97-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfa2-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba7ca72f60014cc3b99-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfa4-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba7ca72f60014cc3b9b-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfa6-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba7ca72f60014cc3b9d-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfa8-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfae-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba8ca72f60014cc3ba5-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfb0-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba8ca72f60014cc3ba7-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa4739e1f00a12adfb2-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba8ca72f60014cc3ba9-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa5739e1f00a12adfb4-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Genetica e genomica - genomica (Laboratorio)
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba9ca72f60014cc3bab-379ee-genetica-e-genomica-genomica@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Genetica e genomica - genomica
+LOCATION:SR D
+DESCRIPTION:Docenti: Federica Gemignani\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

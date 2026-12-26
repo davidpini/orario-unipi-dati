@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Economic\, legal\, management\, social aspects of digital heal
+ th
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b191fa0287fec0014b64634-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b191f3f739e1f00a12aa8e7-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc0ba700000b05b4bb8-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5223129400b5e14de4-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc0ba700000b05b4bba-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5223129400b5e14de6-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc0ba700000b05b4bbc-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5323129400b5e14de8-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc1ba700000b05b4bbe-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5323129400b5e14dea-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc1ba700000b05b4bc0-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14dee-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc3ba700000b05b4bc4-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14df0-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc3ba700000b05b4bc6-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14df2-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc3ba700000b05b4bc8-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14df4-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc3ba700000b05b4bca-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14df6-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc4ba700000b05b4bcc-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb5423129400b5e14df8-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T090000Z
+DTEND:20270507T110000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7fc4ba700000b05b4bce-0004p-economic-legal-management-social-aspects
+ -of-digital-health@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T140000Z
+SUMMARY:Economic\, legal\, management\, social aspects of digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Anna Monreale\, Mariarita Pierotti\, Giuseppe Prencipe
+ \n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cam
+ bi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

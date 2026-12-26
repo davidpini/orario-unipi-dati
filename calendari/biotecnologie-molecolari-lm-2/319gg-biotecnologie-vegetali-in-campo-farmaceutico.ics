@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotecnologie vegetali in campo farmaceutico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113546280fb1001923b48f-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T163000Z
+DTEND:20270218T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5d287fec0014b66df6-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T163000Z
+DTEND:20270225T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5d287fec0014b66df8-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T163000Z
+DTEND:20270304T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5d287fec0014b66dfa-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T163000Z
+DTEND:20270311T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5d287fec0014b66dfc-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T163000Z
+DTEND:20270318T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5e287fec0014b66dfe-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T163000Z
+DTEND:20270325T183000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5e287fec0014b66e04-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T153000Z
+DTEND:20270415T173000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5e287fec0014b66e06-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T153000Z
+DTEND:20270422T173000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5f287fec0014b66e08-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T153000Z
+DTEND:20270429T173000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b5f287fec0014b66e0a-319gg-biotecnologie-vegetali-in-campo-farmaceu
+ tico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T153000Z
+DTEND:20270506T173000Z
+SUMMARY:Biotecnologie vegetali in campo farmaceutico
+LOCATION:SR G1
+DESCRIPTION:Docenti: Alessandra Francini\, Antonio Ferrante\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+END:VCALENDAR

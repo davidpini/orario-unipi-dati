@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sistemi giuridici comparati (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b10261a9959c90019fcb9e5-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc7326810c30014ea629f-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T074500Z
+DTEND:20270218T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b215105b4062f01310e96a2-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T074500Z
+DTEND:20270219T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d3ac089b0019c52584-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2757173b430014c6b702-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T074500Z
+DTEND:20270225T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b54eca33e0019b984d6-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T074500Z
+DTEND:20270226T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d6ac089b0019c52586-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2757173b430014c6b704-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T074500Z
+DTEND:20270304T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b55eca33e0019b984d8-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T074500Z
+DTEND:20270305T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d6ac089b0019c52588-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b706-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T074500Z
+DTEND:20270311T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b55eca33e0019b984da-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T074500Z
+DTEND:20270312T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d6ac089b0019c5258a-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b708-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T074500Z
+DTEND:20270318T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b55eca33e0019b984dc-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T074500Z
+DTEND:20270319T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d6ac089b0019c5258c-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b70a-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T074500Z
+DTEND:20270325T091500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b70c-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T064500Z
+DTEND:20270401T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b57eca33e0019b984e0-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T064500Z
+DTEND:20270402T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d7ac089b0019c5258e-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b70e-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T064500Z
+DTEND:20270408T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b57eca33e0019b984e2-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T064500Z
+DTEND:20270409T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d7ac089b0019c52590-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2758173b430014c6b710-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T064500Z
+DTEND:20270415T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b57eca33e0019b984e4-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T064500Z
+DTEND:20270416T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d9ac089b0019c52592-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2759173b430014c6b712-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T064500Z
+DTEND:20270422T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b58eca33e0019b984e6-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T064500Z
+DTEND:20270423T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d9ac089b0019c52594-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2759173b430014c6b714-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T064500Z
+DTEND:20270429T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b58eca33e0019b984e8-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T064500Z
+DTEND:20270430T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21d9ac089b0019c52596-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2759173b430014c6b716-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T064500Z
+DTEND:20270506T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b58eca33e0019b984ea-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T064500Z
+DTEND:20270507T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21daac089b0019c52598-213nn-sistemi-giuridici-comparati-corso-b@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Sistemi giuridici comparati
+LOCATION:Car 1
+DESCRIPTION:Docenti: Angioletta Sperti\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

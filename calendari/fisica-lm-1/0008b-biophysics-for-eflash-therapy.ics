@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BIOPHYSICS FOR eFLASH THERAPY
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ffb39cd218f00195644e2-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5c5866c600e55e0335-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5c5866c600e55e0337-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5c5866c600e55e0339-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5d5866c600e55e033b-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5d5866c600e55e033d-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5d5866c600e55e0341-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5e5866c600e55e0343-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5e5866c600e55e0345-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5e5866c600e55e0347-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5e5866c600e55e0349-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb5e5866c600e55e034b-0008b-biophysics-for-eflash-therapy@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:BIOPHYSICS FOR eFLASH THERAPY
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Esther Ciarrocchi\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

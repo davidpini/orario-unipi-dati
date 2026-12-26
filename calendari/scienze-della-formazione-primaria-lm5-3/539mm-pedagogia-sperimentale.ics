@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pedagogia sperimentale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b211abcd17f8a00ad96efa2-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ad86810c30014eab24a-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ad96810c30014eab24c-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ad96810c30014eab24e-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ad96810c30014eab250-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ad96810c30014eab252-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T104500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ada6810c30014eab254-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T080000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ada6810c30014eab258-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T080000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ada6810c30014eab25a-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T080000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211ada6810c30014eab25c-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T080000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2114356810c30014eaae27-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T113000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib F
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b211adb6810c30014eab25e-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T094500Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2114f420f71d00c30fc5ba-539mm-pedagogia-sperimentale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T113000Z
+SUMMARY:Pedagogia sperimentale
+LOCATION:Fib F
+DESCRIPTION:Docenti: Elena Falaschi\, Donatella Fantozzi\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

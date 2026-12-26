@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Advanced databases
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b040a1524dddc0253b4e282-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0409c124dddc0253b4e25a-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0409d784187a026e6ade13-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e7e287fec0014b675ef-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab284739e1f00a12af6b1-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac270739e1f00a12afc8c-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e7e287fec0014b675f5-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab284739e1f00a12af6b3-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac270739e1f00a12afc8e-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e7e287fec0014b675fc-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab284739e1f00a12af6b5-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac270739e1f00a12afc90-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e7e287fec0014b67603-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab284739e1f00a12af6b7-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac270739e1f00a12afc92-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e7e287fec0014b67608-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab284739e1f00a12af6b9-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac271739e1f00a12afc94-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6bb-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac271739e1f00a12afc96-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e80287fec0014b6760c-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6bd-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac271739e1f00a12afc98-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e80287fec0014b6760e-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6bf-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac272739e1f00a12afc9a-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e81287fec0014b67610-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6c1-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac272739e1f00a12afc9c-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e81287fec0014b67612-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6c3-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac272739e1f00a12afc9e-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e81287fec0014b67614-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T070000Z
+DTEND:20270504T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab285739e1f00a12af6c5-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac272739e1f00a12afca0-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7e82287fec0014b67616-641aa-advanced-databases@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T070000Z
+DTEND:20270511T090000Z
+SUMMARY:Advanced databases
+LOCATION:Fib C
+DESCRIPTION:Docenti: Giorgio Ghelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

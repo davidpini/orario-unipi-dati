@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiology and public health - health risk assessment
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d9c6a38870014b42b43-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T123000Z
+DTEND:20270216T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1134c52881d80019b72110-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1fca72f60014cc365c-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T123000Z
+DTEND:20270223T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3a287fec0014b66cb8-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1fca72f60014cc365e-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T123000Z
+DTEND:20270302T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3a287fec0014b66cba-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1fca72f60014cc3660-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T123000Z
+DTEND:20270309T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3a287fec0014b66cbc-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1fca72f60014cc3662-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T123000Z
+DTEND:20270316T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3b287fec0014b66cbe-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a1fca72f60014cc3664-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T123000Z
+DTEND:20270323T143000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3b287fec0014b66cc0-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a20ca72f60014cc366b-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T113000Z
+DTEND:20270413T133000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c287fec0014b66cc6-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a20ca72f60014cc366d-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T113000Z
+DTEND:20270420T133000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c287fec0014b66cc8-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a20ca72f60014cc366f-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T113000Z
+DTEND:20270427T133000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c287fec0014b66cca-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a21ca72f60014cc3671-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T113000Z
+DTEND:20270504T133000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b3c287fec0014b66ccc-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a21ca72f60014cc3673-022fe-microbiology-and-public-health-health-ri
+ sk-assessment@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T113000Z
+DTEND:20270511T133000Z
+SUMMARY:Microbiology and public health - health risk assessment
+LOCATION:SR D1
+DESCRIPTION:Docenti: Marco Verani\, Ileana Federigi\n\nOrario non ufficiale
+ \, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto commerciale I e II - diritto commerciale II (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1baead739e1f00a12b05ec-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1131e0280fb1001923b191-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11203644071c0019aabac4-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c8eca33e0019b97e53-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256398d79700931fecd5-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2689eca33e0019b981ff-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c8eca33e0019b97e55-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256398d79700931fecd7-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268aeca33e0019b98201-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c8eca33e0019b97e57-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256398d79700931fecd9-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268aeca33e0019b98203-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c8eca33e0019b97e59-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256498d79700931fecdb-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268aeca33e0019b98205-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c9eca33e0019b97e5b-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256498d79700931fecdd-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268aeca33e0019b98207-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268aeca33e0019b98209-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c9eca33e0019b97e5d-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256698d79700931fece1-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268beca33e0019b9820b-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c9eca33e0019b97e5f-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256698d79700931fece3-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268beca33e0019b9820d-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c9eca33e0019b97e61-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256698d79700931fece5-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268beca33e0019b9820f-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c9eca33e0019b97e63-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256798d79700931fece7-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268beca33e0019b98211-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23caeca33e0019b97e65-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256798d79700931fece9-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268beca33e0019b98213-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23caeca33e0019b97e67-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a256798d79700931feceb-121nn-diritto-commerciale-i-e-ii-diritto-comme
+ rciale-ii-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Diritto commerciale I e II - diritto commerciale II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Francesco Barachini\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

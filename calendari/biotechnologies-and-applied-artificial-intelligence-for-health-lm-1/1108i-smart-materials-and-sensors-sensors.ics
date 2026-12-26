@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smart materials and sensors - sensors
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112b90c4f5d30014ad5fdf-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1137e37ab03000199740be-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T143000Z
+DTEND:20270219T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bfba700000b05b4841-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc1ca72f60014cc3cfc-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T143000Z
+DTEND:20270226T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bfba700000b05b4843-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc2ca72f60014cc3cfe-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T143000Z
+DTEND:20270305T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bfba700000b05b4845-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc2ca72f60014cc3d00-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T143000Z
+DTEND:20270312T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76bfba700000b05b4847-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc2ca72f60014cc3d02-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T143000Z
+DTEND:20270319T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c0ba700000b05b4849-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c0ba700000b05b484d-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc3ca72f60014cc3d0a-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T133000Z
+DTEND:20270416T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c0ba700000b05b484f-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc3ca72f60014cc3d0c-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T133000Z
+DTEND:20270423T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c0ba700000b05b4851-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc3ca72f60014cc3d0e-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T133000Z
+DTEND:20270430T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c1ba700000b05b4853-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc3ca72f60014cc3d10-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T133000Z
+DTEND:20270507T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c1ba700000b05b4855-1108i-smart-materials-and-sensors-sensors@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Smart materials and sensors - sensors
+LOCATION:SR E1
+DESCRIPTION:Docenti: Giuseppe Barillaro\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

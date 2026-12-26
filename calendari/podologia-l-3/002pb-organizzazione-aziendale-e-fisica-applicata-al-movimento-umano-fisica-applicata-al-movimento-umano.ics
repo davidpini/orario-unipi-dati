@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Organizzazione aziendale e fisica applicata al movimento umano
+  - fisica applicata al movimento umano
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b06cb3824dddc0253b53570-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T165000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06caaca1cab10212c45192-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T133000Z
+DTEND:20270113T160000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06cbfd82466d01b4ec1f5f-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T165000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06cc0424dddc0253b53590-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T165000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06cc27a1cab10212c451d4-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T100000Z
+DTEND:20270126T123000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06cc7f24dddc0253b535c2-002pb-organizzazione-aziendale-e-fisica-applic
+ ata-al-movimento-umano-fisica-applicata-al-movimento-umano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T105000Z
+DTEND:20270129T123000Z
+SUMMARY:Organizzazione aziendale e fisica applicata al movimento umano - fi
+ sica applicata al movimento umano
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Maria Evelina Fantacci\n\nOrario non ufficiale\, aggio
+ rnato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

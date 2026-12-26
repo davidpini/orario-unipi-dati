@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Natural language processing for digital health applications
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e9604e1a7e90019bcaa89-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e964ce1a7e90019bcaaa0-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0bf53a1600aba21689-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab30fcd218f001955eef7-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0bf53a1600aba2168d-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab30fcd218f001955eef9-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0bf53a1600aba2168f-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab30fcd218f001955eefb-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0bf53a1600aba21691-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab30fcd218f001955eefd-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba21693-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab30fcd218f001955eeff-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab310cd218f001955ef01-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba21695-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab310cd218f001955ef03-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba21697-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab310cd218f001955ef05-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba21699-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab310cd218f001955ef07-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba2169b-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab310cd218f001955ef09-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba2169d-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab311cd218f001955ef0b-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b0cf53a1600aba2169f-0009a-natural-language-processing-for-digital-
+ health-applications@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T090000Z
+DTEND:20270510T110000Z
+SUMMARY:Natural language processing for digital health applications
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Vincenzo Gervasi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

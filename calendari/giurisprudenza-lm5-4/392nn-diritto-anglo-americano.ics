@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto anglo-americano
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112546f893620019def5ca-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc9316810c30014ea6357-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21528f6810c30014eacdd7-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231e173b430014c6b509-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276e173b430014c6b7db-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b74eca33e0019b985b0-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b50b-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276e173b430014c6b7dd-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b75eca33e0019b985b2-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b50d-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276e173b430014c6b7df-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b75eca33e0019b985b4-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b50f-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276f173b430014c6b7e1-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b75eca33e0019b985b6-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b511-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276f173b430014c6b7e3-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a276f173b430014c6b7e5-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b77eca33e0019b985ba-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b513-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2770173b430014c6b7e7-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b78eca33e0019b985bc-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231f173b430014c6b515-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2770173b430014c6b7e9-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b78eca33e0019b985be-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2320173b430014c6b517-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2770173b430014c6b7eb-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b79eca33e0019b985c0-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2320173b430014c6b519-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2771173b430014c6b7ed-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b79eca33e0019b985c2-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2320173b430014c6b51b-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2771173b430014c6b7ef-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b79eca33e0019b985c4-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2320173b430014c6b51d-392nn-diritto-anglo-americano@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto anglo-americano
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Angioletta Sperti\, Rachele Bizzari\n\nOrario non uffi
+ ciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

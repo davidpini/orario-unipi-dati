@@ -1,0 +1,433 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum chromodynamics / cromodinamica quantistica - cromodina
+ mica quantistica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc214501804c0161850f48-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096020f71d00c30fb4ec-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T133000Z
+DTEND:20270218T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8da759ec9020f58a267-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215307e44401e56e23a4-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096d5866c600e55e05b6-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T133000Z
+DTEND:20270225T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8e882466d01b4eb81df-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215307e44401e56e23a6-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096d5866c600e55e05b8-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T133000Z
+DTEND:20270304T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8e882466d01b4eb81e1-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215407e44401e56e23a8-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096d5866c600e55e05ba-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T133000Z
+DTEND:20270311T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8e882466d01b4eb81e3-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215407e44401e56e23aa-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096d5866c600e55e05bc-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T133000Z
+DTEND:20270318T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8e982466d01b4eb81e5-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215407e44401e56e23ac-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096d5866c600e55e05be-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T133000Z
+DTEND:20270325T153000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05c0-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T123000Z
+DTEND:20270401T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8ea82466d01b4eb81e9-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23b0-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05c2-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T123000Z
+DTEND:20270408T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8ea82466d01b4eb81eb-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23b2-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05c4-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T123000Z
+DTEND:20270415T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8ea82466d01b4eb81ed-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23b4-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05c6-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T123000Z
+DTEND:20270422T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8eb82466d01b4eb81ef-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23b6-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05c8-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T123000Z
+DTEND:20270429T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8eb82466d01b4eb81f1-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23b8-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20096e5866c600e55e05ca-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T123000Z
+DTEND:20270506T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb8eb82466d01b4eb81f3-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc215507e44401e56e23ba-197bb-quantum-chromodynamics-cromodinamica-qua
+ ntistica-cromodinamica-quantistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T143000Z
+SUMMARY:Quantum chromodynamics / cromodinamica quantistica - cromodinamica 
+ quantistica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Enrico Meggiolaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

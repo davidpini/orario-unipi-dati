@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Complementi di fisica generale I
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b114f79e8445400146fdc69-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T113000Z
+DTEND:20270217T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150b57ab03000199746e0-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa1f586280014c004b9-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T113000Z
+DTEND:20270224T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d52881d80019b72b47-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa2f586280014c004bb-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T113000Z
+DTEND:20270303T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d52881d80019b72b49-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa2f586280014c004bd-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T113000Z
+DTEND:20270310T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d52881d80019b72b4b-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa2f586280014c004bf-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T113000Z
+DTEND:20270317T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b4d-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa2f586280014c004c1-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T113000Z
+DTEND:20270324T123000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b4f-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T073000Z
+DTEND:20270326T083000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004c3-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T103000Z
+DTEND:20270331T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b51-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004c5-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T103000Z
+DTEND:20270407T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b53-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004c7-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T103000Z
+DTEND:20270414T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b55-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004c9-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T103000Z
+DTEND:20270421T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d62881d80019b72b57-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004cb-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T103000Z
+DTEND:20270428T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d72881d80019b72b59-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114fa3f586280014c004cd-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T103000Z
+DTEND:20270505T113000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1150d72881d80019b72b5b-0053b-complementi-di-fisica-generale-i@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T073000Z
+SUMMARY:Complementi di fisica generale I
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Alessandra Toncelli\, Daniele Barducci\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+END:VCALENDAR

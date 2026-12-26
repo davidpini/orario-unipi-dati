@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meccanica quantistica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af427a4e592e301083ebdf4-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af443661d60330014aedeae-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44ceaf7b069010fbddefd-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b344054100192af1fd-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44375e592e301083ec643-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T133000Z
+DTEND:20270223T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfef7b069010fbddf07-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b344054100192af1ff-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44375e592e301083ec645-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfef7b069010fbddf09-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b444054100192af201-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44375e592e301083ec647-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfef7b069010fbddf0b-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b444054100192af203-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44375e592e301083ec649-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfef7b069010fbddf0d-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b444054100192af205-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44376e592e301083ec64b-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfff7b069010fbddf11-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b444054100192af207-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44378e592e301083ec651-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T123000Z
+DTEND:20270406T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfff7b069010fbddf13-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b544054100192af209-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44378e592e301083ec653-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T123000Z
+DTEND:20270413T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfff7b069010fbddf15-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b544054100192af20b-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44378e592e301083ec655-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T123000Z
+DTEND:20270420T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44cfff7b069010fbddf17-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b544054100192af20d-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44378e592e301083ec657-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T123000Z
+DTEND:20270427T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d00f7b069010fbddf19-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b544054100192af20f-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44379e592e301083ec659-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T123000Z
+DTEND:20270504T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d00f7b069010fbddf1b-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af427b544054100192af211-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44379e592e301083ec65b-258bb-meccanica-quantistica-corso-b@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T123000Z
+DTEND:20270511T143000Z
+SUMMARY:Meccanica quantistica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Costantino Budroni\, Ettore Vicari\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

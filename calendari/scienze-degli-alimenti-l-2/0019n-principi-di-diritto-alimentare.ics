@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di diritto alimentare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b21051d6810c30014eaa7d2-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107936810c30014eaa88c-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109496810c30014eaa93e-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21052e9584a2014fb5f7a8-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a4d5c31400c375a871-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109599584a2014fb5f992-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21052e9584a2014fb5f7ab-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a5d5c31400c375a873-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21095a9584a2014fb5f994-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21052e9584a2014fb5f7ae-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a5d5c31400c375a875-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21095a9584a2014fb5f996-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T073000Z
+DTEND:20270326T090000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a5d5c31400c375a877-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21095a9584a2014fb5f998-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21052e9584a2014fb5f7b0-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a5d5c31400c375a879-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21095a9584a2014fb5f99a-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21052e9584a2014fb5f7b2-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2107a5d5c31400c375a87b-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21095a9584a2014fb5f99c-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T080000Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b226599d17f8a00ad97271c-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22661323129400b5e1c5e2-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22664bb4062f01310eaf06-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T081500Z
+DTEND:20270423T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2265ce45a46e00e57847ad-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22663020f71d00c30ff722-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22666320f71d00c30ff733-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2265cf45a46e00e57847af-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22663020f71d00c30ff724-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22666320f71d00c30ff735-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2265cf45a46e00e57847b1-0019n-principi-di-diritto-alimentare@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Principi di diritto alimentare
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

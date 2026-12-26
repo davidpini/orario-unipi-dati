@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meccanica classica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af2ffe196774d00c8604661-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T073000Z
+DTEND:20270201T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3001f44054100192adf85-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T073000Z
+DTEND:20270201T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3014ca0993300dbac9d97-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T093000Z
+DTEND:20270202T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af3099e41b184007db98744-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T093000Z
+DTEND:20270204T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff196774d00c8604668-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T073000Z
+DTEND:20270208T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309afad5f960014dfc14b-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T093000Z
+DTEND:20270211T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff196774d00c860466a-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309afad5f960014dfc14d-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff296774d00c860466c-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b0ad5f960014dfc14f-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff296774d00c860466e-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b0ad5f960014dfc151-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff296774d00c8604670-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b0ad5f960014dfc153-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff296774d00c8604672-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b1ad5f960014dfc155-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff296774d00c8604674-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b1ad5f960014dfc158-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b1ad5f960014dfc15a-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff396774d00c8604676-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b1ad5f960014dfc15c-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff396774d00c8604678-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b2ad5f960014dfc15e-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff396774d00c860467a-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b2ad5f960014dfc160-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff396774d00c860467c-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b2ad5f960014dfc162-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af2fff496774d00c860467e-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af309b2ad5f960014dfc164-035bb-meccanica-classica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Meccanica classica
+LOCATION:Fib A
+DESCRIPTION:Docenti: Giovanni Marozzi\, Massimo D'Elia\, Michele Burrello\n
+ \nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi
+  apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Storia del diritto italiano (privato)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb7776810c30014ea5d0a-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc602739e1f00a12b112e-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2156626810c30014eaceaa-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb88a-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529b9-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a78819-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb88c-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fa84feef0019b529bb-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d00a6da60089a7881b-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb88e-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529bd-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a7881d-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb890-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529bf-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a7881f-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb892-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529c1-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263a8ebf2200881cb894-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529c3-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a78823-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263b8ebf2200881cb896-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529c5-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a78825-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263b8ebf2200881cb898-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529c7-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a78827-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263b8ebf2200881cb89a-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529c9-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d10a6da60089a78829-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263b8ebf2200881cb89c-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fb84feef0019b529cb-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d20a6da60089a7882b-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a263b8ebf2200881cb89e-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fc84feef0019b529cd-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d20a6da60089a7882d-507nn-storia-del-diritto-italiano-privato@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Storia del diritto italiano (privato)
+LOCATION:Sap V
+DESCRIPTION:Docenti: Chiara Galligani\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

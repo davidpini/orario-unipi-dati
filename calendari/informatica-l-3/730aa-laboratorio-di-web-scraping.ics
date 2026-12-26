@@ -1,0 +1,306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di web scraping
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec97cb9218401f0067a4b-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T150000Z
+DTEND:20270203T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeca66adb6790233714fd0-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T130000Z
+DTEND:20270204T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b124dddc0253b4b666-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T150000Z
+DTEND:20270210T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e4a1cab10212c3cb94-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T130000Z
+DTEND:20270211T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b124dddc0253b4b668-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T150000Z
+DTEND:20270217T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e4a1cab10212c3cb96-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b124dddc0253b4b66a-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T150000Z
+DTEND:20270224T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e5a1cab10212c3cb98-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b124dddc0253b4b66c-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e5a1cab10212c3cb9a-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b66e-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e5a1cab10212c3cb9c-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b670-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e5a1cab10212c3cb9e-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b672-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T170000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e5a1cab10212c3cba0-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b674-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e6a1cab10212c3cba2-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b676-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e6a1cab10212c3cba4-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b678-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e6a1cab10212c3cba6-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b67a-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e6a1cab10212c3cba9-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b224dddc0253b4b67c-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e6a1cab10212c3cbae-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff17b324dddc0253b4b67e-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T160000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\, Matteo Loporchio\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16e7a1cab10212c3cbb0-730aa-laboratorio-di-web-scraping@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Laboratorio di web scraping
+LOCATION:Fib H-Lab
+DESCRIPTION:Docenti: Laura Emilia Maria Ricci\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

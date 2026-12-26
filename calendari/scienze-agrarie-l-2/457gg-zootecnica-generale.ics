@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zootecnica generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fd006413cea004d5422cb-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd375cd218f0019563c5e-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T163000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3b18cef0600d21eb291-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T164500Z
+DTEND:20270303T181500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0295866c600e55df96d-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a5fe-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T163000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa759-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T164500Z
+DTEND:20270310T181500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0295866c600e55df96f-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a600-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T163000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa75b-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T164500Z
+DTEND:20270317T181500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0295866c600e55df971-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a602-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T163000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa75d-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T164500Z
+DTEND:20270324T181500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd0295866c600e55df973-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a604-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa75f-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T154500Z
+DTEND:20270331T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df975-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a606-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa761-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T154500Z
+DTEND:20270407T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df977-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a608-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d620f71d00c30fa763-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T154500Z
+DTEND:20270414T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df979-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38cde12d700f068a60a-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d720f71d00c30fa765-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T154500Z
+DTEND:20270421T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df97b-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38dde12d700f068a60c-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d720f71d00c30fa767-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T154500Z
+DTEND:20270428T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df97d-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd38dde12d700f068a60e-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T153000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd3d720f71d00c30fa769-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T154500Z
+DTEND:20270505T171500Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd02a5866c600e55df97f-457gg-zootecnica-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:Zootecnica generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Giuseppe Conte\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

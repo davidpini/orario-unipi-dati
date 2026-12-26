@@ -1,0 +1,612 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industrie agrarie
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2105516810c30014eaa7dd-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21058f9584a2014fb5f7e8-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105d19584a2014fb5f80b-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21061323129400b5e18e70-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210649d5c31400c375a805-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T164500Z
+DTEND:20270301T181500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a319584a2014fb5fa2d-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T131500Z
+DTEND:20270305T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056923129400b5e18e3d-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105aab4062f01310e7a55-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e10f7-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062ad5c31400c375a7e8-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21066f9584a2014fb5f8a6-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T164500Z
+DTEND:20270308T181500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a62d17f8a00ad96e953-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T131500Z
+DTEND:20270312T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056923129400b5e18e3f-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105abb4062f01310e7a57-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e10f9-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062ad5c31400c375a7ea-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21066f9584a2014fb5f8a8-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T164500Z
+DTEND:20270315T181500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a62d17f8a00ad96e955-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T131500Z
+DTEND:20270319T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056923129400b5e18e41-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T091500Z
+DTEND:20270322T104500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105abb4062f01310e7a59-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T110000Z
+DTEND:20270322T123000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e10fb-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T131500Z
+DTEND:20270322T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062ad5c31400c375a7ec-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21066f9584a2014fb5f8ab-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T164500Z
+DTEND:20270322T181500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a63d17f8a00ad96e957-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T131500Z
+DTEND:20270326T144500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a63d17f8a00ad96e959-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T121500Z
+DTEND:20270402T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056a23129400b5e18e43-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a5b-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e10fd-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062ad5c31400c375a7ee-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8ad-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T154500Z
+DTEND:20270405T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a63d17f8a00ad96e95b-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T121500Z
+DTEND:20270409T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056a23129400b5e18e45-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a5d-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e10ff-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T121500Z
+DTEND:20270412T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062bd5c31400c375a7f0-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8af-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T154500Z
+DTEND:20270412T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a63d17f8a00ad96e95d-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T121500Z
+DTEND:20270416T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056b23129400b5e18e47-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a5f-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105f95866c600e55e1101-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062bd5c31400c375a7f2-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8b1-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T154500Z
+DTEND:20270419T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a63d17f8a00ad96e95f-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T121500Z
+DTEND:20270423T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056b23129400b5e18e49-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a61-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105fa5866c600e55e1103-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062bd5c31400c375a7f4-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8b3-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T154500Z
+DTEND:20270426T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a64d17f8a00ad96e961-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T121500Z
+DTEND:20270430T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056b23129400b5e18e4b-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a63-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105fa5866c600e55e1105-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062bd5c31400c375a7f7-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8b5-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T154500Z
+DTEND:20270503T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b210a64d17f8a00ad96e963-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T121500Z
+DTEND:20270507T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21056b23129400b5e18e4d-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105acb4062f01310e7a65-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2105fa5866c600e55e1107-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T134500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21062bd5c31400c375a7fa-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2106709584a2014fb5f8b7-0033g-industrie-agrarie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T154500Z
+DTEND:20270510T171500Z
+SUMMARY:Industrie agrarie
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Angela Zinnai\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

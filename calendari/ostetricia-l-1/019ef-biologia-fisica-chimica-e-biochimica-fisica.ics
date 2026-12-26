@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biologia\, fisica\, chimica e biochimica - fisica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a73288d6eb567001485ca16-019ef-biologia-fisica-chimica-e-biochimica-fis
+ ica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T165000Z
+DTEND:20270114T183000Z
+SUMMARY:Biologia\, fisica\, chimica e biochimica - fisica
+LOCATION:PN 1
+DESCRIPTION:Docenti: Piernicola Oliva\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

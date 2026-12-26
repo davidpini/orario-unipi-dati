@@ -1,0 +1,481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Computational physics laboratory / metodi numerici per la fisi
+ ca
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae35b7cbec00192ebc074-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T153000Z
+DTEND:20270216T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33c6793e580177f22e50-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T133000Z
+DTEND:20270217T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6e0c5781001da2cc60c-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T153000Z
+DTEND:20270218T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae36fb06e9c0141b2e37d-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T153000Z
+DTEND:20270223T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33ddff38f7012d86ca94-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T133000Z
+DTEND:20270224T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f4b06e9c0141b33bf2-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T153000Z
+DTEND:20270225T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae36fb06e9c0141b2e37f-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T153000Z
+DTEND:20270302T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33deff38f7012d86ca96-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T133000Z
+DTEND:20270303T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f5b06e9c0141b33bf4-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T153000Z
+DTEND:20270304T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae370b06e9c0141b2e381-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T153000Z
+DTEND:20270309T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33dfff38f7012d86ca98-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T133000Z
+DTEND:20270310T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f5b06e9c0141b33bf6-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T153000Z
+DTEND:20270311T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae370b06e9c0141b2e383-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T153000Z
+DTEND:20270316T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33dfff38f7012d86ca9d-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T133000Z
+DTEND:20270317T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f5b06e9c0141b33bf8-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T153000Z
+DTEND:20270318T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae370b06e9c0141b2e385-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T153000Z
+DTEND:20270323T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e0ff38f7012d86ca9f-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T133000Z
+DTEND:20270324T153000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f6b06e9c0141b33bfa-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T153000Z
+DTEND:20270325T183000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e0ff38f7012d86caa1-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T123000Z
+DTEND:20270331T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f6b06e9c0141b33bfc-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T143000Z
+DTEND:20270401T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae372b06e9c0141b2e38b-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T143000Z
+DTEND:20270406T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e1ff38f7012d86caa3-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T123000Z
+DTEND:20270407T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f7b06e9c0141b33bfe-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T143000Z
+DTEND:20270408T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae373b06e9c0141b2e38d-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T143000Z
+DTEND:20270413T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e2ff38f7012d86caa5-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T123000Z
+DTEND:20270414T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f7b06e9c0141b33c00-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T143000Z
+DTEND:20270415T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae373b06e9c0141b2e38f-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T143000Z
+DTEND:20270420T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e2ff38f7012d86caaa-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T123000Z
+DTEND:20270421T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f7b06e9c0141b33c02-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T143000Z
+DTEND:20270422T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae374b06e9c0141b2e391-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T143000Z
+DTEND:20270427T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e3ff38f7012d86caac-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T123000Z
+DTEND:20270428T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f8b06e9c0141b33c04-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T143000Z
+DTEND:20270429T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae375b06e9c0141b2e393-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T143000Z
+DTEND:20270504T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc33e3ff38f7012d86caae-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T123000Z
+DTEND:20270505T143000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afea6f8b06e9c0141b33c06-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T143000Z
+DTEND:20270506T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae375b06e9c0141b2e395-326bb-computational-physics-laboratory-metodi-
+ numerici-per-la-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T143000Z
+DTEND:20270511T173000Z
+SUMMARY:Computational physics laboratory / metodi numerici per la fisica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Claudio Bonati\, Francesco Califano\, Nicolò Meneghet
+ ti\, Valentina Tozzini\, Davide Rossini\, Riccardo Mannella\, Riccardo Nif
+ osi\, Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato il 26 dicembre 
+ alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

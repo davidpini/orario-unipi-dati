@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112ffbf566b50041504133-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1136ca7ab0300019974090-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a72739e1f00a12adc8c-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8dca72f60014cc3a42-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc8e-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8dca72f60014cc3a44-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc90-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8dca72f60014cc3a46-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc92-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8dca72f60014cc3a48-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc95-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc9b-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8fca72f60014cc3a50-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a73739e1f00a12adc9d-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8fca72f60014cc3a52-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a74739e1f00a12adc9f-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8fca72f60014cc3a54-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a74739e1f00a12adca1-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Fisica
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b8fca72f60014cc3a56-144bb-fisica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Fisica (Esercitazione)
+LOCATION:SR A
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\, Marco Crisostomi\n\nOrario non
+  ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario
+  Unipi.
+END:VEVENT
+END:VCALENDAR

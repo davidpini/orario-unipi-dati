@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theory of nuclear interaction S / teoria dell'interazione nucl
+ eare S
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadf62b06e9c0141b2e22e-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb09ab9218401f00671e0-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf6f793e580177f20ac0-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f5d-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf6f793e580177f20ac2-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f5f-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf6f793e580177f20ac4-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f61-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf6f793e580177f20ac6-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f63-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf70793e580177f20ac8-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f65-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a8759ec9020f589f67-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf70793e580177f20aca-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a9759ec9020f589f69-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf70793e580177f20acc-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a9759ec9020f589f6b-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf70793e580177f20ace-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a9759ec9020f589f6d-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf70793e580177f20ad0-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a9759ec9020f589f6f-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf71793e580177f20ad2-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb0a9759ec9020f589f71-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf71793e580177f20ad4-0016b-theory-of-nuclear-interaction-s-teoria-d
+ ell-interazione-nucleare-s@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Theory of nuclear interaction S / teoria dell'interazione nucleare 
+ S
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Laura Elisa Marcucci\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

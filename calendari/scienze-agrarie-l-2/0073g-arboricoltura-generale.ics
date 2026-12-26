@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arboricoltura generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fce33413cea004d542229-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcea923129400b5e17338-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd10423129400b5e17442-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce53413cea004d542249-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec023129400b5e1733f-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd135413cea004d542361-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce53413cea004d54224b-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec023129400b5e17341-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd135413cea004d542363-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce53413cea004d54224d-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T131500Z
+DTEND:20270322T144500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec023129400b5e17343-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd135413cea004d542365-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd135413cea004d542367-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce53413cea004d54224f-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec023129400b5e17345-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd135413cea004d542369-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce54413cea004d542251-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T121500Z
+DTEND:20270412T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec123129400b5e17347-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd136413cea004d54236b-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce54413cea004d542253-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec123129400b5e17349-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd136413cea004d54236d-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce54413cea004d542255-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec123129400b5e1734b-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd136413cea004d54236f-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce54413cea004d542257-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec123129400b5e1734d-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd136413cea004d542371-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fce54413cea004d542259-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T134500Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fcec123129400b5e1734f-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd136413cea004d542373-0073g-arboricoltura-generale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Arboricoltura generale
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Riccardo Gucci\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

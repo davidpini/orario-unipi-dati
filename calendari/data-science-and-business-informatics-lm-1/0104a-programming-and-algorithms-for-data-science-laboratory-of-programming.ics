@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Programming and algorithms for data science - laboratory of pr
+ ogramming
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8fbd7604250014f670f1-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T100000Z
+DTEND:20270216T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8fd5fe9fb7007eeb4ec0-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9a739e1f00a12ae7d5-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T100000Z
+DTEND:20270223T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed085866c600e55dd1b9-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9a739e1f00a12ae7d7-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T100000Z
+DTEND:20270302T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed085866c600e55dd1bb-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9a739e1f00a12ae7d9-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T100000Z
+DTEND:20270309T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed095866c600e55dd1bd-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9a739e1f00a12ae7db-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T100000Z
+DTEND:20270316T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed095866c600e55dd1bf-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9b739e1f00a12ae7dd-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T100000Z
+DTEND:20270323T120000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1c3-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9b739e1f00a12ae7e1-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1c5-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9b739e1f00a12ae7e3-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T090000Z
+DTEND:20270413T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1c7-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9c739e1f00a12ae7e5-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T090000Z
+DTEND:20270420T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1c9-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9c739e1f00a12ae7e7-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T090000Z
+DTEND:20270427T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1cb-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9c739e1f00a12ae7e9-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T090000Z
+DTEND:20270504T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bed0a5866c600e55dd1cd-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T090000Z
+DTEND:20270507T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f9c739e1f00a12ae7eb-0104a-programming-and-algorithms-for-data-scie
+ nce-laboratory-of-programming@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T090000Z
+DTEND:20270511T110000Z
+SUMMARY:Programming and algorithms for data science - laboratory of program
+ ming (Laboratorio)
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Salvatore Trani\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

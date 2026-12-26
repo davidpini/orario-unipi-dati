@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e immunologia (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69b7461d8c220014ab6bde-0014f-patologia-generale-e-immunologia-a-k@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T100000Z
+DTEND:20270115T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 7
+DESCRIPTION:Docenti: Michela Novelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b6f00a7c5e00284a8d6e-0014f-patologia-generale-e-immunologia-a-k@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T091000Z
+DTEND:20270118T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 7
+DESCRIPTION:Docenti: Michela Novelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b7461d8c220014ab6be0-0014f-patologia-generale-e-immunologia-a-k@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T100000Z
+DTEND:20270122T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federico Pratesi\, Michela Novelli\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b6f00a7c5e00284a8d70-0014f-patologia-generale-e-immunologia-a-k@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T091000Z
+DTEND:20270125T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 7
+DESCRIPTION:Docenti: Michela Novelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69b7461d8c220014ab6be2-0014f-patologia-generale-e-immunologia-a-k@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T123000Z
+SUMMARY:Patologia generale e immunologia
+LOCATION:PN 7
+DESCRIPTION:Docenti: Michela Novelli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

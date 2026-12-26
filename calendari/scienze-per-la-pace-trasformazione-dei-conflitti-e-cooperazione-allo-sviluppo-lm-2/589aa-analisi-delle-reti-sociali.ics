@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi delle reti sociali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e90cc359775001957c57d-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T100000Z
+DTEND:20270217T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e91301bc8320014c67ff1-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2a8cd218f001955eec8-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T100000Z
+DTEND:20270224T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ec8cef0600d21e7a92-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2a8cd218f001955eeca-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T100000Z
+DTEND:20270303T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ec8cef0600d21e7a94-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2a9cd218f001955eecc-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T100000Z
+DTEND:20270310T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ec8cef0600d21e7a96-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2a9cd218f001955eece-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T100000Z
+DTEND:20270317T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7a98-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2aacd218f001955eed0-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T100000Z
+DTEND:20270324T120000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7a9a-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2aacd218f001955eed2-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7a9c-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2abcd218f001955eed4-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T090000Z
+DTEND:20270407T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7a9e-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2abcd218f001955eed6-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7aa0-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2abcd218f001955eed8-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T090000Z
+DTEND:20270421T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ed8cef0600d21e7aa2-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2accd218f001955eeda-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T090000Z
+DTEND:20270428T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ee8cef0600d21e7aa4-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab2accd218f001955eedc-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T090000Z
+DTEND:20270505T110000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2ee8cef0600d21e7aa6-589aa-analisi-delle-reti-sociali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Analisi delle reti sociali
+LOCATION:Fib E
+DESCRIPTION:Docenti: Giulio Rossetti\, Dino Pedreschi\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

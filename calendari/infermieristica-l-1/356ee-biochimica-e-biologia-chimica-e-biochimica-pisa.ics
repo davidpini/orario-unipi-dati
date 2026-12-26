@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biochimica e biologia - chimica e biochimica (Pisa)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a7328149384ea001988fc8c-356ee-biochimica-e-biologia-chimica-e-biochimi
+ ca-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T151000Z
+SUMMARY:Biochimica e biologia - chimica e biochimica
+LOCATION:PN 1
+DESCRIPTION:Docenti: Alessandro Saba\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a732bdb65934600147b237c-356ee-biochimica-e-biologia-chimica-e-biochimi
+ ca-pisa@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T151000Z
+DTEND:20270127T165000Z
+SUMMARY:Biochimica e biologia - chimica e biochimica
+LOCATION:PN 1
+DESCRIPTION:Docenti: Alessandro Saba\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

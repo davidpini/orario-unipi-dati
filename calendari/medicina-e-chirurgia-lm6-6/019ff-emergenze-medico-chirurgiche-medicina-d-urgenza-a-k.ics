@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Emergenze medico-chirurgiche - medicina d'urgenza (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ae2ef5ab13dd30237b878c8-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T123000Z
+DTEND:20270108T150000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae34f76faf9d10019ad12b1-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T155000Z
+DTEND:20270111T173000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae1d571fd02de021be5ea24-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T141000Z
+DTEND:20270112T173000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae34f817d24790019f665dd-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T155000Z
+DTEND:20270118T173000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae1d5b067406701f9a82e53-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T141000Z
+DTEND:20270119T173000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae1d5fab13dd30237b85f74-019ff-emergenze-medico-chirurgiche-medicina-d-
+ urgenza-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T141000Z
+DTEND:20270126T173000Z
+SUMMARY:Emergenze medico-chirurgiche - medicina d'urgenza
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Monica Nannipieri\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

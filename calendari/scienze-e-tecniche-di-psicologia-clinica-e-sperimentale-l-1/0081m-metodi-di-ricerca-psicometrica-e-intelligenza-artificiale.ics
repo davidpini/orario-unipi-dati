@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodi di ricerca psicometrica e intelligenza artificiale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a61d00cdd7e160019fa28dc-0081m-metodi-di-ricerca-psicometrica-e-intelli
+ genza-artificiale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T160000Z
+DTEND:20270108T183000Z
+SUMMARY:Metodi di ricerca psicometrica e intelligenza artificiale
+LOCATION:PN 3
+DESCRIPTION:Docenti: Giuseppe Sartori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61cff0e2cf4500144d441d-0081m-metodi-di-ricerca-psicometrica-e-intelli
+ genza-artificiale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T153000Z
+DTEND:20270115T180000Z
+SUMMARY:Metodi di ricerca psicometrica e intelligenza artificiale
+LOCATION:PN 3
+DESCRIPTION:Docenti: Giuseppe Sartori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61cfd8b0e7470014a6006e-0081m-metodi-di-ricerca-psicometrica-e-intelli
+ genza-artificiale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T160000Z
+DTEND:20270118T183000Z
+SUMMARY:Metodi di ricerca psicometrica e intelligenza artificiale
+LOCATION:PN 3
+DESCRIPTION:Docenti: Giuseppe Sartori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61cfaeb0e7470014a6004a-0081m-metodi-di-ricerca-psicometrica-e-intelli
+ genza-artificiale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T160000Z
+DTEND:20270119T183000Z
+SUMMARY:Metodi di ricerca psicometrica e intelligenza artificiale
+LOCATION:PN 3
+DESCRIPTION:Docenti: Giuseppe Sartori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,672 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto pubblico delle nuove tecnologie
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112cad6a38870014b42af3-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113eb02881d80019b72767-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb7ab8cef0600d21e867e-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbe84cd218f00195603c7-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc342f53a1600aba24123-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2313173b430014c6b48c-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250b98d79700931feae9-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26328ebf2200881cb839-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26448ebf2200881cb8f6-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b52968-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2313173b430014c6b48e-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250c98d79700931feaeb-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26338ebf2200881cb83b-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26448ebf2200881cb8f8-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b5296a-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2314173b430014c6b490-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250c98d79700931feaed-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26338ebf2200881cb83d-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26458ebf2200881cb8fa-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b5296c-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2314173b430014c6b492-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250c98d79700931feaef-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26338ebf2200881cb83f-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26458ebf2200881cb8fc-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b5296e-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2314173b430014c6b494-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250c98d79700931feaf1-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26338ebf2200881cb841-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26458ebf2200881cb8fe-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b52970-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26338ebf2200881cb843-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26458ebf2200881cb900-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b52972-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2314173b430014c6b496-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feaf5-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26348ebf2200881cb845-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26458ebf2200881cb902-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b52974-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2314173b430014c6b498-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feaf7-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26348ebf2200881cb847-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26468ebf2200881cb904-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f684feef0019b52976-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2315173b430014c6b49a-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feaf9-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26348ebf2200881cb849-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26468ebf2200881cb906-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f784feef0019b52978-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2315173b430014c6b49c-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feafb-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26348ebf2200881cb84b-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26468ebf2200881cb908-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f784feef0019b5297a-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2315173b430014c6b49e-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feafd-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26348ebf2200881cb84d-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26468ebf2200881cb90a-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f784feef0019b5297c-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap IV
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2315173b430014c6b4a0-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a250d98d79700931feaff-420nn-diritto-pubblico-delle-nuove-tecnologie@
+ orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto pubblico delle nuove tecnologie
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Matteo Trapani\, Giulia Battaglia\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

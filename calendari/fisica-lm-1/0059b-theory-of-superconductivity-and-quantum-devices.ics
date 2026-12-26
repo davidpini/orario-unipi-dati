@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theory of superconductivity and quantum devices
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ffde68cef0600d21ebb61-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9e3adb6790233714aa8-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf720f71d00c30fb16f-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9ef759ec9020f58a295-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf720f71d00c30fb171-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9ef759ec9020f58a297-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf720f71d00c30fb173-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9ef759ec9020f58a299-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf720f71d00c30fb175-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f0759ec9020f58a29f-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf720f71d00c30fb177-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb179-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f1759ec9020f58a2a3-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb17b-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f1759ec9020f58a2a5-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb17d-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f2759ec9020f58a2a7-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb17f-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f2759ec9020f58a2a9-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb181-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f2759ec9020f58a2ab-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffdf820f71d00c30fb183-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb9f2759ec9020f58a2ad-0059b-theory-of-superconductivity-and-quantum-
+ devices@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Theory of superconductivity and quantum devices
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Giacomo Mazza\, Fabio Taddei\, Federico Paolucci\n\nOr
+ ario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apr
+ i Orario Unipi.
+END:VEVENT
+END:VCALENDAR

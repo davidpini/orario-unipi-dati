@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strategic and competitive intelligence
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b191e2e280fb1001923fcda-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T150000Z
+DTEND:20270215T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e91ac7604250014f6717a-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a701ff53a1600aba2141b-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T150000Z
+DTEND:20270222T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a818ff53a1600aba21938-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a701ff53a1600aba2141d-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba2193a-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba2141f-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba2193c-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba21421-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba2193e-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba21423-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba21940-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba21942-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba21425-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba21944-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba21427-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba21946-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba21429-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8190f53a1600aba21948-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba2142b-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8191f53a1600aba2194a-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7020f53a1600aba2142d-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8191f53a1600aba2194c-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7021f53a1600aba2142f-787ii-strategic-and-competitive-intelligence@o
+ rario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T160000Z
+SUMMARY:Strategic and competitive intelligence
+LOCATION:Fib C
+DESCRIPTION:Docenti: Irene Spada\n\nOrario non ufficiale\, aggiornato il 26
+  dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

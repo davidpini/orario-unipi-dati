@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Behavioural ecology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112f89c4f5d30014ad6199-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113296b48fa20019b00a00-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T143000Z
+DTEND:20270217T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3dca72f60014cc381e-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1739e1f00a12ae188-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T143000Z
+DTEND:20270224T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3eca72f60014cc3820-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1739e1f00a12ae18a-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T143000Z
+DTEND:20270303T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3eca72f60014cc3822-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1739e1f00a12ae18c-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T143000Z
+DTEND:20270310T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3eca72f60014cc3824-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac1739e1f00a12ae18e-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a3eca72f60014cc3826-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2739e1f00a12ae190-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a40ca72f60014cc382c-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2739e1f00a12ae196-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T133000Z
+DTEND:20270414T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a40ca72f60014cc382e-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2739e1f00a12ae198-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T133000Z
+DTEND:20270421T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a40ca72f60014cc3830-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2739e1f00a12ae19a-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T133000Z
+DTEND:20270428T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a40ca72f60014cc3832-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ac2739e1f00a12ae19c-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T133000Z
+DTEND:20270505T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob B
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a40ca72f60014cc3834-522ee-behavioural-ecology@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Behavioural ecology
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Alessandro Massolo\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

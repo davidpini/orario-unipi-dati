@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Economia politica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b10270b9959c90019fcba04-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb5008cef0600d21e857c-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21edac089b0019c5264c-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d0eca33e0019b9811a-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21edac089b0019c5264e-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d0eca33e0019b9811c-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c52650-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d0eca33e0019b9811e-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c52652-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b98120-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c52654-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b98122-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b98124-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c52656-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b98126-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c52658-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b98128-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21eeac089b0019c5265a-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d1eca33e0019b9812a-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21efac089b0019c5265c-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d2eca33e0019b9812c-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21efac089b0019c5265e-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25d2eca33e0019b9812e-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21efac089b0019c52660-866pp-economia-politica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Economia politica
+LOCATION:Car 2
+DESCRIPTION:Docenti: Carlo Cristiano\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

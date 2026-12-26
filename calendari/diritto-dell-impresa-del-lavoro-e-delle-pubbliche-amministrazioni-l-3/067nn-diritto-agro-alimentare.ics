@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto agro-alimentare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bc0db20f71d00c30f75d3-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T144500Z
+DTEND:20270217T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc3da413cea004d53efd5-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266d8ebf2200881cbab9-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T144500Z
+DTEND:20270224T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270a84feef0019b52a7d-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266e8ebf2200881cbabb-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T144500Z
+DTEND:20270303T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270a84feef0019b52a7f-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266e8ebf2200881cbabd-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T144500Z
+DTEND:20270310T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a81-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266e8ebf2200881cbabf-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T144500Z
+DTEND:20270317T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a83-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266e8ebf2200881cbac1-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T144500Z
+DTEND:20270324T161500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a85-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266e8ebf2200881cbac3-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T134500Z
+DTEND:20270331T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a87-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266f8ebf2200881cbac5-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T134500Z
+DTEND:20270407T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a89-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266f8ebf2200881cbac7-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T134500Z
+DTEND:20270414T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a8b-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266f8ebf2200881cbac9-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T134500Z
+DTEND:20270421T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a8d-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266f8ebf2200881cbacb-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T134500Z
+DTEND:20270428T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a8f-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a266f8ebf2200881cbacd-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T134500Z
+DTEND:20270505T151500Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap V
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a270b84feef0019b52a91-067nn-diritto-agro-alimentare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto agro-alimentare
+LOCATION:Sap II
+DESCRIPTION:Docenti: Mariagrazia Alabrese\, Andrea Saba\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clinica chirurgica (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad9a689ebe8c801310ab5e1-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T150000Z
+DTEND:20270107T173000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Federico Coccolini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15fb3593870014b4a922-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T123000Z
+DTEND:20270113T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad9a766ebe8c801310ab5fc-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T150000Z
+DTEND:20270114T173000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Federico Coccolini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15fb3593870014b4a924-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T123000Z
+DTEND:20270115T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15fb3593870014b4a926-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T123000Z
+DTEND:20270120T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad9a767ebe8c801310ab5fe-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T150000Z
+DTEND:20270121T173000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Federico Coccolini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad9a7a3ebe8c801310ab605-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T123000Z
+DTEND:20270122T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Federico Coccolini\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15fc3593870014b4a92a-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T123000Z
+DTEND:20270127T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15b81af3cb0019639e32-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T150000Z
+DTEND:20270128T173000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15fc3593870014b4a92c-016ff-clinica-chirurgica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T123000Z
+DTEND:20270129T150000Z
+SUMMARY:Clinica chirurgica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Gabriele Materazzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

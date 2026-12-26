@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade: gestione avanzata della politerapia e deprescribing nel p
+ aziente cronico
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab24f1b42a29d0019bc69ad-0087f-ade-gestione-avanzata-della-politerapia-
+ e-deprescribing-nel-paziente-cronico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T151000Z
+DTEND:20270107T174000Z
+SUMMARY:Ade: gestione avanzata della politerapia e deprescribing nel pazien
+ te cronico
+LOCATION:SMed Be
+DESCRIPTION:Docenti: Lorenzo Ghiadoni\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab24f6f14f3db0019a13cec-0087f-ade-gestione-avanzata-della-politerapia-
+ e-deprescribing-nel-paziente-cronico@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T100000Z
+SUMMARY:Ade: gestione avanzata della politerapia e deprescribing nel pazien
+ te cronico
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Lorenzo Ghiadoni\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Programmazione e algoritmica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afed97260e46e0249e36770-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T130000Z
+DTEND:20270126T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda16c5781001da2cd4ff-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T080000Z
+DTEND:20270127T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c2db06e9c0141b35a6a-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T080000Z
+DTEND:20270129T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebad5759ec9020f58a31a-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T130000Z
+DTEND:20270202T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb11ff38f7012d87071b-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T080000Z
+DTEND:20270203T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afebb35c5781001da2ccb4a-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T080000Z
+DTEND:20270205T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97260e46e0249e36772-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T130000Z
+DTEND:20270209T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda16c5781001da2cd501-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c2fb06e9c0141b35a6c-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T080000Z
+DTEND:20270212T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97260e46e0249e36774-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda16c5781001da2cd503-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c2fb06e9c0141b35a6e-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97360e46e0249e36776-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda16c5781001da2cd505-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c30b06e9c0141b35a70-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97360e46e0249e36778-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda16c5781001da2cd507-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c33b06e9c0141b35a72-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97360e46e0249e3677a-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda17c5781001da2cd509-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c34b06e9c0141b35a74-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97360e46e0249e3677c-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda17c5781001da2cd50b-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c34b06e9c0141b35a76-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97360e46e0249e3677e-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T150000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda17c5781001da2cd50d-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda17c5781001da2cd50f-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c36b06e9c0141b35a7a-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97460e46e0249e36782-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda17c5781001da2cd511-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c36b06e9c0141b35a7c-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97460e46e0249e36784-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda18c5781001da2cd513-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c36b06e9c0141b35a7e-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97460e46e0249e36786-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda18c5781001da2cd515-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c37b06e9c0141b35a80-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afed97460e46e0249e36788-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T140000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeda18c5781001da2cd517-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0c37b06e9c0141b35a82-735aa-programmazione-e-algoritmica-corso-b@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Programmazione e algoritmica
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Nadia Pisanti\, Roberto Bruni\n\nOrario non ufficiale\
+ , aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

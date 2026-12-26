@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - radiologia interventistica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b28ecd70a6da60089a76b64-1273z-ade-radiologia-interventistica@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T151000Z
+DTEND:20270127T174000Z
+SUMMARY:Ade - radiologia interventistica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28ed28c4bec60019d71065-1273z-ade-radiologia-interventistica@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T151000Z
+DTEND:20270128T174000Z
+SUMMARY:Ade - radiologia interventistica
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b28ed448ebf2200881c9d91-1273z-ade-radiologia-interventistica@orario-un
+ ipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T160000Z
+DTEND:20270129T174000Z
+SUMMARY:Ade - radiologia interventistica
+LOCATION:Cis 3_36
+DESCRIPTION:Docenti: Laura Crocetti\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

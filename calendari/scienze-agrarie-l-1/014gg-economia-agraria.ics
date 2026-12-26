@@ -1,0 +1,332 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Economia agraria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fa87ccd218f0019562ed2-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa90ade12d700f068930d-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T131500Z
+DTEND:20270302T144500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4176810c30014ea8864-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892c7-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e1609c-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T131500Z
+DTEND:20270309T144500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4375866c600e55df41f-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892c9-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e1609e-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T131500Z
+DTEND:20270316T144500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df421-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892cb-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e160a0-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T131500Z
+DTEND:20270323T144500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df423-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892cd-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e160a2-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T121500Z
+DTEND:20270330T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df425-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892d2-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e160a4-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T121500Z
+DTEND:20270406T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df427-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892d4-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e160a6-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T121500Z
+DTEND:20270413T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df429-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c1de12d700f06892d6-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92a23129400b5e160a8-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T121500Z
+DTEND:20270420T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df42b-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c2de12d700f06892d8-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92b23129400b5e160aa-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T121500Z
+DTEND:20270427T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4385866c600e55df42e-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c2de12d700f06892da-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92b23129400b5e160ac-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T121500Z
+DTEND:20270504T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc4395866c600e55df430-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa8c2de12d700f06892dc-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa92b23129400b5e160ae-014gg-economia-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T121500Z
+DTEND:20270511T134500Z
+SUMMARY:Economia agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Francesca Galli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

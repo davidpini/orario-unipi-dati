@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Semeiotica\, metodologia clinica e tecniche di imaging e di si
+ mulazione in medicina - semeiotica medica (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a69c36c8d967b0014f88daa-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-medica-a-k@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T100000Z
+DTEND:20270118T123000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica medica
+LOCATION:PN 2
+DESCRIPTION:Docenti: Stefania Camastra\, Ferdinando Franzoni\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a69c36c8d967b0014f88dac-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-medica-a-k@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T100000Z
+DTEND:20270125T123000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica medica
+LOCATION:PN 2
+DESCRIPTION:Docenti: Stefania Camastra\, Ferdinando Franzoni\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+END:VCALENDAR

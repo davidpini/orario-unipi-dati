@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto commerciale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1bb3528cef0600d21e8510-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bcab76810c30014ea63a1-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21585823129400b5e1b17e-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c1eca33e0019b98071-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fc84feef0019b529d4-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d60a6da60089a7886a-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c1eca33e0019b98073-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fc84feef0019b529d6-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d60a6da60089a7886c-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c1eca33e0019b98075-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fc84feef0019b529d9-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d60a6da60089a7886e-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c1eca33e0019b98077-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fe84feef0019b529dd-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d60a6da60089a78870-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c1eca33e0019b98079-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fe84feef0019b529e2-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b9807b-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fe84feef0019b529e6-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a78874-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b9807d-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fe84feef0019b529eb-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a78876-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b9807f-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26fe84feef0019b529ef-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a78878-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b98081-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ff84feef0019b529f3-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a7887a-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b98083-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ff84feef0019b529f8-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a7887c-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25c2eca33e0019b98085-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26ff84feef0019b529fc-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d70a6da60089a7887e-183nn-diritto-commerciale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Diritto commerciale
+LOCATION:Car 1
+DESCRIPTION:Docenti: Luca Della Tommasina\n\nOrario non ufficiale\, aggiorn
+ ato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Introduzione all'intelligenza artificiale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afecd72ff38f7012d870cd9-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270202T150000Z
+DTEND:20270202T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afecd98b9218401f0067b36-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T150000Z
+DTEND:20270204T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f1a1cab10212c3cbfd-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270209T150000Z
+DTEND:20270209T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a38b06e9c0141b35d2c-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T150000Z
+DTEND:20270211T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cbff-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a38b06e9c0141b35d2e-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T150000Z
+DTEND:20270218T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cc01-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a38b06e9c0141b35d30-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T150000Z
+DTEND:20270225T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cc03-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a38b06e9c0141b35d32-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cc05-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a39b06e9c0141b35d34-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cc07-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a39b06e9c0141b35d36-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f2a1cab10212c3cc09-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a39b06e9c0141b35d38-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T170000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a39b06e9c0141b35d3a-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f4a1cab10212c3cc0d-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a3ab06e9c0141b35d3c-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f5a1cab10212c3cc0f-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a3ab06e9c0141b35d3e-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f5a1cab10212c3cc11-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a3ab06e9c0141b35d40-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f5a1cab10212c3cc13-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a3ab06e9c0141b35d42-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff18f5a1cab10212c3cc15-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff1a3ab06e9c0141b35d44-586aa-introduzione-all-intelligenza-artificial
+ e@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T160000Z
+SUMMARY:Introduzione all'intelligenza artificiale
+LOCATION:Fib E
+DESCRIPTION:Docenti: Alessio Micheli\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

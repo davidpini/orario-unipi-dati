@@ -1,0 +1,481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto pubblico e diritto privato nella dimensione transnazio
+ nale - diritto privato nella dimensione transnazionale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c8b44071c0019aabce1-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113e9fca72f60014cbcb6d-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bbe25f53a1600aba23f2f-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231c173b430014c6b4f0-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251198d79700931feb1f-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264e8ebf2200881cb962-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231c173b430014c6b4f2-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251198d79700931feb21-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264e8ebf2200881cb964-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4f4-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251298d79700931feb23-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264e8ebf2200881cb966-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4f6-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251298d79700931feb25-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264e8ebf2200881cb968-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4f8-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251298d79700931feb27-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264e8ebf2200881cb96a-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb96c-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4fa-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251298d79700931feb2b-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb96e-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4fc-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251398d79700931feb2d-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb970-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231d173b430014c6b4fe-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251398d79700931feb2f-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb972-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231e173b430014c6b500-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251398d79700931feb31-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb974-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231e173b430014c6b502-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251398d79700931feb33-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a264f8ebf2200881cb976-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a231e173b430014c6b504-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a251398d79700931feb35-421nn-diritto-pubblico-e-diritto-privato-nella
+ -dimensione-transnazionale-diritto-privato-nella-dimensione-transnazionale
+ @orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto pubblico e diritto privato nella dimensione transnazionale 
+ - diritto privato nella dimensione transnazionale
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Elena Bargelli\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

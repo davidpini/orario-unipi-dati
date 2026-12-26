@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mechanics of geophysical fluids
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae98c3831680137c1a0fa-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T153000Z
+DTEND:20270216T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacb782466d01b4eb7df9-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T153000Z
+DTEND:20270218T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a5b06e9c0141b2e583-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T153000Z
+DTEND:20270223T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf6759ec9020f589dcb-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T153000Z
+DTEND:20270225T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a5b06e9c0141b2e585-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T153000Z
+DTEND:20270302T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf6759ec9020f589dcd-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T153000Z
+DTEND:20270304T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a5b06e9c0141b2e587-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T153000Z
+DTEND:20270309T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf6759ec9020f589dcf-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T153000Z
+DTEND:20270311T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a6b06e9c0141b2e589-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T153000Z
+DTEND:20270316T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf6759ec9020f589dd1-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T153000Z
+DTEND:20270318T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a6b06e9c0141b2e58b-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T153000Z
+DTEND:20270323T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf6759ec9020f589dd3-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T153000Z
+DTEND:20270325T180000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf7759ec9020f589dd5-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T143000Z
+DTEND:20270401T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a7b06e9c0141b2e58f-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T143000Z
+DTEND:20270406T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf7759ec9020f589dd7-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T143000Z
+DTEND:20270408T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a7b06e9c0141b2e591-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T143000Z
+DTEND:20270413T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf7759ec9020f589dd9-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T143000Z
+DTEND:20270415T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a8b06e9c0141b2e593-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T143000Z
+DTEND:20270420T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf7759ec9020f589ddb-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T143000Z
+DTEND:20270422T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a8b06e9c0141b2e595-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T143000Z
+DTEND:20270427T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf7759ec9020f589ddd-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T143000Z
+DTEND:20270429T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a8b06e9c0141b2e597-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T143000Z
+DTEND:20270504T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeacf8759ec9020f589ddf-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T143000Z
+DTEND:20270506T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae9a8b06e9c0141b2e599-0023b-mechanics-of-geophysical-fluids@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T143000Z
+DTEND:20270511T170000Z
+SUMMARY:Mechanics of geophysical fluids
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Tomaso Esposti Ongaro\, Mattia De Michieli Vitturi\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

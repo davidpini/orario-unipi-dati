@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Progettazione e valutazione dell'attività motoria nella scuol
+ a - valutazione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aad09318adb1800fcbbaf02-0028m-progettazione-e-valutazione-dell-attivit
+ a-motoria-nella-scuola-valutazione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T100000Z
+SUMMARY:Progettazione e valutazione dell'attività motoria nella scuola - v
+ alutazione
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Mariangela Orlando\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

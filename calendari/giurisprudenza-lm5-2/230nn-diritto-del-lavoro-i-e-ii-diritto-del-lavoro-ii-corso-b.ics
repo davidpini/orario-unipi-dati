@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto del lavoro I e II - diritto del lavoro II (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11216cc4f5d30014ad5c90-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc6b0413cea004d53f05b-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2150dad17f8a00ad971110-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e2eca33e0019b97f4e-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2767173b430014c6b7a4-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6deca33e0019b9857a-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e2eca33e0019b97f50-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7a6-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6deca33e0019b9857c-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e2eca33e0019b97f52-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7a8-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6deca33e0019b9857e-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e2eca33e0019b97f54-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7aa-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6deca33e0019b98580-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e2eca33e0019b97f56-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7ac-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7ae-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6feca33e0019b98584-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f58-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2768173b430014c6b7b0-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6feca33e0019b98586-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f5a-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2769173b430014c6b7b2-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b6feca33e0019b98588-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f5c-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2769173b430014c6b7b4-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b70eca33e0019b9858a-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f5e-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2769173b430014c6b7b6-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b70eca33e0019b9858c-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f60-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2769173b430014c6b7b8-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b70eca33e0019b9858e-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23e3eca33e0019b97f62-230nn-diritto-del-lavoro-i-e-ii-diritto-del-la
+ voro-ii-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto del lavoro I e II - diritto del lavoro II
+LOCATION:Pia A1
+DESCRIPTION:Docenti: Alberto Niccolai\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

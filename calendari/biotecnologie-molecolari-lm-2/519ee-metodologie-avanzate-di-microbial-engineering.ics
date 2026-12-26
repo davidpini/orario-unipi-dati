@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologie avanzate di "microbial engineering"
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d6e512b7600142bb284-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a32ca72f60014cc3782-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a32ca72f60014cc3784-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a32ca72f60014cc3786-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a32ca72f60014cc3788-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a32ca72f60014cc378a-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a34ca72f60014cc3790-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a34ca72f60014cc3792-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a34ca72f60014cc3794-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a34ca72f60014cc3796-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a34ca72f60014cc3798-519ee-metodologie-avanzate-di-microbial-engine
+ ering@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Metodologie avanzate di "microbial engineering"
+LOCATION:SR D
+DESCRIPTION:Docenti: Daria Bottai\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

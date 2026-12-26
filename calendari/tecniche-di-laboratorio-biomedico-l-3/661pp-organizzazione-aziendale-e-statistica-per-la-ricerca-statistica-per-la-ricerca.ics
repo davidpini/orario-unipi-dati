@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Organizzazione aziendale e statistica per la ricerca - statist
+ ica per la ricerca
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ab38e379653f0005dfeec81-661pp-organizzazione-aziendale-e-statistica-pe
+ r-la-ricerca-statistica-per-la-ricerca@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T100000Z
+DTEND:20270112T123000Z
+SUMMARY:Organizzazione aziendale e statistica per la ricerca - statistica p
+ er la ricerca
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Baglietto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab38e79708ea80014d5c5d9-661pp-organizzazione-aziendale-e-statistica-pe
+ r-la-ricerca-statistica-per-la-ricerca@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T100000Z
+DTEND:20270114T123000Z
+SUMMARY:Organizzazione aziendale e statistica per la ricerca - statistica p
+ er la ricerca
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Baglietto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab38e56e560910040d3cc07-661pp-organizzazione-aziendale-e-statistica-pe
+ r-la-ricerca-statistica-per-la-ricerca@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Organizzazione aziendale e statistica per la ricerca - statistica p
+ er la ricerca
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Baglietto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab38e6420a9e9004b30c825-661pp-organizzazione-aziendale-e-statistica-pe
+ r-la-ricerca-statistica-per-la-ricerca@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T160000Z
+SUMMARY:Organizzazione aziendale e statistica per la ricerca - statistica p
+ er la ricerca
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Baglietto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab38e2100dcde004a449e56-661pp-organizzazione-aziendale-e-statistica-pe
+ r-la-ricerca-statistica-per-la-ricerca@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T100000Z
+DTEND:20270126T123000Z
+SUMMARY:Organizzazione aziendale e statistica per la ricerca - statistica p
+ er la ricerca
+LOCATION:PN 4
+DESCRIPTION:Docenti: Laura Baglietto\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

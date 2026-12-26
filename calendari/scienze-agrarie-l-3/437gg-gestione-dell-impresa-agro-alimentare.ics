@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gestione dell'impresa agro-alimentare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2108b4b4062f01310e7b78-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T144500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108f0b4062f01310e7b8a-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T163000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c55a9584a2014fb66268-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T164500Z
+DTEND:20270304T181500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c89584a2014fb5f94f-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T144500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2109096810c30014eaa8eb-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T163000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c576b4062f01310edade-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T164500Z
+DTEND:20270311T181500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c89584a2014fb5f951-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T144500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090a6810c30014eaa8ed-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T163000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c577b4062f01310edae0-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T164500Z
+DTEND:20270318T181500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c89584a2014fb5f953-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T131500Z
+DTEND:20270325T144500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090a6810c30014eaa8ef-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T163000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c577b4062f01310edae2-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T164500Z
+DTEND:20270325T181500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c89584a2014fb5f955-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T121500Z
+DTEND:20270401T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090a6810c30014eaa8f1-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c577b4062f01310edae4-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T154500Z
+DTEND:20270401T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c99584a2014fb5f957-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090a6810c30014eaa8f3-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c577b4062f01310edae6-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T154500Z
+DTEND:20270408T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c99584a2014fb5f959-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T121500Z
+DTEND:20270415T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090a6810c30014eaa8f5-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c577b4062f01310edae8-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T154500Z
+DTEND:20270415T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c99584a2014fb5f95b-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T121500Z
+DTEND:20270422T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090b6810c30014eaa8f7-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c578b4062f01310edaea-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T154500Z
+DTEND:20270422T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c99584a2014fb5f95d-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090b6810c30014eaa8f9-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c578b4062f01310edaec-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T154500Z
+DTEND:20270429T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2108c99584a2014fb5f95f-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T134500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21090b6810c30014eaa8fb-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T153000Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23c578b4062f01310edaee-437gg-gestione-dell-impresa-agro-alimentare@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T154500Z
+DTEND:20270506T171500Z
+SUMMARY:Gestione dell'impresa agro-alimentare
+LOCATION:Agr 2
+DESCRIPTION:Docenti: Alessio Cavicchi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

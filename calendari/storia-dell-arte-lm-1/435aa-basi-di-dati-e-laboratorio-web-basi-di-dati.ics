@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basi di dati e laboratorio web - basi di dati
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688ba-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20261224T091500Z
+DTEND:20261224T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688bc-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T091500Z
+DTEND:20270107T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688be-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T091500Z
+DTEND:20270114T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688c0-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T091500Z
+DTEND:20270121T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688c2-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T091500Z
+DTEND:20270128T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf6d16c1000148688c4-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T091500Z
+DTEND:20270204T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688c6-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T091500Z
+DTEND:20270211T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688c8-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T091500Z
+DTEND:20270218T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688ca-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T091500Z
+DTEND:20270225T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688cc-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688ce-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688d0-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688d2-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf7d16c1000148688d4-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf8d16c1000148688d6-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf8d16c1000148688d8-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf8d16c1000148688da-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf8d16c1000148688dc-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54eaf8d16c1000148688de-435aa-basi-di-dati-e-laboratorio-web-basi-di-d
+ ati@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Basi di dati e laboratorio web - basi di dati
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Andrea Michienzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

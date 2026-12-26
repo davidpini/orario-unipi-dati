@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio I (Corso C)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b19161a280fb1001923face-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T130000Z
+DTEND:20270127T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d1f4899b002084d9769-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T100000Z
+DTEND:20270129T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162d2881d80019b76d34-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T130000Z
+DTEND:20270203T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afec350b9218401f00677e9-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T100000Z
+DTEND:20270205T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162d2881d80019b76d36-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T130000Z
+DTEND:20270210T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d1f4899b002084d976b-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T100000Z
+DTEND:20270212T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162d2881d80019b76d38-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T130000Z
+DTEND:20270217T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d1f4899b002084d976d-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T100000Z
+DTEND:20270219T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d3a-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T130000Z
+DTEND:20270224T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d204899b002084d976f-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T100000Z
+DTEND:20270226T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d3c-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T130000Z
+DTEND:20270303T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d204899b002084d9771-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T100000Z
+DTEND:20270305T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d3e-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T130000Z
+DTEND:20270310T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d204899b002084d9773-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T100000Z
+DTEND:20270312T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d40-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T130000Z
+DTEND:20270317T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d204899b002084d9775-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T100000Z
+DTEND:20270319T120000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d42-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T130000Z
+DTEND:20270324T150000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d44-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T120000Z
+DTEND:20270331T140000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d234899b002084d9779-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162e2881d80019b76d46-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T120000Z
+DTEND:20270407T140000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d234899b002084d977b-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162f2881d80019b76d48-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T120000Z
+DTEND:20270414T140000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d234899b002084d977d-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162f2881d80019b76d4a-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T120000Z
+DTEND:20270421T140000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d234899b002084d977f-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T090000Z
+DTEND:20270423T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19162f2881d80019b76d4c-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T120000Z
+DTEND:20270428T140000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff0d234899b002084d9781-731aa-laboratorio-i-corso-c@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T090000Z
+DTEND:20270430T110000Z
+SUMMARY:Laboratorio I (Laboratorio)
+LOCATION:Fib D3
+DESCRIPTION:Docenti: Roberto Grossi\, Francesco Giannini\, Jacopo Massa\n\n
+ Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi a
+ pri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

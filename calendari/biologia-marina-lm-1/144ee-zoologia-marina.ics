@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoologia marina
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112f756a38870014b42ba9-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1136477ab0300019974059-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a12ca72f60014cc35a2-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b00287fec0014b66a65-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a12ca72f60014cc35a4-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b00287fec0014b66a67-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a12ca72f60014cc35a6-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b01287fec0014b66a69-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a12ca72f60014cc35a8-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b01287fec0014b66a6b-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a12ca72f60014cc35aa-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b01287fec0014b66a6d-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35b0-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b02287fec0014b66a73-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35b2-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b02287fec0014b66a75-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35b4-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b02287fec0014b66a77-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35b6-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b02287fec0014b66a79-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a13ca72f60014cc35b8-144ee-zoologia-marina@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Zoologia marina
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Valentina Serra\, Letizia Modeo\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

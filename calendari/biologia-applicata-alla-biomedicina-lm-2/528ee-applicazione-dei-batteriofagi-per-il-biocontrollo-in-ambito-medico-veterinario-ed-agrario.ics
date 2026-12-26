@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Applicazione dei batteriofagi per il biocontrollo in ambito me
+ dico\, veterinario ed agrario
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112b76c4f5d30014ad5fd9-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7685ba700000b05b45da-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7686ba700000b05b45dc-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7686ba700000b05b45de-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7686ba700000b05b45e0-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7686ba700000b05b45e2-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7687ba700000b05b45e6-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7687ba700000b05b45e8-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7687ba700000b05b45ea-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7687ba700000b05b45ec-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7687ba700000b05b45ee-528ee-applicazione-dei-batteriofagi-per-il-bio
+ controllo-in-ambito-medico-veterinario-ed-agrario@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Applicazione dei batteriofagi per il biocontrollo in ambito medico\
+ , veterinario ed agrario
+LOCATION:SR E1
+DESCRIPTION:Docenti: Mariagrazia Di Luca\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

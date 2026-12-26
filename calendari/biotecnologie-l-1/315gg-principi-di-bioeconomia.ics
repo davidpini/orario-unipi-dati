@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di bioeconomia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112d41c4f5d30014ad603e-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T143000Z
+DTEND:20270216T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11345be8445400146fd2df-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T143000Z
+DTEND:20270218T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a2fca72f60014cc3763-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T143000Z
+DTEND:20270223T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b34287fec0014b66c79-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T143000Z
+DTEND:20270225T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a30ca72f60014cc3765-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T143000Z
+DTEND:20270302T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b34287fec0014b66c7b-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T143000Z
+DTEND:20270304T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a30ca72f60014cc3767-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T143000Z
+DTEND:20270309T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b34287fec0014b66c7d-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T143000Z
+DTEND:20270311T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a30ca72f60014cc3769-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T143000Z
+DTEND:20270316T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b34287fec0014b66c80-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T143000Z
+DTEND:20270318T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a30ca72f60014cc376b-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T143000Z
+DTEND:20270323T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b35287fec0014b66c82-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T143000Z
+DTEND:20270325T163000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a31ca72f60014cc3771-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T133000Z
+DTEND:20270413T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b35287fec0014b66c88-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T133000Z
+DTEND:20270415T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a31ca72f60014cc3773-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T133000Z
+DTEND:20270420T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b35287fec0014b66c8a-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T133000Z
+DTEND:20270422T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a31ca72f60014cc3775-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T133000Z
+DTEND:20270427T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b36287fec0014b66c8c-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T133000Z
+DTEND:20270429T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a31ca72f60014cc3777-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T133000Z
+DTEND:20270504T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b36287fec0014b66c8e-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T133000Z
+DTEND:20270506T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a31ca72f60014cc3779-315gg-principi-di-bioeconomia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T133000Z
+DTEND:20270511T153000Z
+SUMMARY:Principi di bioeconomia
+LOCATION:SR C1
+DESCRIPTION:Docenti: Gianluca Brunori\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

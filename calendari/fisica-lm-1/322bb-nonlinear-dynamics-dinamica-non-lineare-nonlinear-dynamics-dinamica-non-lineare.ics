@@ -1,0 +1,433 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics
+  / dinamica non lineare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afacc11637b23013c99ecf3-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeada44750e50229a3e1d9-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb79260e46e0249e35dbe-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1e637b23013c99ecf6-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb0b9218401f00670fb-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb79ec5781001da2cca80-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1e637b23013c99ecf8-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb0b9218401f00670fd-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb79ec5781001da2cca82-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1e637b23013c99ecfa-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb1b9218401f00670ff-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb79ec5781001da2cca84-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1e637b23013c99ecfc-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb1b9218401f0067101-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb79fc5781001da2cca86-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ecfe-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb1b9218401f0067103-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb1b9218401f0067105-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a0c5781001da2cca8a-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed00-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb1b9218401f0067107-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a0c5781001da2cca8c-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed02-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb2b9218401f0067109-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a0c5781001da2cca8e-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed04-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb2b9218401f006710b-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a1c5781001da2cca90-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed06-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb2b9218401f006710d-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a1c5781001da2cca92-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed08-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeadb2b9218401f006710f-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7a1c5781001da2cca94-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib T1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacc1f637b23013c99ed0a-322bb-nonlinear-dynamics-dinamica-non-lineare-
+ nonlinear-dynamics-dinamica-non-lineare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Nonlinear dynamics / dinamica non lineare - nonlinear dynamics / di
+ namica non lineare
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Angelo Di Garbo\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,273 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminars in english in conservation and evolution - attività 
+ seminariale in conservazione ed evoluzione
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11285df893620019def634-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113868b48fa20019b00bea-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T143000Z
+DTEND:20270219T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b7ba700000b05b47e9-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc4ca72f60014cc3d1b-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T143000Z
+DTEND:20270226T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b7ba700000b05b47eb-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc4ca72f60014cc3d1d-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T143000Z
+DTEND:20270305T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b7ba700000b05b47ed-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc5ca72f60014cc3d1f-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T143000Z
+DTEND:20270312T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b7ba700000b05b47ef-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc5ca72f60014cc3d21-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T143000Z
+DTEND:20270319T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b8ba700000b05b47f1-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b8ba700000b05b47f5-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc6ca72f60014cc3d29-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T133000Z
+DTEND:20270416T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b8ba700000b05b47f7-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc6ca72f60014cc3d2b-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T133000Z
+DTEND:20270423T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b8ba700000b05b47f9-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc6ca72f60014cc3d2d-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T133000Z
+DTEND:20270430T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b9ba700000b05b47fb-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bc6ca72f60014cc3d2f-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T133000Z
+DTEND:20270507T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76b9ba700000b05b47fd-1677z-seminars-in-english-in-conservation-and-
+ evolution-attivita-seminariale-in-conservazione-ed-evoluzione@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Seminars in english in conservation and evolution - attività semin
+ ariale in conservazione ed evoluzione (Seminario)
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Margherita Gioria\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

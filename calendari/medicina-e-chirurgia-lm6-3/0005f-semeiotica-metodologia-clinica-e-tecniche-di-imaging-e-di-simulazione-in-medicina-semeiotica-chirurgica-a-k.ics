@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Semeiotica\, metodologia clinica e tecniche di imaging e di si
+ mulazione in medicina - semeiotica chirurgica (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6aaba6ad7c735b00dbda3159-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-a-k@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T091000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 2
+DESCRIPTION:Docenti: Emanuele Federico Kauffmann\, Marco Puccini\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aaba6def854c400dcbcfc27-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-a-k@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T091000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 2
+DESCRIPTION:Docenti: Emanuele Federico Kauffmann\, Marco Puccini\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aaba6e442279700bb3a3cb8-0005f-semeiotica-metodologia-clinica-e-tecnich
+ e-di-imaging-e-di-simulazione-in-medicina-semeiotica-chirurgica-a-k@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T091000Z
+SUMMARY:Semeiotica\, metodologia clinica e tecniche di imaging e di simulaz
+ ione in medicina - semeiotica chirurgica
+LOCATION:PN 2
+DESCRIPTION:Docenti: Emanuele Federico Kauffmann\, Marco Puccini\n\nOrario 
+ non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Ora
+ rio Unipi.
+END:VEVENT
+END:VCALENDAR

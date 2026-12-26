@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genetica agraria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fa1d1413cea004d540d60-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc385de12d700f0689f97-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7b920f71d00c30fa0ac-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fade12d700f0689115-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3af8cef0600d21eac14-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e17006-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fade12d700f0689117-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3af8cef0600d21eac16-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e17008-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fade12d700f0689119-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3af8cef0600d21eac18-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T091500Z
+DTEND:20270325T104500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e1700a-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T110000Z
+DTEND:20270326T123000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fade12d700f068911b-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b08cef0600d21eac1a-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T081500Z
+DTEND:20270401T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e1700c-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f068911d-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b08cef0600d21eac1c-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T081500Z
+DTEND:20270408T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e1700e-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f068911f-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b08cef0600d21eac1e-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T081500Z
+DTEND:20270415T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e17010-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f0689121-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b08cef0600d21eac20-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T081500Z
+DTEND:20270422T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d223129400b5e17012-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f0689123-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b08cef0600d21eac22-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T081500Z
+DTEND:20270429T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d323129400b5e17014-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f0689125-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc3b18cef0600d21eac24-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fc7d323129400b5e17016-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fa1fbde12d700f0689127-435gg-genetica-agraria@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:Genetica agraria
+LOCATION:Agr 1
+DESCRIPTION:Docenti: Lucia Natali\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

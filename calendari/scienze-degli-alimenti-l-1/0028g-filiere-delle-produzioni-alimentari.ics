@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Filiere delle produzioni alimentari
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1ffba68cef0600d21ebae8-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T163000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffbe9cd218f00195644f1-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T164500Z
+DTEND:20270303T181500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffbc4413cea004d542c05-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T163000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffc0d6810c30014ea98eb-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T164500Z
+DTEND:20270310T181500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffbc4413cea004d542c07-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T163000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffc0d6810c30014ea98ed-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T164500Z
+DTEND:20270317T181500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffb756810c30014ea98c2-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T163000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa55866c600e55e0313-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T164500Z
+DTEND:20270324T181500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb09b-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa55866c600e55e0315-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T154500Z
+DTEND:20270331T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb09d-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa55866c600e55e0317-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T154500Z
+DTEND:20270407T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb09f-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa55866c600e55e0319-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T154500Z
+DTEND:20270414T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb0a1-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa55866c600e55e031b-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T154500Z
+DTEND:20270421T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb0a3-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa65866c600e55e031d-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T154500Z
+DTEND:20270428T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffa5520f71d00c30fb0a5-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T153000Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ffaa65866c600e55e031f-0028g-filiere-delle-produzioni-alimentari@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T154500Z
+DTEND:20270505T171500Z
+SUMMARY:Filiere delle produzioni alimentari
+LOCATION:Agr 10
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\, Lisa Caturegli\, Albert
+ o Pardossi\, Giovanni Caruso\n\nOrario non ufficiale\, aggiornato il 26 di
+ cembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

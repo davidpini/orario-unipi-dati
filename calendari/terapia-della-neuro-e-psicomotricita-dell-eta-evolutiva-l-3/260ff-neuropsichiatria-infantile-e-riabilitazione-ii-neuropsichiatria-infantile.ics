@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuropsichiatria infantile e riabilitazione II - neuropsichiat
+ ria infantile
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1142ef6810c30014e9d29b-260ff-neuropsichiatria-infantile-e-riabilitazi
+ one-ii-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T100000Z
+SUMMARY:Neuropsichiatria infantile e riabilitazione II - neuropsichiatria i
+ nfantile
+DESCRIPTION:Docenti: Roberta Battini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1142f8f586280014c00115-260ff-neuropsichiatria-infantile-e-riabilitazi
+ one-ii-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Neuropsichiatria infantile e riabilitazione II - neuropsichiatria i
+ nfantile
+DESCRIPTION:Docenti: Roberta Battini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b069bda24dddc0253b5268e-260ff-neuropsichiatria-infantile-e-riabilitazi
+ one-ii-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Neuropsichiatria infantile e riabilitazione II - neuropsichiatria i
+ nfantile
+DESCRIPTION:Docenti: Roberta Battini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b069bda24dddc0253b52690-260ff-neuropsichiatria-infantile-e-riabilitazi
+ one-ii-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T160000Z
+SUMMARY:Neuropsichiatria infantile e riabilitazione II - neuropsichiatria i
+ nfantile
+DESCRIPTION:Docenti: Roberta Battini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b069bda24dddc0253b52692-260ff-neuropsichiatria-infantile-e-riabilitazi
+ one-ii-neuropsichiatria-infantile@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Neuropsichiatria infantile e riabilitazione II - neuropsichiatria i
+ nfantile
+DESCRIPTION:Docenti: Roberta Battini\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

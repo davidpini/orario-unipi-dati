@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio in metodi di ricerca in ambito gestionale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a72f3f11d1e660014fb31a0-0111p-laboratorio-in-metodi-di-ricerca-in-ambi
+ to-gestionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T100000Z
+DTEND:20270107T123000Z
+SUMMARY:Laboratorio in metodi di ricerca in ambito gestionale (Laboratorio)
+DESCRIPTION:Docenti: Francesca Pennucci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a72ebcd55db4700199bf1a2-0111p-laboratorio-in-metodi-di-ricerca-in-ambi
+ to-gestionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T100000Z
+DTEND:20270114T123000Z
+SUMMARY:Laboratorio in metodi di ricerca in ambito gestionale (Laboratorio)
+DESCRIPTION:Docenti: Francesca Pennucci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a72ebe79384ea001988e9af-0111p-laboratorio-in-metodi-di-ricerca-in-ambi
+ to-gestionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T100000Z
+DTEND:20270121T123000Z
+SUMMARY:Laboratorio in metodi di ricerca in ambito gestionale (Laboratorio)
+DESCRIPTION:Docenti: Francesca Pennucci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a72ebe79384ea001988e9b1-0111p-laboratorio-in-metodi-di-ricerca-in-ambi
+ to-gestionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T100000Z
+DTEND:20270128T123000Z
+SUMMARY:Laboratorio in metodi di ricerca in ambito gestionale (Laboratorio)
+DESCRIPTION:Docenti: Francesca Pennucci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze umane e del management sanitario - apparecchiature med
+ icali per la radiodiagnostica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ace03b3b98f74003c0a0d35-008if-scienze-umane-e-del-management-sanitario
+ -apparecchiature-medicali-per-la-radiodiagnostica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T091000Z
+DTEND:20270107T123000Z
+SUMMARY:Scienze umane e del management sanitario - apparecchiature medicali
+  per la radiodiagnostica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Gaetano Valenza\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace0244206c9f007cf3ce1b-008if-scienze-umane-e-del-management-sanitario
+ -apparecchiature-medicali-per-la-radiodiagnostica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T091000Z
+DTEND:20270112T114000Z
+SUMMARY:Scienze umane e del management sanitario - apparecchiature medicali
+  per la radiodiagnostica
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Gaetano Valenza\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace029f73d4e20092594be9-008if-scienze-umane-e-del-management-sanitario
+ -apparecchiature-medicali-per-la-radiodiagnostica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T091000Z
+DTEND:20270119T114000Z
+SUMMARY:Scienze umane e del management sanitario - apparecchiature medicali
+  per la radiodiagnostica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gaetano Valenza\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acf2d902612ac0019ae3e6c-008if-scienze-umane-e-del-management-sanitario
+ -apparecchiature-medicali-per-la-radiodiagnostica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T091000Z
+DTEND:20270121T114000Z
+SUMMARY:Scienze umane e del management sanitario - apparecchiature medicali
+  per la radiodiagnostica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gaetano Valenza\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace02f12612ac0019ae2415-008if-scienze-umane-e-del-management-sanitario
+ -apparecchiature-medicali-per-la-radiodiagnostica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T091000Z
+DTEND:20270126T114000Z
+SUMMARY:Scienze umane e del management sanitario - apparecchiature medicali
+  per la radiodiagnostica
+LOCATION:SMed Ba
+DESCRIPTION:Docenti: Gaetano Valenza\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

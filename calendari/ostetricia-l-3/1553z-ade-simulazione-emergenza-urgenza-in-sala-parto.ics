@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade - simulazione emergenza-urgenza in sala parto
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6ad71329e6f57900cc593e80-1553z-ade-simulazione-emergenza-urgenza-in-sal
+ a-parto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T151000Z
+SUMMARY:Ade - simulazione emergenza-urgenza in sala parto
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Paolo Mannella\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad71378ae369000ea18f9d4-1553z-ade-simulazione-emergenza-urgenza-in-sal
+ a-parto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T151000Z
+SUMMARY:Ade - simulazione emergenza-urgenza in sala parto
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Paolo Mannella\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad71398e6f57900cc593ed3-1553z-ade-simulazione-emergenza-urgenza-in-sal
+ a-parto@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T091000Z
+SUMMARY:Ade - simulazione emergenza-urgenza in sala parto
+LOCATION:SCh Ost1
+DESCRIPTION:Docenti: Paolo Mannella\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

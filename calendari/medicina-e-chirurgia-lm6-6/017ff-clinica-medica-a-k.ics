@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clinica medica (A-K)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a6b157571fed90019b7cd73-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T123000Z
+DTEND:20270107T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15d59845810032000ded-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T150000Z
+DTEND:20270108T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b162b70ed920019215ef6-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T123000Z
+DTEND:20270111T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b165171fed90019b7cdce-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T123000Z
+DTEND:20270112T141000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15e99845810032000df5-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T150000Z
+DTEND:20270113T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15936bdd4f001446dba8-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T123000Z
+DTEND:20270114T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15e99845810032000df7-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T150000Z
+DTEND:20270115T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b165a3593870014b4aa32-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T123000Z
+DTEND:20270118T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1665f00ea40014e254cc-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T123000Z
+DTEND:20270119T141000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15e99845810032000df9-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T150000Z
+DTEND:20270120T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15936bdd4f001446dbaa-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T123000Z
+DTEND:20270121T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15e99845810032000dfb-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T150000Z
+DTEND:20270122T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b165a3593870014b4aa34-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T123000Z
+DTEND:20270125T155000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b1665f00ea40014e254ce-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T123000Z
+DTEND:20270126T141000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15ea9845810032000dfd-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T150000Z
+DTEND:20270127T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15936bdd4f001446dbac-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T123000Z
+DTEND:20270128T150000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6b15ea9845810032000dff-017ff-clinica-medica-a-k@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T150000Z
+DTEND:20270129T173000Z
+SUMMARY:Clinica medica
+LOCATION:Cis 1
+DESCRIPTION:Docenti: Stefano Taddei\, Anna Solini\, Lorenzo Ghiadoni\n\nOra
+ rio non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri
+  Orario Unipi.
+END:VEVENT
+END:VCALENDAR

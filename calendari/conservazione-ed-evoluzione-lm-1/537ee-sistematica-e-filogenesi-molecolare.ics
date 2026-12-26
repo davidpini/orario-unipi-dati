@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sistematica e filogenesi molecolare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112855f566b50041503e06-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T123000Z
+DTEND:20270215T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113691ca72f60014cbc80f-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769fba700000b05b46e1-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T123000Z
+DTEND:20270222T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b06287fec0014b66aa3-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769fba700000b05b46e3-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T123000Z
+DTEND:20270301T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b06287fec0014b66aa5-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a769fba700000b05b46e5-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T123000Z
+DTEND:20270308T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b07287fec0014b66aa7-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a0ba700000b05b46e7-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T123000Z
+DTEND:20270315T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b07287fec0014b66aa9-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a0ba700000b05b46e9-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T123000Z
+DTEND:20270322T143000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b07287fec0014b66aab-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a0ba700000b05b46ed-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T113000Z
+DTEND:20270412T133000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b08287fec0014b66ab1-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a0ba700000b05b46ef-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T113000Z
+DTEND:20270419T133000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b08287fec0014b66ab3-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a1ba700000b05b46f1-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T113000Z
+DTEND:20270426T133000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b08287fec0014b66ab5-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a1ba700000b05b46f3-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b08287fec0014b66ab7-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76a1ba700000b05b46f5-537ee-sistematica-e-filogenesi-molecolare@orar
+ io-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T113000Z
+DTEND:20270510T133000Z
+SUMMARY:Sistematica e filogenesi molecolare
+LOCATION:SR C
+DESCRIPTION:Docenti: Giulio Petroni\, Michele Castelli\n\nOrario non uffici
+ ale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

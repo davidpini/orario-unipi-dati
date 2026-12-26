@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Macchine e impianti per la trasformazione dei prodotti agricol
+ i
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22a1d39584a2014fb644c9-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a22920f71d00c3100f1a-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T131500Z
+DTEND:20270305T144500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a1f845a46e00e57859f9-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a27223129400b5e1d5b8-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T131500Z
+DTEND:20270312T144500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a1f945a46e00e57859fb-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a27223129400b5e1d5ba-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T131500Z
+DTEND:20270319T144500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a1fa45a46e00e5785a01-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a27323129400b5e1d5c0-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T121500Z
+DTEND:20270409T134500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a1fe45a46e00e5785a07-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a27423129400b5e1d5c6-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T121500Z
+DTEND:20270430T134500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a1fe45a46e00e5785a09-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a27423129400b5e1d5c8-554gg-macchine-e-impianti-per-la-trasformazion
+ e-dei-prodotti-agricoli@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T121500Z
+DTEND:20270507T134500Z
+SUMMARY:Macchine e impianti per la trasformazione dei prodotti agricoli
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Christian Frasconi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

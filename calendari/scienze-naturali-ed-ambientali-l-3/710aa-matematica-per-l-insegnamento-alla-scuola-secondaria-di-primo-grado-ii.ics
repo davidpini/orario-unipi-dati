@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Matematica per l'insegnamento alla scuola secondaria di primo 
+ grado II
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112c466a38870014b42ad9-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T143000Z
+DTEND:20270215T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11320cf586280014bffd2a-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c7ba700000b05b4898-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T143000Z
+DTEND:20270222T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade7e-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c7ba700000b05b489a-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T143000Z
+DTEND:20270301T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade80-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c7ba700000b05b489c-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T143000Z
+DTEND:20270308T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade82-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c8ba700000b05b489e-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T143000Z
+DTEND:20270315T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade84-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c8ba700000b05b48a0-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T143000Z
+DTEND:20270322T163000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a91739e1f00a12ade86-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c8ba700000b05b48a4-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T133000Z
+DTEND:20270412T153000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a92739e1f00a12ade8c-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c8ba700000b05b48a6-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T133000Z
+DTEND:20270419T153000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a92739e1f00a12ade8e-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c9ba700000b05b48a8-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T133000Z
+DTEND:20270426T153000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a92739e1f00a12ade90-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c9ba700000b05b48aa-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T133000Z
+DTEND:20270503T153000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a93739e1f00a12ade92-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:SR G1
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76c9ba700000b05b48ac-710aa-matematica-per-l-insegnamento-alla-scuol
+ a-secondaria-di-primo-grado-ii@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T133000Z
+DTEND:20270510T153000Z
+SUMMARY:Matematica per l'insegnamento alla scuola secondaria di primo grado
+  II
+LOCATION:Nob C
+DESCRIPTION:Docenti: Giulia Lisarelli\, Mirko Maracci\n\nOrario non ufficia
+ le\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

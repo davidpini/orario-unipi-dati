@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum thermodynamics / termodinamica quantistica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc218182466d01b4eb403c-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf8a60e46e0249e35b16-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc218eb06e9c0141b302d2-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9660e46e0249e35b1a-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc218eb06e9c0141b302d4-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9660e46e0249e35b1c-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc218eb06e9c0141b302d6-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9660e46e0249e35b1e-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc218eb06e9c0141b302d8-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9660e46e0249e35b20-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc218fb06e9c0141b302da-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9660e46e0249e35b22-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b24-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2190b06e9c0141b302df-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b26-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2190b06e9c0141b302e1-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b28-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2191b06e9c0141b302e3-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b2a-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2191b06e9c0141b302e5-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b2c-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2191b06e9c0141b302e7-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaf9760e46e0249e35b2e-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc2191b06e9c0141b302e9-425bb-quantum-thermodynamics-termodinamica-qua
+ ntistica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Quantum thermodynamics / termodinamica quantistica
+LOCATION:Fib O
+DESCRIPTION:Docenti: Michele Campisi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

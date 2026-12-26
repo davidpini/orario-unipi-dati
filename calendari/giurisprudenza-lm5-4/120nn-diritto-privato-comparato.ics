@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto privato comparato
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2299dd6810c30014eaeef2-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T144500Z
+DTEND:20270215T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229a079584a2014fb6424e-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b229a5dd17f8a00ad97362d-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2335173b430014c6b603-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T144500Z
+DTEND:20270222T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253898d79700931fec64-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26478ebf2200881cb911-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2335173b430014c6b605-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T144500Z
+DTEND:20270301T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253898d79700931fec66-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26478ebf2200881cb913-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2335173b430014c6b607-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T144500Z
+DTEND:20270308T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253898d79700931fec68-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26478ebf2200881cb915-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2335173b430014c6b609-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T144500Z
+DTEND:20270315T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253998d79700931fec6a-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26478ebf2200881cb917-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2335173b430014c6b60b-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T144500Z
+DTEND:20270322T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253998d79700931fec6c-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26478ebf2200881cb919-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T110000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb91b-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b60d-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T134500Z
+DTEND:20270405T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253998d79700931fec70-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb91d-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b60f-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T134500Z
+DTEND:20270412T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253998d79700931fec72-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb91f-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b611-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T134500Z
+DTEND:20270419T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253998d79700931fec74-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb921-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b613-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T134500Z
+DTEND:20270426T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253a98d79700931fec76-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb923-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b615-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T134500Z
+DTEND:20270503T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253a98d79700931fec78-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26488ebf2200881cb925-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T100000Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap I
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2336173b430014c6b617-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T134500Z
+DTEND:20270510T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253a98d79700931fec7a-120nn-diritto-privato-comparato@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Diritto privato comparato
+LOCATION:Sap V
+DESCRIPTION:Docenti: Valentina Calderai\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

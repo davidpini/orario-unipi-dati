@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sperimentazione animale e sistemi modello alternativi
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1134727ab0300019973f98-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af1287fec0014b669ca-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af1287fec0014b669cc-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af1287fec0014b669ce-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af1287fec0014b669d0-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af2287fec0014b669d2-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af2287fec0014b669d8-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af2287fec0014b669da-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af3287fec0014b669dc-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af3287fec0014b669de-496ee-sperimentazione-animale-e-sistemi-modell
+ o-alternativi@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Sperimentazione animale e sistemi modello alternativi
+LOCATION:SR D
+DESCRIPTION:Docenti: Michela Ori\, Paolo Luschi\, Massimo Dal Monte\n\nOrar
+ io non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri 
+ Orario Unipi.
+END:VEVENT
+END:VCALENDAR

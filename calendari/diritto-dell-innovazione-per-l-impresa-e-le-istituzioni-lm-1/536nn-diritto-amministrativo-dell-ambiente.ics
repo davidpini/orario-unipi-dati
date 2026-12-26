@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto amministrativo dell'ambiente
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11384f2881d80019b72499-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bc38c739e1f00a12b107a-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2156a9b4062f01310e97ad-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T093000Z
+DTEND:20270219T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258c98d79700931fede3-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f784feef0019b52983-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d20a6da60089a78834-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T093000Z
+DTEND:20270226T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258c98d79700931fede5-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f784feef0019b52985-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d20a6da60089a78836-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T093000Z
+DTEND:20270305T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258c98d79700931fede7-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52987-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d20a6da60089a78838-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T093000Z
+DTEND:20270312T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258d98d79700931fede9-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52989-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d30a6da60089a7883a-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T093000Z
+DTEND:20270319T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258d98d79700931fedeb-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b5298b-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T110000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b5298d-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d30a6da60089a7883e-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T083000Z
+DTEND:20270402T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258f98d79700931fedef-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b5298f-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d30a6da60089a78840-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T083000Z
+DTEND:20270409T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258f98d79700931fedf1-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52991-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d30a6da60089a78842-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T083000Z
+DTEND:20270416T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258f98d79700931fedf3-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52993-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d30a6da60089a78844-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T083000Z
+DTEND:20270423T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258f98d79700931fedf5-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52995-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a78846-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T083000Z
+DTEND:20270430T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259098d79700931fedf7-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26f884feef0019b52997-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27d40a6da60089a78848-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T083000Z
+DTEND:20270507T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Sap I
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a259098d79700931fedf9-536nn-diritto-amministrativo-dell-ambiente@ora
+ rio-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto amministrativo dell'ambiente
+LOCATION:Pia E1
+DESCRIPTION:Docenti: Emiliano Frediani\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mobile and cyber-physical systems
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0411c7759ec9020f58f0c3-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04126524dddc0253b4e4e8-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T130000Z
+DTEND:20270218T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041225759ec9020f58f0de-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790b23129400b5e10cf9-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac318f53a1600aba23327-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T130000Z
+DTEND:20270225T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb836810c30014ea6fb7-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790b23129400b5e10cfb-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac319f53a1600aba23329-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T130000Z
+DTEND:20270304T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb836810c30014ea6fb9-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790b23129400b5e10cfd-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac319f53a1600aba2332b-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T130000Z
+DTEND:20270311T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb836810c30014ea6fbb-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790b23129400b5e10cff-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac319f53a1600aba2332d-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T130000Z
+DTEND:20270318T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb836810c30014ea6fbd-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d01-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac319f53a1600aba2332f-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T130000Z
+DTEND:20270325T150000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba23331-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T120000Z
+DTEND:20270401T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb856810c30014ea6fc1-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d03-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba23333-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T120000Z
+DTEND:20270408T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb856810c30014ea6fc3-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d05-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba23335-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T120000Z
+DTEND:20270415T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb866810c30014ea6fc5-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d07-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba23337-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T120000Z
+DTEND:20270422T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb866810c30014ea6fc7-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d09-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba23339-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T120000Z
+DTEND:20270429T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb866810c30014ea6fc9-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d0b-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac31af53a1600aba2333b-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T120000Z
+DTEND:20270506T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib E
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1beb866810c30014ea6fcb-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a790c23129400b5e10d0d-655aa-mobile-and-cyber-physical-systems@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T090000Z
+DTEND:20270510T110000Z
+SUMMARY:Mobile and cyber-physical systems
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Federica Paganelli\, Filippo Palumbo\n\nOrario non uff
+ iciale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Uni
+ pi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminario di cultura digitale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a54de9f7e64620041174a8c-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20261224T131500Z
+DTEND:20261224T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54de9f7e64620041174a8e-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T131500Z
+DTEND:20270107T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54de9f7e64620041174a90-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T131500Z
+DTEND:20270114T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a92-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T131500Z
+DTEND:20270121T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a94-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T131500Z
+DTEND:20270128T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a96-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T131500Z
+DTEND:20270204T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a98-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T131500Z
+DTEND:20270211T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a9a-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T131500Z
+DTEND:20270218T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a9c-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T131500Z
+DTEND:20270225T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174a9e-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea07e64620041174aa2-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174aa7-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174aab-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T131500Z
+DTEND:20270325T144500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174aaf-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T121500Z
+DTEND:20270401T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174ab5-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174ab9-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T121500Z
+DTEND:20270415T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea17e64620041174abd-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T121500Z
+DTEND:20270422T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea27e64620041174ac2-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a54dea27e64620041174ac8-346zw-seminario-di-cultura-digitale@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T134500Z
+SUMMARY:Seminario di cultura digitale
+LOCATION:Fib PS4
+DESCRIPTION:Docenti: Marina Riccucci\, Barbara Guidi\, Angelo Mario Del Gro
+ sso\n\nOrario non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i 
+ cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

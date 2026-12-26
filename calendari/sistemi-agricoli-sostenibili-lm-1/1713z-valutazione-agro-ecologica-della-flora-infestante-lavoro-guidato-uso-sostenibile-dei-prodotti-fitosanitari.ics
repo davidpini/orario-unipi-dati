@@ -1,0 +1,273 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valutazione agro-ecologica della flora infestante (lavoro guid
+ ato) - uso sostenibile dei prodotti fitosanitari
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2138bb9584a2014fb61766-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138f4d17f8a00ad9705b9-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T131500Z
+DTEND:20270304T144500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138cf6810c30014eac64e-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213912d5c31400c375be12-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T131500Z
+DTEND:20270311T144500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138cf6810c30014eac650-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213912d5c31400c375be14-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T131500Z
+DTEND:20270318T144500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d06810c30014eac652-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213912d5c31400c375be16-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T131500Z
+DTEND:20270325T144500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d06810c30014eac654-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213912d5c31400c375be18-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T121500Z
+DTEND:20270401T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d06810c30014eac656-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213913d5c31400c375be1a-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T121500Z
+DTEND:20270408T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d06810c30014eac658-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213913d5c31400c375be1c-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T121500Z
+DTEND:20270415T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d06810c30014eac65a-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213913d5c31400c375be1e-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T121500Z
+DTEND:20270422T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d16810c30014eac65c-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213913d5c31400c375be20-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T121500Z
+DTEND:20270429T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2138d16810c30014eac65e-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213913d5c31400c375be22-1713z-valutazione-agro-ecologica-della-flora-i
+ nfestante-lavoro-guidato-uso-sostenibile-dei-prodotti-fitosanitari@orario-
+ unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T121500Z
+DTEND:20270506T134500Z
+SUMMARY:Valutazione agro-ecologica della flora infestante (lavoro guidato) 
+ - uso sostenibile dei prodotti fitosanitari (Lezione fuori sede)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Daniele Antichi\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

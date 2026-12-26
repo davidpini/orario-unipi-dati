@@ -1,0 +1,287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Artificial intelligence for digital health
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e93fd13cfec007dc6af22-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e942113cfec007dc6af30-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e944bfe9fb7007eeb504a-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T150000Z
+DTEND:20270218T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8208287fec0014b67711-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c4f53a1600aba2334b-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T150000Z
+DTEND:20270225T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8208287fec0014b67713-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c4f53a1600aba2334d-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8208287fec0014b67715-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c4f53a1600aba2334f-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8208287fec0014b67717-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c4f53a1600aba23351-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8208287fec0014b67719-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba23354-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T170000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8209287fec0014b6771b-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba23356-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8209287fec0014b6771d-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba23358-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8209287fec0014b6771f-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba2335a-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8209287fec0014b67721-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba2335c-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a8209287fec0014b67723-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba2335e-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a820a287fec0014b67725-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac3c5f53a1600aba23360-0005a-artificial-intelligence-for-digital-heal
+ th@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T160000Z
+SUMMARY:Artificial intelligence for digital health
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Davide Bacciu\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

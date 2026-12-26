@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Legislazione biotecnologica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b213a9a20f71d00c30fdefb-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f7223129400b5e1bf4f-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2251e1b4062f01310ea88b-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213ab09584a2014fb6184c-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf52-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22520bd17f8a00ad9720f7-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213ab09584a2014fb6184e-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf54-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22520cd17f8a00ad9720f9-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf56-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T110000Z
+DTEND:20270323T123000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf58-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T100000Z
+DTEND:20270330T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf5a-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8723129400b5e1bf5c-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8823129400b5e1bf5e-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8823129400b5e1bf60-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8823129400b5e1bf62-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b224f8823129400b5e1bf64-220nn-legislazione-biotecnologica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T100000Z
+DTEND:20270511T113000Z
+SUMMARY:Legislazione biotecnologica
+LOCATION:Agr 3
+DESCRIPTION:Docenti: Alessandra Di Lauro\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

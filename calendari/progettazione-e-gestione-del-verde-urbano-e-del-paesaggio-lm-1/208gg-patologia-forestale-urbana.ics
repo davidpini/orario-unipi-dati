@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia forestale urbana
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b212d769584a2014fb61175-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e909584a2014fb611b6-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2132276810c30014eac312-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d8f20f71d00c30fd8a5-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea76810c30014eac05e-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a52e-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d8f20f71d00c30fd8a7-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea86810c30014eac060-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a530-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d8f20f71d00c30fd8a9-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T110000Z
+DTEND:20270322T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea86810c30014eac062-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T091500Z
+DTEND:20270323T104500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a532-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T110000Z
+DTEND:20270324T123000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea86810c30014eac064-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T081500Z
+DTEND:20270330T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a534-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T100000Z
+DTEND:20270331T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d8f20f71d00c30fd8ab-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea86810c30014eac066-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a536-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d9020f71d00c30fd8ad-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea86810c30014eac068-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a538-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T100000Z
+DTEND:20270414T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d9020f71d00c30fd8af-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea96810c30014eac06a-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a53a-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T100000Z
+DTEND:20270421T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d9120f71d00c30fd8b1-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea96810c30014eac06c-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323c23129400b5e1a53c-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T100000Z
+DTEND:20270428T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d9120f71d00c30fd8b3-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea96810c30014eac06e-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21323d23129400b5e1a53e-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212d9120f71d00c30fd8b5-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Patologia forestale urbana
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\, Claudia Pisuttu\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212ea96810c30014eac070-208gg-patologia-forestale-urbana@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Patologia forestale urbana (Laboratorio)
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Lorenzo Cotrozzi\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

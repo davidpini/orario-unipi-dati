@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calcolo numerico (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afec693b9218401f0067955-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T100000Z
+DTEND:20270201T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16a2b06e9c0141b35c95-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T080000Z
+DTEND:20270204T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106282466d01b4eb9656-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T100000Z
+DTEND:20270208T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b2a1cab10212c3cb73-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T080000Z
+DTEND:20270211T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106282466d01b4eb9658-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T100000Z
+DTEND:20270215T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b2a1cab10212c3cb75-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T080000Z
+DTEND:20270218T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106282466d01b4eb965a-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T100000Z
+DTEND:20270222T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b3a1cab10212c3cb77-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T080000Z
+DTEND:20270225T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106282466d01b4eb965c-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T100000Z
+DTEND:20270301T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b3a1cab10212c3cb79-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T080000Z
+DTEND:20270304T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106382466d01b4eb965e-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T100000Z
+DTEND:20270308T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b3a1cab10212c3cb7b-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T080000Z
+DTEND:20270311T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106382466d01b4eb9660-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T100000Z
+DTEND:20270315T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b3a1cab10212c3cb7d-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T080000Z
+DTEND:20270318T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106382466d01b4eb9662-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T100000Z
+DTEND:20270322T120000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b3a1cab10212c3cb7f-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T080000Z
+DTEND:20270325T100000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b4a1cab10212c3cb81-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T070000Z
+DTEND:20270401T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106382466d01b4eb9664-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b4a1cab10212c3cb83-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T070000Z
+DTEND:20270408T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106382466d01b4eb9666-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T090000Z
+DTEND:20270412T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b4a1cab10212c3cb85-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T070000Z
+DTEND:20270415T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106482466d01b4eb9668-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T090000Z
+DTEND:20270419T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b4a1cab10212c3cb87-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T070000Z
+DTEND:20270422T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106482466d01b4eb966a-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T090000Z
+DTEND:20270426T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b5a1cab10212c3cb89-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T070000Z
+DTEND:20270429T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff106482466d01b4eb966c-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T090000Z
+DTEND:20270503T110000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6aff16b5a1cab10212c3cb8b-027aa-calcolo-numerico-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T070000Z
+DTEND:20270506T090000Z
+SUMMARY:Calcolo numerico
+LOCATION:Fib D2
+DESCRIPTION:Docenti: Federico Giovanni Poloni\n\nOrario non ufficiale\, agg
+ iornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

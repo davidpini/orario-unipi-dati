@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto internazionale umanitario
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b11210a6a38870014b4267c-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11325e7ab0300019973f31-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb0d8739e1f00a12b068d-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d8eca33e0019b97ee9-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258098d79700931fed92-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a3eca33e0019b982d9-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d8eca33e0019b97eeb-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258098d79700931fed94-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a4eca33e0019b982db-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d8eca33e0019b97eed-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258098d79700931fed96-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a4eca33e0019b982dd-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d9eca33e0019b97eef-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258198d79700931fed98-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a4eca33e0019b982df-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d9eca33e0019b97ef2-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258198d79700931fed9a-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T110000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a5eca33e0019b982e1-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a5eca33e0019b982e3-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d9eca33e0019b97ef4-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258398d79700931fed9e-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a5eca33e0019b982e5-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d9eca33e0019b97ef6-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258398d79700931feda0-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a5eca33e0019b982e7-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23d9eca33e0019b97ef8-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258398d79700931feda2-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a6eca33e0019b982e9-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23daeca33e0019b97efa-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258398d79700931feda4-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a6eca33e0019b982eb-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23daeca33e0019b97efc-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258398d79700931feda6-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a26a6eca33e0019b982ed-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23daeca33e0019b97efe-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a258498d79700931feda8-453nn-diritto-internazionale-umanitario@orario
+ -unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T100000Z
+SUMMARY:Diritto internazionale umanitario
+LOCATION:Pia M1
+DESCRIPTION:Docenti: Leonardo Pasquali\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

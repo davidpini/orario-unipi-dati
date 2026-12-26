@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parallel and distributed systems: paradigms and models
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0408f7b06e9c0141b38792-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b040910a1cab10212c3f89b-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T150000Z
+DTEND:20270217T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04092b84187a026e6addcc-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T150000Z
+DTEND:20270218T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80b923129400b5e11a15-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab144413cea004d53dd54-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T150000Z
+DTEND:20270224T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2bf739e1f00a12afca9-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T150000Z
+DTEND:20270225T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80b923129400b5e11a17-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab144413cea004d53dd56-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcab-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T150000Z
+DTEND:20270304T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80ba23129400b5e11a19-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab144413cea004d53dd58-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T150000Z
+DTEND:20270310T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcad-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T150000Z
+DTEND:20270311T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80ba23129400b5e11a1b-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab145413cea004d53dd5a-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T150000Z
+DTEND:20270317T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcaf-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80ba23129400b5e11a1d-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab145413cea004d53dd5c-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T150000Z
+DTEND:20270324T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcb1-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T150000Z
+DTEND:20270325T170000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab145413cea004d53dd5e-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T140000Z
+DTEND:20270331T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcb3-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T140000Z
+DTEND:20270401T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bb23129400b5e11a21-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab145413cea004d53dd60-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T140000Z
+DTEND:20270407T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c0739e1f00a12afcb5-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T140000Z
+DTEND:20270408T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bb23129400b5e11a23-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab145413cea004d53dd62-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T140000Z
+DTEND:20270414T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c1739e1f00a12afcb7-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T140000Z
+DTEND:20270415T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bb23129400b5e11a25-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab146413cea004d53dd64-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T140000Z
+DTEND:20270421T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c1739e1f00a12afcb9-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T140000Z
+DTEND:20270422T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bb23129400b5e11a27-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab146413cea004d53dd66-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T140000Z
+DTEND:20270428T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c1739e1f00a12afcbb-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T140000Z
+DTEND:20270429T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bb23129400b5e11a29-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab146413cea004d53dd68-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T140000Z
+DTEND:20270505T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ac2c1739e1f00a12afcbd-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T140000Z
+DTEND:20270506T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a80bc23129400b5e11a2b-305aa-parallel-and-distributed-systems-paradig
+ ms-and-models@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T160000Z
+SUMMARY:Parallel and distributed systems: paradigms and models
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Massimo Torquati\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

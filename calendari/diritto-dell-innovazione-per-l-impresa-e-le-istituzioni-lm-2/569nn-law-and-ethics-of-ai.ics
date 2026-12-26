@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Law and ethics of AI
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1140487ab0300019974274-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2153a49584a2014fb61fed-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T144500Z
+DTEND:20270219T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253298d79700931fec2e-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ee0a6da60089a7897a-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T144500Z
+DTEND:20270226T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253298d79700931fec30-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ee0a6da60089a7897c-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T144500Z
+DTEND:20270305T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253298d79700931fec32-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ee0a6da60089a7897e-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T144500Z
+DTEND:20270312T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253298d79700931fec34-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ee0a6da60089a78980-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T144500Z
+DTEND:20270319T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253298d79700931fec36-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a78984-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T134500Z
+DTEND:20270402T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253398d79700931fec3a-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a78986-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T134500Z
+DTEND:20270409T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253398d79700931fec3c-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a78988-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T134500Z
+DTEND:20270416T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253398d79700931fec3e-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a7898a-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T134500Z
+DTEND:20270423T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253498d79700931fec40-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a7898c-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T134500Z
+DTEND:20270430T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253498d79700931fec42-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a27ef0a6da60089a7898e-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T134500Z
+DTEND:20270507T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Domenico Laforenza\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a253498d79700931fec44-569nn-law-and-ethics-of-ai@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Law and ethics of AI
+LOCATION:Sap VI
+DESCRIPTION:Docenti: Giulia Battaglia\, Ilario Belloni\, Domenico Laforenza
+ \, Ernesto Belisario\n\nOrario non ufficiale\, aggiornato il 26 dicembre a
+ lle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stellar physics / fisica stellare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadf0d793e580177f20ab6-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc21fab06e9c0141b3032a-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb014b9218401f00671c4-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1a82466d01b4eb238b-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc22077cbec00192ebdc85-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb023ff38f7012d87036e-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1a82466d01b4eb238d-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc22077cbec00192ebdc87-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb023ff38f7012d870370-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1b82466d01b4eb2392-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc22087cbec00192ebdc89-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb023ff38f7012d870372-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1b82466d01b4eb2394-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc22087cbec00192ebdc8b-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb024ff38f7012d870376-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1b82466d01b4eb2396-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc22097cbec00192ebdc8d-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb024ff38f7012d870378-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb024ff38f7012d87037a-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1c82466d01b4eb2398-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220a7cbec00192ebdc91-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb025ff38f7012d87037c-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1c82466d01b4eb239a-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220a7cbec00192ebdc93-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb025ff38f7012d87037e-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1c82466d01b4eb239c-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220a7cbec00192ebdc95-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb025ff38f7012d870380-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1d82466d01b4eb239e-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220a7cbec00192ebdc97-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb026ff38f7012d870382-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1d82466d01b4eb23a0-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220b7cbec00192ebdc99-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb026ff38f7012d870384-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadf1d82466d01b4eb23a2-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib O
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc220b7cbec00192ebdc9b-211bb-stellar-physics-fisica-stellare@orario-u
+ nipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Stellar physics / fisica stellare
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Scilla Degl'Innocenti\n\nOrario non ufficiale\, aggior
+ nato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

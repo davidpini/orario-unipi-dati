@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chimica e biochimica applicate alle scienze motorie
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a61e837dd7e160019fa3767-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T133000Z
+DTEND:20270108T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e837dd7e160019fa3769-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T133000Z
+DTEND:20270112T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e837dd7e160019fa376b-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T133000Z
+DTEND:20270115T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e838dd7e160019fa376d-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T133000Z
+DTEND:20270119T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a632ec37e6b9600bbc602c0-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T133000Z
+DTEND:20270121T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e838dd7e160019fa376f-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T133000Z
+DTEND:20270122T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e838dd7e160019fa3773-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T133000Z
+DTEND:20270125T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a61e838dd7e160019fa3771-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a632ecb7bf6a400143cf743-245ee-chimica-e-biochimica-applicate-alle-scie
+ nze-motorie@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T133000Z
+DTEND:20270127T160000Z
+SUMMARY:Chimica e biochimica applicate alle scienze motorie
+LOCATION:PN 7
+DESCRIPTION:Docenti: Federica Saponaro\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto privato I (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b10280d0d2d84001987dd24-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T111500Z
+DTEND:20270215T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b112fabc4f5d30014ad61a1-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T111500Z
+DTEND:20270216T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb443f53a1600aba23cc6-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T111500Z
+DTEND:20270217T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21efac089b0019c52665-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T111500Z
+DTEND:20270222T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b7ac089b0019c527ad-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T111500Z
+DTEND:20270223T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cdeca33e0019b980ff-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T111500Z
+DTEND:20270224T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21efac089b0019c52667-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T111500Z
+DTEND:20270301T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b7ac089b0019c527af-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T111500Z
+DTEND:20270302T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b98101-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T111500Z
+DTEND:20270303T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c52669-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T111500Z
+DTEND:20270308T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b7ac089b0019c527b1-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T111500Z
+DTEND:20270309T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b98103-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T111500Z
+DTEND:20270310T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c5266b-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T111500Z
+DTEND:20270315T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b7ac089b0019c527b3-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T111500Z
+DTEND:20270316T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b98105-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T111500Z
+DTEND:20270317T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c5266d-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T111500Z
+DTEND:20270322T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b8ac089b0019c527b5-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T111500Z
+DTEND:20270323T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b98107-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T111500Z
+DTEND:20270324T124500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b98109-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T101500Z
+DTEND:20270331T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c5266f-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T101500Z
+DTEND:20270405T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b9ac089b0019c527b9-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T101500Z
+DTEND:20270406T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ceeca33e0019b9810b-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T101500Z
+DTEND:20270407T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c52671-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T101500Z
+DTEND:20270412T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b9ac089b0019c527bb-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T101500Z
+DTEND:20270413T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cfeca33e0019b9810d-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T101500Z
+DTEND:20270414T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f0ac089b0019c52673-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T101500Z
+DTEND:20270419T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24b9ac089b0019c527bd-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T101500Z
+DTEND:20270420T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cfeca33e0019b9810f-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T101500Z
+DTEND:20270421T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f1ac089b0019c52675-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T101500Z
+DTEND:20270426T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24baac089b0019c527bf-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T101500Z
+DTEND:20270427T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cfeca33e0019b98111-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T101500Z
+DTEND:20270428T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f1ac089b0019c52677-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T101500Z
+DTEND:20270503T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24baac089b0019c527c1-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T101500Z
+DTEND:20270504T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25cfeca33e0019b98113-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T101500Z
+DTEND:20270505T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 2
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a21f1ac089b0019c52679-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T101500Z
+DTEND:20270510T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car Magna
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a24baac089b0019c527c3-455nn-diritto-privato-i-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T101500Z
+DTEND:20270511T114500Z
+SUMMARY:Diritto privato I
+LOCATION:Car 3/4
+DESCRIPTION:Docenti: Edoardo Bacciardi\, Valentina Calderai\n\nOrario non u
+ fficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario U
+ nipi.
+END:VEVENT
+END:VCALENDAR

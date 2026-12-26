@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Antropologia dello scheletro
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1131fe2881d80019b720a7-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1136862881d80019b723f9-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7c739e1f00a12add1e-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adc287fec0014b668ee-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7c739e1f00a12add20-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adc287fec0014b668f0-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7c739e1f00a12add22-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7adc287fec0014b668f2-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7c739e1f00a12add24-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7add287fec0014b668f4-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7d739e1f00a12add26-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7add287fec0014b668f6-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7d739e1f00a12add2c-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7add287fec0014b668fc-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7d739e1f00a12add2e-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ade287fec0014b668fe-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7d739e1f00a12add30-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T063000Z
+DTEND:20270428T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ade287fec0014b66900-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a7d739e1f00a12add32-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T063000Z
+DTEND:20270505T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:SR G1
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ade287fec0014b66902-516ee-antropologia-dello-scheletro@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Antropologia dello scheletro
+LOCATION:Nob ES3
+DESCRIPTION:Docenti: Marco Milella\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

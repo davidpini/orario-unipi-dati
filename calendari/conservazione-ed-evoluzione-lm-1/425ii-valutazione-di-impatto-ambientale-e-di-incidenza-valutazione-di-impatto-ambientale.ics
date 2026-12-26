@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valutazione di impatto ambientale e di incidenza - valutazione
+  di impatto ambientale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1132e67ab0300019973f44-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113841ca72f60014cbc889-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a99739e1f00a12adef2-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb0ca72f60014cc3c23-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a99739e1f00a12adef4-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb0ca72f60014cc3c25-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a99739e1f00a12adef6-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb1ca72f60014cc3c27-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a99739e1f00a12adef8-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb1ca72f60014cc3c29-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a99739e1f00a12adefa-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9a739e1f00a12adf00-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb1ca72f60014cc3c31-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9a739e1f00a12adf02-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb1ca72f60014cc3c33-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9a739e1f00a12adf04-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb2ca72f60014cc3c35-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a9a739e1f00a12adf06-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb2ca72f60014cc3c37-425ii-valutazione-di-impatto-ambientale-e-di-i
+ ncidenza-valutazione-di-impatto-ambientale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Valutazione di impatto ambientale e di incidenza - valutazione di i
+ mpatto ambientale
+LOCATION:Nob C
+DESCRIPTION:Docenti: Iacopo Bertocci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

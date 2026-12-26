@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Botanica (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112cc50d2d84001987ed99-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113711f586280014bffe67-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e8ca72f60014cc3375-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba2ca72f60014cc3b59-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e8ca72f60014cc3377-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba2ca72f60014cc3b5b-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e8ca72f60014cc3379-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba2ca72f60014cc3b5d-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e8ca72f60014cc337b-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba2ca72f60014cc3b5f-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e8ca72f60014cc337d-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e9ca72f60014cc3383-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba3ca72f60014cc3b67-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e9ca72f60014cc3385-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba3ca72f60014cc3b69-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e9ca72f60014cc3387-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba3ca72f60014cc3b6b-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e9ca72f60014cc3389-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ba4ca72f60014cc3b6d-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79e9ca72f60014cc338b-070ee-botanica-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Botanica
+LOCATION:SR B
+DESCRIPTION:Docenti: Andrea Andreucci\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

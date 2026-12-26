@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nuclear magnetic resonance / risonanza magnetica nucleare
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afc1fdbb06e9c0141b301f2-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20064f413cea004d542e30-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T133000Z
+DTEND:20270217T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1feaff38f7012d86c136-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065b23129400b5e181c2-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T133000Z
+DTEND:20270224T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1feaff38f7012d86c138-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065b23129400b5e181c4-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T133000Z
+DTEND:20270303T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1feaff38f7012d86c13a-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065b23129400b5e181c6-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T133000Z
+DTEND:20270310T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1feaff38f7012d86c13c-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181c8-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T133000Z
+DTEND:20270317T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1feaff38f7012d86c13e-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181ca-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T133000Z
+DTEND:20270324T153000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181cc-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T123000Z
+DTEND:20270331T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1fecff38f7012d86c142-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181ce-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T123000Z
+DTEND:20270407T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1fedff38f7012d86c144-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181d0-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T123000Z
+DTEND:20270414T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1fedff38f7012d86c146-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065c23129400b5e181d2-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T123000Z
+DTEND:20270421T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1fedff38f7012d86c148-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065d23129400b5e181d4-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T123000Z
+DTEND:20270428T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1ff0ff38f7012d86c14a-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20065d23129400b5e181d6-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T123000Z
+DTEND:20270505T143000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc1ff0ff38f7012d86c14c-124bb-nuclear-magnetic-resonance-risonanza-mag
+ netica-nucleare@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Nuclear magnetic resonance / risonanza magnetica nucleare
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Marta Lancione\, Matteo Cencini\, Laura Biagi\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+END:VCALENDAR

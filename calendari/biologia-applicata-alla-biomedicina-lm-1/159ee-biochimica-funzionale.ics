@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biochimica funzionale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b112e666a38870014b42b5d-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11328eb48fa20019b009fd-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T123000Z
+DTEND:20270217T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f6ca72f60014cc33f7-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa9739e1f00a12adffc-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T123000Z
+DTEND:20270224T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f6ca72f60014cc33fb-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa9739e1f00a12adffe-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T123000Z
+DTEND:20270303T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f6ca72f60014cc33fe-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa9739e1f00a12ae000-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T123000Z
+DTEND:20270310T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f6ca72f60014cc3402-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa9739e1f00a12ae002-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T123000Z
+DTEND:20270317T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f6ca72f60014cc3405-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aa9739e1f00a12ae004-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T123000Z
+DTEND:20270324T143000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f7ca72f60014cc3410-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaa739e1f00a12ae00a-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T113000Z
+DTEND:20270414T133000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f7ca72f60014cc3413-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaa739e1f00a12ae00c-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T113000Z
+DTEND:20270421T133000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f7ca72f60014cc3417-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaa739e1f00a12ae00e-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T113000Z
+DTEND:20270428T133000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f7ca72f60014cc341b-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7aaa739e1f00a12ae010-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T113000Z
+DTEND:20270505T133000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a79f7ca72f60014cc341e-159ee-biochimica-funzionale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Biochimica funzionale
+LOCATION:Nob B
+DESCRIPTION:Docenti: Giovanni Signore\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

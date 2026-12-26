@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto penale e gestione del rischio
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1029986a38870014b41b7b-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T074500Z
+DTEND:20270215T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b113951ca72f60014cbc8cc-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T074500Z
+DTEND:20270216T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bb1cb739e1f00a12b073c-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T074500Z
+DTEND:20270217T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c2eca33e0019b97e21-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T074500Z
+DTEND:20270222T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257398d79700931fed41-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T074500Z
+DTEND:20270223T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a268feca33e0019b98237-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T074500Z
+DTEND:20270224T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e23-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T074500Z
+DTEND:20270301T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257398d79700931fed43-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T074500Z
+DTEND:20270302T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2690eca33e0019b98239-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T074500Z
+DTEND:20270303T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e25-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T074500Z
+DTEND:20270308T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257498d79700931fed45-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T074500Z
+DTEND:20270309T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2690eca33e0019b9823b-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T074500Z
+DTEND:20270310T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e27-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T074500Z
+DTEND:20270315T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257498d79700931fed47-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T074500Z
+DTEND:20270316T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2690eca33e0019b9823d-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T074500Z
+DTEND:20270317T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e29-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T074500Z
+DTEND:20270322T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257498d79700931fed49-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T074500Z
+DTEND:20270323T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2690eca33e0019b9823f-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T074500Z
+DTEND:20270324T091500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2690eca33e0019b98241-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T064500Z
+DTEND:20270331T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e2b-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T064500Z
+DTEND:20270405T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257698d79700931fed4d-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T064500Z
+DTEND:20270406T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2691eca33e0019b98243-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T064500Z
+DTEND:20270407T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c3eca33e0019b97e2d-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T064500Z
+DTEND:20270412T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257698d79700931fed4f-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T064500Z
+DTEND:20270413T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2691eca33e0019b98245-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T064500Z
+DTEND:20270414T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c4eca33e0019b97e2f-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T064500Z
+DTEND:20270419T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257798d79700931fed51-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T064500Z
+DTEND:20270420T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2691eca33e0019b98247-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T064500Z
+DTEND:20270421T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c4eca33e0019b97e31-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T064500Z
+DTEND:20270426T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257798d79700931fed53-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T064500Z
+DTEND:20270427T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2691eca33e0019b98249-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T064500Z
+DTEND:20270428T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c4eca33e0019b97e33-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T064500Z
+DTEND:20270503T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257798d79700931fed55-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T064500Z
+DTEND:20270504T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2692eca33e0019b9824b-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T064500Z
+DTEND:20270505T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23c4eca33e0019b97e35-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T064500Z
+DTEND:20270510T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a257798d79700931fed57-415nn-diritto-penale-e-gestione-del-rischio@or
+ ario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T064500Z
+DTEND:20270511T081500Z
+SUMMARY:Diritto penale e gestione del rischio
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Nicolo' Amore\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

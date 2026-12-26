@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Modellistica idrologica e nbs per l’adattamento AI cambiamen
+ ti climatici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b212e5023129400b5e1a371-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131ccd5c31400c375ba82-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134c620f71d00c30fdcc4-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e67b4062f01310e8bbc-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e76810c30014eac291-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e3d17f8a00ad97038f-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e67b4062f01310e8bbe-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e86810c30014eac293-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e3d17f8a00ad970391-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e67b4062f01310e8bc0-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T090000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e86810c30014eac295-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T104500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e3d17f8a00ad970393-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T110000Z
+DTEND:20270325T123000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e68b4062f01310e8bc2-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270330T063000Z
+DTEND:20270330T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e86810c30014eac297-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e4d17f8a00ad970395-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T100000Z
+DTEND:20270401T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e68b4062f01310e8bc4-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e86810c30014eac299-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e4d17f8a00ad970397-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T100000Z
+DTEND:20270408T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e68b4062f01310e8bc6-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e86810c30014eac29b-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e4d17f8a00ad970399-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T100000Z
+DTEND:20270415T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e68b4062f01310e8bc8-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e96810c30014eac29f-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e4d17f8a00ad97039b-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e68b4062f01310e8bca-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e96810c30014eac2a1-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e5d17f8a00ad97039d-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T100000Z
+DTEND:20270429T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e69b4062f01310e8bcc-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2131e96810c30014eac2a3-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2134e5d17f8a00ad97039f-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b212e69b4062f01310e8bce-0091g-modellistica-idrologica-e-nbs-per-l-adat
+ tamento-ai-cambiamenti-climatici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T080000Z
+SUMMARY:Modellistica idrologica e nbs per l’adattamento AI cambiamenti cl
+ imatici
+LOCATION:Agr 4-Stud
+DESCRIPTION:Docenti: Angela Puig Sirera\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

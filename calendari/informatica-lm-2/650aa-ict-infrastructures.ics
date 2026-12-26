@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ict infrastructures
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b041159a1cab10212c3fb14-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T080000Z
+DTEND:20270215T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0410bb82466d01b4ebc3ee-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T080000Z
+DTEND:20270216T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e5287fec0014b666bd-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T080000Z
+DTEND:20270222T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f77ca72f60014cc3e04-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T080000Z
+DTEND:20270223T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e5287fec0014b666bf-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T080000Z
+DTEND:20270301T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f77ca72f60014cc3e06-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T080000Z
+DTEND:20270302T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e5287fec0014b666c1-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T080000Z
+DTEND:20270308T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f77ca72f60014cc3e08-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e5287fec0014b666c3-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T080000Z
+DTEND:20270315T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f77ca72f60014cc3e0a-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T080000Z
+DTEND:20270316T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e5287fec0014b666c5-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T080000Z
+DTEND:20270322T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f77ca72f60014cc3e0c-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T080000Z
+DTEND:20270323T100000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e6287fec0014b666c7-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T070000Z
+DTEND:20270405T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f78ca72f60014cc3e10-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T070000Z
+DTEND:20270406T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e6287fec0014b666c9-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T070000Z
+DTEND:20270412T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f78ca72f60014cc3e12-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T070000Z
+DTEND:20270413T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e6287fec0014b666cb-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T070000Z
+DTEND:20270419T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f78ca72f60014cc3e14-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T070000Z
+DTEND:20270420T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e6287fec0014b666cd-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T070000Z
+DTEND:20270426T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f79ca72f60014cc3e16-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T070000Z
+DTEND:20270427T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e6287fec0014b666cf-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T070000Z
+DTEND:20270503T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f79ca72f60014cc3e18-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T070000Z
+DTEND:20270504T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a78e7287fec0014b666d1-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T070000Z
+DTEND:20270510T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib C1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7f79ca72f60014cc3e1a-650aa-ict-infrastructures@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T070000Z
+DTEND:20270511T090000Z
+SUMMARY:Ict infrastructures
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Jacopo Soldani\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

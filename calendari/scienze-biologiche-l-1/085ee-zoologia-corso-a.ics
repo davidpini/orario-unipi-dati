@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoologia (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b113018e14f760014811fd8-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a88739e1f00a12addea-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a88739e1f00a12addec-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a88739e1f00a12addee-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a88739e1f00a12addf0-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a89739e1f00a12addf2-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a89739e1f00a12addf8-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a89739e1f00a12addfa-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a89739e1f00a12addfc-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T103000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7a89739e1f00a12addfe-085ee-zoologia-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T103000Z
+SUMMARY:Zoologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Paolo Luschi\, Paolo Casale\n\nOrario non ufficiale\, 
+ aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

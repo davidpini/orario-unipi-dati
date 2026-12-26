@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Organizzazione aziendale e biomateriali e tecnologie biomedich
+ e - organizzazione aziendale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af48392637b23013c999ca6-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-organizzazione-aziendale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T100000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - o
+ rganizzazione aziendale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Antonella De Vito\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af48392637b23013c999caa-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-organizzazione-aziendale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T100000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - o
+ rganizzazione aziendale
+LOCATION:PN 6
+DESCRIPTION:Docenti: Antonella De Vito\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af48392637b23013c999cac-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-organizzazione-aziendale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T100000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - o
+ rganizzazione aziendale
+LOCATION:PN 6
+DESCRIPTION:Docenti: Antonella De Vito\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af48392637b23013c999ca8-003pi-organizzazione-aziendale-e-biomateriali-
+ e-tecnologie-biomediche-organizzazione-aziendale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T100000Z
+SUMMARY:Organizzazione aziendale e biomateriali e tecnologie biomediche - o
+ rganizzazione aziendale
+LOCATION:PN 6
+DESCRIPTION:Docenti: Antonella De Vito\n\nOrario non ufficiale\, aggiornato
+  il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

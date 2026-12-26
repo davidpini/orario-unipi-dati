@@ -1,0 +1,350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Extragalactic astrophysics and cosmology / astrofisica extraga
+ lattica e cosmologia - extragalactic astrophysics and cosmology /astrofisi
+ ca extragalattica e cosmologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae6d8637b23013c99fb21-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e886810c30014ea9e7e-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6e7b06e9c0141b2e4a8-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9b413cea004d543021-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6e8b06e9c0141b2e4aa-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9b413cea004d543023-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6e8b06e9c0141b2e4ac-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9c413cea004d543025-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6e9b06e9c0141b2e4b2-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9c413cea004d543027-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6e9b06e9c0141b2e4b4-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9c413cea004d543029-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T123000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9d413cea004d54302b-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6ebb06e9c0141b2e4b8-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9d413cea004d54302d-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6ecb06e9c0141b2e4ba-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9e413cea004d54302f-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6ecb06e9c0141b2e4bc-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9e413cea004d543031-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6ecb06e9c0141b2e4be-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9f413cea004d543033-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T083000Z
+DTEND:20270428T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6edb06e9c0141b2e4c0-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200e9f413cea004d543035-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T083000Z
+DTEND:20270505T113000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6edb06e9c0141b2e4c2-369bb-extragalactic-astrophysics-and-cosmology
+ -astrofisica-extragalattica-e-cosmologia-extragalactic-astrophysics-and-co
+ smology-astrofisica-extragalattica-e-cosmologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Extragalactic astrophysics and cosmology / astrofisica extragalatti
+ ca e cosmologia - extragalactic astrophysics and cosmology /astrofisica ex
+ tragalattica e cosmologia
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Michele Cignoni\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

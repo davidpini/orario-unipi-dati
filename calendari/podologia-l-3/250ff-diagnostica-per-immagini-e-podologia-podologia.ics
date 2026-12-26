@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diagnostica per immagini e podologia - podologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b06cfe924dddc0253b5366e-250ff-diagnostica-per-immagini-e-podologia-pod
+ ologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T133000Z
+DTEND:20270114T165000Z
+SUMMARY:Diagnostica per immagini e podologia - podologia
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Elena Oliveri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06d04124dddc0253b53676-250ff-diagnostica-per-immagini-e-podologia-pod
+ ologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T133000Z
+DTEND:20270118T165000Z
+SUMMARY:Diagnostica per immagini e podologia - podologia
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Elena Oliveri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b06d05fa1cab10212c452c5-250ff-diagnostica-per-immagini-e-podologia-pod
+ ologia@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T133000Z
+DTEND:20270126T165000Z
+SUMMARY:Diagnostica per immagini e podologia - podologia
+LOCATION:Aula 45 - Edificio 54
+DESCRIPTION:Docenti: Elena Oliveri\n\nOrario non ufficiale\, aggiornato il 
+ 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

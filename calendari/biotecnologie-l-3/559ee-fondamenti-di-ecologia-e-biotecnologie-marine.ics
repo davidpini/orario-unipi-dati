@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di ecologia e biotecnologie marine
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1134ed7ab0300019973fcb-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11385d6810c30014e9d025-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T123000Z
+DTEND:20270219T143000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af4287fec0014b669e9-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb2ca72f60014cc3c42-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T123000Z
+DTEND:20270226T143000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af4287fec0014b669eb-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb3ca72f60014cc3c44-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T123000Z
+DTEND:20270305T143000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af4287fec0014b669ed-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb3ca72f60014cc3c46-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T123000Z
+DTEND:20270312T143000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af4287fec0014b669ef-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb3ca72f60014cc3c48-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T123000Z
+DTEND:20270319T143000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af5287fec0014b669f1-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af5287fec0014b669f7-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb4ca72f60014cc3c50-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af6287fec0014b669f9-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb4ca72f60014cc3c52-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af6287fec0014b669fb-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T083000Z
+DTEND:20270429T103000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb4ca72f60014cc3c54-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7af6287fec0014b669fd-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T083000Z
+DTEND:20270506T103000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:SR E1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7bb4ca72f60014cc3c56-559ee-fondamenti-di-ecologia-e-biotecnologie-m
+ arine@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T113000Z
+DTEND:20270507T133000Z
+SUMMARY:Fondamenti di ecologia e biotecnologie marine
+LOCATION:Nob ES1
+DESCRIPTION:Docenti: Elena Balestri\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

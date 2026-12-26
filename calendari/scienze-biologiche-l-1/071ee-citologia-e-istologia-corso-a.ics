@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Citologia e istologia (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1128000d2d84001987ec40-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T163000Z
+DTEND:20270215T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ccba700000b05b48d2-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T163000Z
+DTEND:20270222T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ccba700000b05b48d4-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T163000Z
+DTEND:20270301T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cdba700000b05b48d6-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T163000Z
+DTEND:20270308T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cdba700000b05b48d8-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T163000Z
+DTEND:20270315T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cdba700000b05b48da-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T163000Z
+DTEND:20270322T183000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ceba700000b05b48de-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T153000Z
+DTEND:20270412T173000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ceba700000b05b48e0-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T153000Z
+DTEND:20270419T173000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ceba700000b05b48e2-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T153000Z
+DTEND:20270426T173000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76ceba700000b05b48e4-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T153000Z
+DTEND:20270503T173000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a76cfba700000b05b48e6-071ee-citologia-e-istologia-corso-a@orario-uni
+ pi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T153000Z
+DTEND:20270510T173000Z
+SUMMARY:Citologia e istologia
+LOCATION:SR B
+DESCRIPTION:Docenti: Elisabetta Ferraro\, Massimiliano Andreazzoli\n\nOrari
+ o non ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri O
+ rario Unipi.
+END:VEVENT
+END:VCALENDAR

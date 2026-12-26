@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratorio di progettazione di dispositivi elettromedicali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1a7b55287fec0014b66d9f-745ii-laboratorio-di-progettazione-di-disposit
+ ivi-elettromedicali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T080000Z
+DTEND:20270120T130000Z
+SUMMARY:Laboratorio di progettazione di dispositivi elettromedicali (Labora
+ torio)
+LOCATION:Ing ADII3
+DESCRIPTION:Docenti: Sebastiano Strangio\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7b61f53a1600aba216b3-745ii-laboratorio-di-progettazione-di-disposit
+ ivi-elettromedicali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T080000Z
+DTEND:20270208T130000Z
+SUMMARY:Laboratorio di progettazione di dispositivi elettromedicali (Labora
+ torio)
+LOCATION:Ing ADII3
+DESCRIPTION:Docenti: Sebastiano Strangio\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b198f3dba700000b05b3933-745ii-laboratorio-di-progettazione-di-disposit
+ ivi-elettromedicali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T130000Z
+SUMMARY:Laboratorio di progettazione di dispositivi elettromedicali (Labora
+ torio)
+LOCATION:Ing ADII3
+DESCRIPTION:Docenti: Sebastiano Strangio\n\nOrario non ufficiale\, aggiorna
+ to il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

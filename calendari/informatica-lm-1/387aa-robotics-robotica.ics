@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Robotics - robotica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04187da1cab10212c3fd84-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04186f4899b002084dc5a5-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T150000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6f1-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T080000Z
+DTEND:20270224T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8820f71d00c30f86f1-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T150000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6f3-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T080000Z
+DTEND:20270303T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8820f71d00c30f86f3-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T150000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6f5-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8820f71d00c30f86f5-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T150000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6f7-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T080000Z
+DTEND:20270317T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8820f71d00c30f86f7-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T150000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6f9-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T080000Z
+DTEND:20270324T100000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab358739e1f00a12af6fb-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T070000Z
+DTEND:20270331T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8920f71d00c30f86fb-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab359739e1f00a12af6fd-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T070000Z
+DTEND:20270407T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8920f71d00c30f86fd-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab359739e1f00a12af6ff-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T070000Z
+DTEND:20270414T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8920f71d00c30f86ff-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab359739e1f00a12af701-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T070000Z
+DTEND:20270421T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8a20f71d00c30f8701-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab359739e1f00a12af703-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T070000Z
+DTEND:20270428T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8a20f71d00c30f8703-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1ab359739e1f00a12af705-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T070000Z
+DTEND:20270505T090000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib M1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec8a20f71d00c30f8705-387aa-robotics-robotica@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T140000Z
+SUMMARY:Robotics - robotica
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Egidio Falotico\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

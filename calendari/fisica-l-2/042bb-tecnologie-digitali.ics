@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tecnologie digitali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af44181a76f2e01124f8887-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T073000Z
+DTEND:20270216T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44858f7b069010fbdde11-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T073000Z
+DTEND:20270218T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d3aa76f2e01124f8bc3-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419644054100192afa13-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T073000Z
+DTEND:20270223T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44872e592e301083ec88e-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T073000Z
+DTEND:20270225T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d48201c1c00eb2366b1-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419644054100192afa15-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T073000Z
+DTEND:20270302T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44873e592e301083ec890-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T073000Z
+DTEND:20270304T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d49201c1c00eb2366b3-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419744054100192afa17-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T073000Z
+DTEND:20270309T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44873e592e301083ec892-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T073000Z
+DTEND:20270311T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d49201c1c00eb2366b5-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419744054100192afa19-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T073000Z
+DTEND:20270316T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44873e592e301083ec894-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T073000Z
+DTEND:20270318T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4a201c1c00eb2366b7-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419844054100192afa1b-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T073000Z
+DTEND:20270323T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44874e592e301083ec896-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T073000Z
+DTEND:20270325T113000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44874e592e301083ec898-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T063000Z
+DTEND:20270401T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4b201c1c00eb2366bb-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419844054100192afa1f-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T063000Z
+DTEND:20270406T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44875e592e301083ec89a-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T063000Z
+DTEND:20270408T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4c201c1c00eb2366bd-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419944054100192afa21-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T063000Z
+DTEND:20270413T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44875e592e301083ec89c-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T063000Z
+DTEND:20270415T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4c201c1c00eb2366bf-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419944054100192afa23-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T063000Z
+DTEND:20270420T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44876e592e301083ec89e-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T063000Z
+DTEND:20270422T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4d201c1c00eb2366c1-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419944054100192afa25-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T063000Z
+DTEND:20270427T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44876e592e301083ec8a0-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270429T063000Z
+DTEND:20270429T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4d201c1c00eb2366c3-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419a44054100192afa27-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T063000Z
+DTEND:20270504T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44876e592e301083ec8a2-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270506T063000Z
+DTEND:20270506T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af44d4d201c1c00eb2366c5-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af4419a44054100192afa29-042bb-tecnologie-digitali@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T063000Z
+DTEND:20270511T103000Z
+SUMMARY:Tecnologie digitali (Laboratorio)
+LOCATION:Fis Lab TD
+DESCRIPTION:Docenti: Leonardo Vicarelli\, Alessandro Pitanti\, Matteo Morro
+ cchi\, Stefano Roddaro\, Claudio Puglia\, Federico Paolucci\n\nOrario non 
+ ufficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario 
+ Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tirocinio IV (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b216c0420f71d00c30fe891-1698z-tirocinio-iv-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T131500Z
+DTEND:20270224T163000Z
+SUMMARY:Tirocinio IV (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Caterina Seneci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216c5623129400b5e1b401-1698z-tirocinio-iv-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T131500Z
+DTEND:20270317T163000Z
+SUMMARY:Tirocinio IV (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Caterina Seneci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216c749584a2014fb6231b-1698z-tirocinio-iv-corso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T121500Z
+DTEND:20270421T153000Z
+SUMMARY:Tirocinio IV (Stage)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Caterina Seneci\n\nOrario non ufficiale\, aggiornato i
+ l 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

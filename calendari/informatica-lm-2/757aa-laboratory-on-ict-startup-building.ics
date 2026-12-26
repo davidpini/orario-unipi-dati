@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laboratory ON ict startup building
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e8bb17604250014f66ff7-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T150000Z
+DTEND:20270216T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e8b25359775001957c407-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T080000Z
+DTEND:20270219T100000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ff8f53a1600aba21897-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T150000Z
+DTEND:20270223T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec456810c30014ea6ffb-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ff9f53a1600aba21899-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T150000Z
+DTEND:20270302T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec456810c30014ea6ffd-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T080000Z
+DTEND:20270305T100000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ff9f53a1600aba2189b-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T150000Z
+DTEND:20270309T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec456810c30014ea6fff-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T080000Z
+DTEND:20270312T100000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ff9f53a1600aba2189d-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T150000Z
+DTEND:20270316T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec456810c30014ea7001-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T080000Z
+DTEND:20270319T100000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ff9f53a1600aba2189f-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T150000Z
+DTEND:20270323T170000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec476810c30014ea7010-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T070000Z
+DTEND:20270402T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218a3-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T140000Z
+DTEND:20270406T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec476810c30014ea7014-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T070000Z
+DTEND:20270409T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218a5-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T140000Z
+DTEND:20270413T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec476810c30014ea7018-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T070000Z
+DTEND:20270416T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218a7-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T140000Z
+DTEND:20270420T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec476810c30014ea701c-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T070000Z
+DTEND:20270423T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218a9-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T140000Z
+DTEND:20270427T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec486810c30014ea7020-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T070000Z
+DTEND:20270430T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218ab-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T140000Z
+DTEND:20270504T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1bec486810c30014ea7022-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T070000Z
+DTEND:20270507T090000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7ffbf53a1600aba218ad-757aa-laboratory-on-ict-startup-building@orari
+ o-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T140000Z
+DTEND:20270511T160000Z
+SUMMARY:Laboratory ON ict startup building
+LOCATION:Fib L1
+DESCRIPTION:Docenti: Daniele Mazzei\, Giuseppe Prencipe\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

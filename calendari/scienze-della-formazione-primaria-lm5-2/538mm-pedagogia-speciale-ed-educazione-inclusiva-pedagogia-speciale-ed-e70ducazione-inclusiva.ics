@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pedagogia speciale ed educazione inclusiva - pedagogia special
+ e ed e70ducazione inclusiva
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22a60d1caebb01595fa09b-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T091500Z
+DTEND:20270217T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf207-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T091500Z
+DTEND:20270224T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf209-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T091500Z
+DTEND:20270303T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf20b-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T091500Z
+DTEND:20270310T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf20d-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T091500Z
+DTEND:20270317T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf20f-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T091500Z
+DTEND:20270324T123000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62d6810c30014eaf211-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T081500Z
+DTEND:20270331T113000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62e6810c30014eaf213-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T081500Z
+DTEND:20270407T113000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62e6810c30014eaf217-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T081500Z
+DTEND:20270421T113000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62e6810c30014eaf219-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T081500Z
+DTEND:20270428T113000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22a62e6810c30014eaf21b-538mm-pedagogia-speciale-ed-educazione-inclusi
+ va-pedagogia-speciale-ed-e70ducazione-inclusiva@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T081500Z
+DTEND:20270505T113000Z
+SUMMARY:Pedagogia speciale ed educazione inclusiva - pedagogia speciale ed 
+ e70ducazione inclusiva
+LOCATION:Fib L
+DESCRIPTION:Docenti: Donatella Fantozzi\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

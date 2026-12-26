@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sistemi zootecnici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b22867ad17f8a00ad9732fc-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228f516810c30014eaed31-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2291106810c30014eaed87-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228691b4062f01310eb85b-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228f7d1caebb01595f9ace-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22912545a46e00e578562a-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T110000Z
+DTEND:20270310T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228692b4062f01310eb85d-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia I2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b228f7d1caebb01595f9ad0-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22912545a46e00e578562c-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22912645a46e00e5785632-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22912745a46e00e5785638-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T100000Z
+DTEND:20270428T113000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22912745a46e00e578563a-570gg-sistemi-zootecnici@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Sistemi zootecnici
+LOCATION:Pia G2
+DESCRIPTION:Docenti: Marcello Mele\, Andrea Serra\n\nOrario non ufficiale\,
+  aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

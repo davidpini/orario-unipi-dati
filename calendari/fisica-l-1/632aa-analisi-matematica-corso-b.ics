@@ -1,0 +1,496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Analisi matematica (Corso B)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af19976250a53001460cde1-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T073000Z
+DTEND:20270108T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1144054100192aba75-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T073000Z
+DTEND:20270111T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e4f41b184007db95dcd-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T093000Z
+DTEND:20270113T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998944054100192ab9ff-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T073000Z
+DTEND:20270115T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1e44054100192aba7c-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T073000Z
+DTEND:20270118T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f091d60330014ae9c4e-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T093000Z
+DTEND:20270120T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998944054100192aba01-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T073000Z
+DTEND:20270122T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1f44054100192aba7e-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T073000Z
+DTEND:20270125T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0a1d60330014ae9c50-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T093000Z
+DTEND:20270127T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998944054100192aba03-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T073000Z
+DTEND:20270129T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1f44054100192aba80-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T073000Z
+DTEND:20270201T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0a1d60330014ae9c52-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T093000Z
+DTEND:20270203T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998944054100192aba05-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T073000Z
+DTEND:20270205T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1f44054100192aba82-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T073000Z
+DTEND:20270208T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0a1d60330014ae9c54-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T093000Z
+DTEND:20270210T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998a44054100192aba07-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T073000Z
+DTEND:20270212T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b1f44054100192aba84-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0a1d60330014ae9c56-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998a44054100192aba09-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2044054100192aba86-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0b1d60330014ae9c58-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998a44054100192aba0b-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2044054100192aba88-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0b1d60330014ae9c5a-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998a44054100192aba0d-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2044054100192aba8a-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0b1d60330014ae9c5c-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998a44054100192aba0f-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2044054100192aba8c-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0b1d60330014ae9c5e-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998b44054100192aba11-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2044054100192aba8e-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0b1d60330014ae9c60-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0c1d60330014ae9c62-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998c44054100192aba15-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2144054100192aba90-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0c1d60330014ae9c64-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998c44054100192aba17-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2144054100192aba92-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0c1d60330014ae9c66-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998c44054100192aba19-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19b2144054100192aba94-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f0c1d60330014ae9c68-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1998d44054100192aba1b-632aa-analisi-matematica-corso-b@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Analisi matematica
+LOCATION:Fib B
+DESCRIPTION:Docenti: Emanuele Paolini\, Carlo Carminati\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

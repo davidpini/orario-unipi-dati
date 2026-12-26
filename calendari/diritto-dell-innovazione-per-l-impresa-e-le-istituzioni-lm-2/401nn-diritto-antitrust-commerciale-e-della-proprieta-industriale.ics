@@ -1,0 +1,650 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diritto antitrust\, commerciale e della proprietà industriale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b102a23512b7600142ba71c-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T130000Z
+DTEND:20270215T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1138a3f586280014bffecc-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T130000Z
+DTEND:20270216T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1138abe8445400146fd5dd-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270216T144500Z
+DTEND:20270216T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2152ef20f71d00c30fe57f-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T130000Z
+DTEND:20270219T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2152f920f71d00c30fe581-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T144500Z
+DTEND:20270219T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ddeca33e0019b97f1c-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T130000Z
+DTEND:20270222T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ae98d79700931feecc-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T130000Z
+DTEND:20270223T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b598d79700931fef02-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270223T144500Z
+DTEND:20270223T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7aeca33e0019b985cb-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T130000Z
+DTEND:20270226T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b82eca33e0019b98601-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T144500Z
+DTEND:20270226T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ddeca33e0019b97f1e-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T130000Z
+DTEND:20270301T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ae98d79700931feece-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T130000Z
+DTEND:20270302T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b598d79700931fef04-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270302T144500Z
+DTEND:20270302T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7aeca33e0019b985cd-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T130000Z
+DTEND:20270305T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b82eca33e0019b98603-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T144500Z
+DTEND:20270305T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23ddeca33e0019b97f20-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T130000Z
+DTEND:20270308T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25ae98d79700931feed0-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T130000Z
+DTEND:20270309T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b698d79700931fef06-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270309T144500Z
+DTEND:20270309T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7aeca33e0019b985cf-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T130000Z
+DTEND:20270312T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b82eca33e0019b98605-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T144500Z
+DTEND:20270312T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23deeca33e0019b97f22-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T130000Z
+DTEND:20270315T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25af98d79700931feed2-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T130000Z
+DTEND:20270316T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b698d79700931fef08-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270316T144500Z
+DTEND:20270316T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7beca33e0019b985d1-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T130000Z
+DTEND:20270319T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b82eca33e0019b98607-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T144500Z
+DTEND:20270319T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23deeca33e0019b97f24-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T130000Z
+DTEND:20270322T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25af98d79700931feed4-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T130000Z
+DTEND:20270323T143000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b698d79700931fef0a-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270323T144500Z
+DTEND:20270323T161500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7ceca33e0019b985d5-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T120000Z
+DTEND:20270402T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b84eca33e0019b9860b-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T134500Z
+DTEND:20270402T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23deeca33e0019b97f26-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T120000Z
+DTEND:20270405T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b098d79700931feed8-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T120000Z
+DTEND:20270406T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef0e-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270406T134500Z
+DTEND:20270406T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7deca33e0019b985d7-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T120000Z
+DTEND:20270409T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b84eca33e0019b9860d-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T134500Z
+DTEND:20270409T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23deeca33e0019b97f28-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T120000Z
+DTEND:20270412T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b098d79700931feeda-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T120000Z
+DTEND:20270413T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef10-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270413T134500Z
+DTEND:20270413T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7deca33e0019b985d9-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T120000Z
+DTEND:20270416T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b84eca33e0019b9860f-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T134500Z
+DTEND:20270416T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23deeca33e0019b97f2a-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T120000Z
+DTEND:20270419T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b198d79700931feedc-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T120000Z
+DTEND:20270420T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef12-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270420T134500Z
+DTEND:20270420T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7deca33e0019b985db-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T120000Z
+DTEND:20270423T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b85eca33e0019b98611-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T134500Z
+DTEND:20270423T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dfeca33e0019b97f2c-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T120000Z
+DTEND:20270426T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b198d79700931feede-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T120000Z
+DTEND:20270427T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef14-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270427T134500Z
+DTEND:20270427T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7deca33e0019b985dd-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T120000Z
+DTEND:20270430T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b85eca33e0019b98613-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T134500Z
+DTEND:20270430T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dfeca33e0019b97f2e-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T120000Z
+DTEND:20270503T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b198d79700931feee0-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T120000Z
+DTEND:20270504T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef16-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270504T134500Z
+DTEND:20270504T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b7deca33e0019b985df-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T120000Z
+DTEND:20270507T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a2b85eca33e0019b98615-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T134500Z
+DTEND:20270507T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia D1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a23dfeca33e0019b97f30-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T120000Z
+DTEND:20270510T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b198d79700931feee2-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T120000Z
+DTEND:20270511T133000Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2a25b898d79700931fef18-401nn-diritto-antitrust-commerciale-e-della-pr
+ oprieta-industriale@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270511T134500Z
+DTEND:20270511T151500Z
+SUMMARY:Diritto antitrust\, commerciale e della proprietà industriale
+LOCATION:Pia C1
+DESCRIPTION:Docenti: Alessandro Benocci\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

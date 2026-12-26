@@ -1,0 +1,384 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geometria e algebra lineare - geometria (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af197832ec3ab008747f4e4-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T093000Z
+DTEND:20270107T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e6ea7ff4f007cca17fa-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270113T073000Z
+DTEND:20270113T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197981d60330014ae9a99-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T093000Z
+DTEND:20270114T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca181d-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270120T073000Z
+DTEND:20270120T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197981d60330014ae9a9b-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T093000Z
+DTEND:20270121T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca181f-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270127T073000Z
+DTEND:20270127T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197981d60330014ae9a9d-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T093000Z
+DTEND:20270128T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca1821-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270203T073000Z
+DTEND:20270203T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197981d60330014ae9a9f-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270204T093000Z
+DTEND:20270204T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca1823-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270210T073000Z
+DTEND:20270210T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197981d60330014ae9aa1-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270211T093000Z
+DTEND:20270211T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca1825-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T073000Z
+DTEND:20270217T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197991d60330014ae9aa3-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270218T093000Z
+DTEND:20270218T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eeea7ff4f007cca1827-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T073000Z
+DTEND:20270224T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197991d60330014ae9aa5-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270225T093000Z
+DTEND:20270225T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca1829-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T073000Z
+DTEND:20270303T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197991d60330014ae9aa7-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270304T093000Z
+DTEND:20270304T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca182b-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T073000Z
+DTEND:20270310T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af197991d60330014ae9aa9-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270311T093000Z
+DTEND:20270311T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca182d-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T073000Z
+DTEND:20270317T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9aab-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270318T093000Z
+DTEND:20270318T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca182f-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T073000Z
+DTEND:20270324T093000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9aad-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270325T093000Z
+DTEND:20270325T113000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca1831-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270331T063000Z
+DTEND:20270331T083000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9aaf-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270401T083000Z
+DTEND:20270401T103000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca1833-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T063000Z
+DTEND:20270407T083000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9ab1-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270408T083000Z
+DTEND:20270408T103000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eefa7ff4f007cca1835-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T063000Z
+DTEND:20270414T083000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9ab3-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270415T083000Z
+DTEND:20270415T103000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19ef0a7ff4f007cca1837-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T063000Z
+DTEND:20270421T083000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:6af1979a1d60330014ae9ab5-718aa-geometria-e-algebra-lineare-geometria-co
+ rso-a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270422T083000Z
+DTEND:20270422T103000Z
+SUMMARY:Geometria e algebra lineare - geometria
+LOCATION:Fib B
+DESCRIPTION:Docenti: Filippo Disanto\, Giulio Bresciani\n\nOrario non uffic
+ iale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi
+ .
+END:VEVENT
+END:VCALENDAR

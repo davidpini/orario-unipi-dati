@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prescrizione dell’esercizio per la prevenzione delle patolog
+ ie e per la salute - igiene e salute globale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6a672d02b0e7470014a66b6a-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270107T073000Z
+DTEND:20270107T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d65831cd90034fa6ee9-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d65831cd90034fa6eeb-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d65831cd90034fa6eed-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d66831cd90034fa6eef-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270121T073000Z
+DTEND:20270121T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d66831cd90034fa6ef1-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270126T073000Z
+DTEND:20270126T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a672d66831cd90034fa6ef3-0025m-prescrizione-dell-esercizio-per-la-preve
+ nzione-delle-patologie-e-per-la-salute-igiene-e-salute-globale@orario-unip
+ i
+DTSTAMP:20261226T204713Z
+DTSTART:20270128T073000Z
+DTEND:20270128T105000Z
+SUMMARY:Prescrizione dell’esercizio per la prevenzione delle patologie e 
+ per la salute - igiene e salute globale
+LOCATION:Fib D1
+DESCRIPTION:Docenti: Caterina Rizzo\n\nOrario non ufficiale\, aggiornato il
+  26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agricultural ecotoxicology and environmental protection
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b213b5823129400b5e1a98e-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T131500Z
+DTEND:20270301T144500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213bedd17f8a00ad9706cd-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T150000Z
+DTEND:20270301T163000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b6d-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T131500Z
+DTEND:20270308T144500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0ad5c31400c375bf3b-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T150000Z
+DTEND:20270308T163000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cf0a58cef0600d21e9dc5-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T131500Z
+DTEND:20270310T181500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b6f-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T131500Z
+DTEND:20270315T144500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0ad5c31400c375bf3e-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T150000Z
+DTEND:20270315T163000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cf0bbcd218f0019561d63-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T131500Z
+DTEND:20270317T181500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b71-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T131500Z
+DTEND:20270322T144500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0bd5c31400c375bf40-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T150000Z
+DTEND:20270322T163000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cf0ca20f71d00c30f8ec3-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T131500Z
+DTEND:20270324T181500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b73-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T121500Z
+DTEND:20270405T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0bd5c31400c375bf42-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T140000Z
+DTEND:20270405T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cf0d75866c600e55dd97e-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270407T121500Z
+DTEND:20270407T171500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b75-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T121500Z
+DTEND:20270412T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0bd5c31400c375bf44-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T140000Z
+DTEND:20270412T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cf0e2cd218f0019561d66-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T121500Z
+DTEND:20270414T171500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr L-Chim
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b775866c600e55e2b77-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T121500Z
+DTEND:20270419T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0bd5c31400c375bf46-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270419T140000Z
+DTEND:20270419T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b785866c600e55e2b79-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T121500Z
+DTEND:20270426T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0bd5c31400c375bf48-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270426T140000Z
+DTEND:20270426T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b785866c600e55e2b7b-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T121500Z
+DTEND:20270503T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0cd5c31400c375bf4a-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270503T140000Z
+DTEND:20270503T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213b785866c600e55e2b7d-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T121500Z
+DTEND:20270510T134500Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b213c0cd5c31400c375bf4c-481gg-agricultural-ecotoxicology-and-environme
+ ntal-protection@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270510T140000Z
+DTEND:20270510T153000Z
+SUMMARY:Agricultural ecotoxicology and environmental protection (Laboratori
+ o)
+LOCATION:Agr 6
+DESCRIPTION:Docenti: Antonella Castagna\n\nOrario non ufficiale\, aggiornat
+ o il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

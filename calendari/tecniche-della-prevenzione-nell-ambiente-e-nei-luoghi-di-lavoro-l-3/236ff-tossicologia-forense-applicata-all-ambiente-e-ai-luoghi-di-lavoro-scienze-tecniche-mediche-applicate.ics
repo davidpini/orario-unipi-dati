@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tossicologia forense applicata all'ambiente e AI luoghi di lav
+ oro - scienze tecniche mediche applicate
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b04172282466d01b4ebc6b2-236ff-tossicologia-forense-applicata-all-ambie
+ nte-e-ai-luoghi-di-lavoro-scienze-tecniche-mediche-applicate@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270112T073000Z
+DTEND:20270112T100000Z
+SUMMARY:Tossicologia forense applicata all'ambiente e AI luoghi di lavoro -
+  scienze tecniche mediche applicate
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Fabio Escati\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04172282466d01b4ebc6b4-236ff-tossicologia-forense-applicata-all-ambie
+ nte-e-ai-luoghi-di-lavoro-scienze-tecniche-mediche-applicate@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270114T073000Z
+DTEND:20270114T100000Z
+SUMMARY:Tossicologia forense applicata all'ambiente e AI luoghi di lavoro -
+  scienze tecniche mediche applicate
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Fabio Escati\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b04172282466d01b4ebc6b6-236ff-tossicologia-forense-applicata-all-ambie
+ nte-e-ai-luoghi-di-lavoro-scienze-tecniche-mediche-applicate@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270119T073000Z
+DTEND:20270119T100000Z
+SUMMARY:Tossicologia forense applicata all'ambiente e AI luoghi di lavoro -
+  scienze tecniche mediche applicate
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Fabio Escati\n\nOrario non ufficiale\, aggiornato il 2
+ 6 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

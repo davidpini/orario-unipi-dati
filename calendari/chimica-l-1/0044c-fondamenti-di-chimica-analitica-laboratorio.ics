@@ -1,0 +1,348 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fondamenti di chimica analitica + laboratorio
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b0e81ab7604250014f66bed-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270108T103000Z
+DTEND:20270108T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82221bc8320014c67ad4-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270111T083000Z
+DTEND:20270111T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi F/022
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82027604250014f66c13-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270115T103000Z
+DTEND:20270115T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e83680a46e8007ef71ef2-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270118T083000Z
+DTEND:20270118T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82027604250014f66c15-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270122T103000Z
+DTEND:20270122T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e83690a46e8007ef71ef4-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270125T083000Z
+DTEND:20270125T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82027604250014f66c17-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270129T103000Z
+DTEND:20270129T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e83690a46e8007ef71ef6-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270201T083000Z
+DTEND:20270201T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82037604250014f66c19-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270205T103000Z
+DTEND:20270205T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e83690a46e8007ef71ef8-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270208T083000Z
+DTEND:20270208T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82037604250014f66c1b-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270212T103000Z
+DTEND:20270212T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e83690a46e8007ef71efa-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270215T083000Z
+DTEND:20270215T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82037604250014f66c1d-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270219T103000Z
+DTEND:20270219T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836a0a46e8007ef71efc-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270222T083000Z
+DTEND:20270222T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82037604250014f66c1f-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270226T103000Z
+DTEND:20270226T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836a0a46e8007ef71efe-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270301T083000Z
+DTEND:20270301T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82037604250014f66c21-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T103000Z
+DTEND:20270305T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836a0a46e8007ef71f00-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270308T083000Z
+DTEND:20270308T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82047604250014f66c23-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T103000Z
+DTEND:20270312T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836a0a46e8007ef71f02-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270315T083000Z
+DTEND:20270315T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82047604250014f66c25-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T103000Z
+DTEND:20270319T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836a0a46e8007ef71f04-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270322T083000Z
+DTEND:20270322T103000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82047604250014f66c27-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T103000Z
+DTEND:20270326T123000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82047604250014f66c29-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T093000Z
+DTEND:20270402T113000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836b0a46e8007ef71f06-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270405T073000Z
+DTEND:20270405T093000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82047604250014f66c2d-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T093000Z
+DTEND:20270409T113000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e836b0a46e8007ef71f08-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270412T073000Z
+DTEND:20270412T093000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e82057604250014f66c2f-0044c-fondamenti-di-chimica-analitica-laborato
+ rio@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T093000Z
+DTEND:20270416T113000Z
+SUMMARY:Fondamenti di chimica analitica + laboratorio (Laboratorio)
+LOCATION:Chi Magna/034
+DESCRIPTION:Docenti: Federico Maria Vivaldi\, Tarita Biver\n\nOrario non uf
+ ficiale\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Un
+ ipi.
+END:VEVENT
+END:VCALENDAR

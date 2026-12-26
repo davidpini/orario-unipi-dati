@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diagnostica entomologica e fitopatologica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1fe91b8cef0600d21eb608-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T091500Z
+DTEND:20270305T104500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9cd6810c30014ea93a5-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270305T110000Z
+DTEND:20270305T123000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9875866c600e55dff1a-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T091500Z
+DTEND:20270312T104500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fb8cef0600d21eb61f-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270312T110000Z
+DTEND:20270312T123000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9875866c600e55dff1c-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fc8cef0600d21eb621-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270319T110000Z
+DTEND:20270319T123000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9875866c600e55dff1e-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T091500Z
+DTEND:20270326T104500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fc8cef0600d21eb623-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270326T110000Z
+DTEND:20270326T123000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff20-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T081500Z
+DTEND:20270402T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fc8cef0600d21eb625-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270402T100000Z
+DTEND:20270402T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff22-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T081500Z
+DTEND:20270409T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fd8cef0600d21eb627-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270409T100000Z
+DTEND:20270409T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff24-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T081500Z
+DTEND:20270416T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fd8cef0600d21eb629-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270416T100000Z
+DTEND:20270416T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff26-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T081500Z
+DTEND:20270423T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fd8cef0600d21eb62b-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff28-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T081500Z
+DTEND:20270430T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fd8cef0600d21eb62d-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270430T100000Z
+DTEND:20270430T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9885866c600e55dff2a-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fe9fd8cef0600d21eb62f-431gg-diagnostica-entomologica-e-fitopatologic
+ a@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270507T100000Z
+DTEND:20270507T113000Z
+SUMMARY:Diagnostica entomologica e fitopatologica
+LOCATION:Agr L-Inf
+DESCRIPTION:Docenti: Andrea Lucchi\, Claudia Pisuttu\n\nOrario non ufficial
+ e\, aggiornato il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

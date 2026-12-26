@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cancer biochemistry
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 26 dicembre alle 21:47. P
+ er i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b1131f1e8445400146fd272-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270217T163000Z
+DTEND:20270217T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae21a-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270224T163000Z
+DTEND:20270224T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae21c-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270303T163000Z
+DTEND:20270303T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae21e-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270310T163000Z
+DTEND:20270310T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae220-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270317T163000Z
+DTEND:20270317T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae222-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270324T163000Z
+DTEND:20270324T183000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae228-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270414T153000Z
+DTEND:20270414T173000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae22a-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270421T153000Z
+DTEND:20270421T173000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acb739e1f00a12ae22c-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270428T153000Z
+DTEND:20270428T173000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1a7acc739e1f00a12ae22e-0005e-cancer-biochemistry@orario-unipi
+DTSTAMP:20261226T204713Z
+DTSTART:20270505T153000Z
+DTEND:20270505T173000Z
+SUMMARY:Cancer biochemistry
+LOCATION:SR E1
+DESCRIPTION:Docenti: Roberta Moschini\n\nOrario non ufficiale\, aggiornato 
+ il 26 dicembre alle 21:47. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR
