@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malattie parodontali e salute sistemica - medicina interna
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3263580a6da60089a7c241-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T142000Z
+DTEND:20270303T165000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32637c8ebf2200881cfa27-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T100000Z
+DTEND:20270304T123000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32635318770200c32455c4-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T142000Z
+DTEND:20270310T165000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32637618770200c32455ca-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T100000Z
+DTEND:20270311T123000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3263018ebf2200881cfa24-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T142000Z
+DTEND:20270317T165000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32635eac089b0019c5683f-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T100000Z
+DTEND:20270318T123000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32636b18770200c32455c8-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T142000Z
+DTEND:20270324T165000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32636618770200c32455c6-396ff-malattie-parodontali-e-salute-sistemica-
+ medicina-interna@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270325T100000Z
+DTEND:20270325T123000Z
+SUMMARY:Malattie parodontali e salute sistemica - medicina interna
+LOCATION:SCh Od2
+DESCRIPTION:Docenti: Nicola Riccardo Pugliese\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,507 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Particle physics / fisica delle particelle - fisica delle part
+ icelle
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b20059c413cea004d542df4-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200cfc23129400b5e183e7-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7d960e46e0249e35de3-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005add17f8a00ad96daf0-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0ab4062f01310e6ffb-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e7759ec9020f58a22b-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005add17f8a00ad96daf2-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0bb4062f01310e6ffd-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e7759ec9020f58a22d-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005add17f8a00ad96daf4-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0bb4062f01310e6fff-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e7759ec9020f58a22f-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005add17f8a00ad96daf6-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0bb4062f01310e7001-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e7759ec9020f58a231-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005aed17f8a00ad96daf8-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0cb4062f01310e7003-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e9759ec9020f58a235-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005aed17f8a00ad96dafa-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0db4062f01310e7008-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e9759ec9020f58a237-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005aed17f8a00ad96dafc-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0eb4062f01310e700a-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7e9759ec9020f58a239-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005afd17f8a00ad96dafe-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0eb4062f01310e700c-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7ea759ec9020f58a23b-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005afd17f8a00ad96db00-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0eb4062f01310e700e-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T083000Z
+DTEND:20270427T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7ea759ec9020f58a23d-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005afd17f8a00ad96db02-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0fb4062f01310e7010-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T083000Z
+DTEND:20270504T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7ea759ec9020f58a23f-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005b0d17f8a00ad96db04-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0fb4062f01310e7012-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270511T083000Z
+DTEND:20270511T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb7ea759ec9020f58a241-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T083000Z
+DTEND:20270514T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2005b0d17f8a00ad96db06-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T143000Z
+DTEND:20270517T163000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib A1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b200d0fb4062f01310e7014-302bb-particle-physics-fisica-delle-particelle
+ -fisica-delle-particelle@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T083000Z
+DTEND:20270518T103000Z
+SUMMARY:Particle physics / fisica delle particelle - fisica delle particell
+ e
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Paolo Azzurri\, Stefano Bettarini\
+ n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi 
+ apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

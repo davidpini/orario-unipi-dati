@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodologia e didattica dell'attività motoria - laboratorio d
+ i metodologia e didattica dell'attività motoria (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b216eb16810c30014ead27e-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria-laboratorio-di-metodologia-e-didattica-dell-attivita-motoria-corso-a
+ @orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270428T121500Z
+DTEND:20270428T153000Z
+SUMMARY:Metodologia e didattica dell'attività motoria - laboratorio di met
+ odologia e didattica dell'attività motoria (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cristiano Forti\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216eee6810c30014ead281-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria-laboratorio-di-metodologia-e-didattica-dell-attivita-motoria-corso-a
+ @orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T121500Z
+DTEND:20270505T153000Z
+SUMMARY:Metodologia e didattica dell'attività motoria - laboratorio di met
+ odologia e didattica dell'attività motoria (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cristiano Forti\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b216ef9d17f8a00ad97183c-534mm-metodologia-e-didattica-dell-attivita-mo
+ toria-laboratorio-di-metodologia-e-didattica-dell-attivita-motoria-corso-a
+ @orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T121500Z
+DTEND:20270512T153000Z
+SUMMARY:Metodologia e didattica dell'attività motoria - laboratorio di met
+ odologia e didattica dell'attività motoria (Laboratorio)
+LOCATION:Fib I1
+DESCRIPTION:Docenti: Cristiano Forti\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

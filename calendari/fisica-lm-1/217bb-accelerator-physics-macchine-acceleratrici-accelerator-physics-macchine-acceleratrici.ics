@@ -1,0 +1,469 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accelerator physics / macchine acceleratrici - accelerator phy
+ sics/macchine acceleratrici
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadfd701804c016184efb4-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e508de12d700f068b662-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb216c5781001da2cc8ed-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe43831680137c19dc7-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52023129400b5e18763-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22360e46e0249e35c4d-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe53831680137c19dc9-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52023129400b5e18765-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22360e46e0249e35c4f-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe53831680137c19dcb-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52123129400b5e18767-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22360e46e0249e35c51-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe53831680137c19dcd-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52123129400b5e18769-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22360e46e0249e35c53-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe53831680137c19dcf-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52223129400b5e1876b-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e1876d-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22460e46e0249e35c57-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe73831680137c19dd3-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e1876f-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22460e46e0249e35c59-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe73831680137c19dd5-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e18771-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22460e46e0249e35c5b-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe73831680137c19dd7-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e18773-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22460e46e0249e35c5d-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe73831680137c19dd9-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e18775-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22560e46e0249e35c5f-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe83831680137c19ddb-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e18777-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22560e46e0249e35c61-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe83831680137c19ddd-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20e52323129400b5e18779-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270513T063000Z
+DTEND:20270513T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb22560e46e0249e35c63-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T063000Z
+DTEND:20270514T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadfe83831680137c19ddf-217bb-accelerator-physics-macchine-acceleratri
+ ci-accelerator-physics-macchine-acceleratrici@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T063000Z
+DTEND:20270518T083000Z
+SUMMARY:Accelerator physics / macchine acceleratrici - accelerator physics/
+ macchine acceleratrici
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Angela Papa\n\nOrario non ufficiale\, aggiornato il 2 
+ gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

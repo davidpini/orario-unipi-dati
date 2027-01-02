@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zootecnia speciale e zoocolture - zoocolture
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3397b884feef0019b572c7-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T073000Z
+DTEND:20270215T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bc3398d7970093203829-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T073000Z
+DTEND:20270222T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bc4798d797009320382b-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T073000Z
+DTEND:20270224T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a33598d7970093203a25-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a3af173b430014c7018c-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b7c20a6da60089a7cb90-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T073000Z
+DTEND:20270310T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b7d298d7970093203a8b-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b7ebac089b0019c574a4-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b7f88ebf2200881d054f-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34c11affcfb0001959136b-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T073000Z
+DTEND:20270319T150000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture (Lezione fuori sede)
+LOCATION:Vet Lab APFS 1
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d1b2173b430014c702d6-126gg-zootecnia-speciale-e-zoocolture-zoocoltu
+ re@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Zootecnia speciale e zoocolture - zoocolture
+LOCATION:Vet B
+DESCRIPTION:Docenti: Simone Mancini\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia patologica e autopsie - diagnostica cadaverica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b33989984feef0019b572d3-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T073000Z
+DTEND:20270216T090000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3398be98d79700932036bc-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T091500Z
+DTEND:20270218T104500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bd128ebf2200881d030f-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T073000Z
+DTEND:20270223T090000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341c32ac089b0019c573c2-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T133000Z
+DTEND:20270224T150000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341c7018770200c3245dbd-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T151500Z
+DTEND:20270224T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341e1518770200c3245dc1-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T091500Z
+DTEND:20270225T104500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341d3cac089b0019c573cd-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T133000Z
+DTEND:20270225T150000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a3758ebf2200881d04f6-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a6518ebf2200881d0501-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T151500Z
+DTEND:20270303T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a6c20a6da60089a7cb14-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a7870a6da60089a7cb18-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T151500Z
+DTEND:20270304T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b6488ebf2200881d0540-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b86b0a6da60089a7cb99-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T133000Z
+DTEND:20270310T150000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b89884feef0019b5777e-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T151500Z
+DTEND:20270310T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bb2598d7970093203aa5-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T133000Z
+DTEND:20270311T150000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bda918770200c3245f0c-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica
+LOCATION:Vet B
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bede8ebf2200881d05ab-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T133000Z
+DTEND:20270317T150000Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bf1f84feef0019b57799-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T151500Z
+DTEND:20270317T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Ranieri Verin\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34c06784feef0019b577ac-103gg-anatomia-patologica-e-autopsie-diagnosti
+ ca-cadaverica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T151500Z
+DTEND:20270318T164500Z
+SUMMARY:Anatomia patologica e autopsie - diagnostica cadaverica (Laboratori
+ o)
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

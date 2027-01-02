@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e fisiopatologia - fisiopatologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2f86e2173b430014c6e74f-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T091500Z
+DTEND:20270216T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2f8717173b430014c6e751-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T073000Z
+DTEND:20270217T090000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa8c78ebf2200881cee4f-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T091500Z
+DTEND:20270223T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa8f18ebf2200881cee51-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T073000Z
+DTEND:20270224T090000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fb49ffcfb00019590324-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fb6484feef0019b56321-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T073000Z
+DTEND:20270303T090000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313cdd84feef0019b56378-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T133000Z
+DTEND:20270303T150000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313ca5ffcfb00019590373-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T133000Z
+DTEND:20270304T150000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3147b3ffcfb0001959039d-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T133000Z
+DTEND:20270308T150000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3147c384feef0019b563aa-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b314983ffcfb000195903a7-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T133000Z
+DTEND:20270310T150000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31499b173b430014c6ed94-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T133000Z
+DTEND:20270311T150000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d9018770200c324567c-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327da78ebf2200881cfb78-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T073000Z
+DTEND:20270317T090000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327ebcffcfb00019590b16-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T110000Z
+DTEND:20270318T123000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327f150a6da60089a7c2e8-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T091500Z
+DTEND:20270319T104500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327fb20a6da60089a7c2f2-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T123000Z
+DTEND:20270405T140000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327fc1ac089b0019c5695f-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T081500Z
+DTEND:20270406T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33523784feef0019b56d18-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T081500Z
+DTEND:20270413T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33525798d7970093203214-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T063000Z
+DTEND:20270414T080000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b335302ac089b0019c56b5a-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T081500Z
+DTEND:20270420T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b335ae1173b430014c6f950-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T123000Z
+DTEND:20270426T140000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337534ffcfb00019590ddb-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T063000Z
+DTEND:20270503T080000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3375cd98d797009320347c-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T100000Z
+DTEND:20270504T113000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3375fb98d797009320347e-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T081500Z
+DTEND:20270505T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3376340a6da60089a7c609-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270506T081500Z
+DTEND:20270506T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33765598d7970093203482-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270506T123000Z
+DTEND:20270506T140000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Laboratorio)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337982ffcfb00019590e04-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T081500Z
+DTEND:20270512T113000Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Esercitazione
+ )
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3379a6ffcfb00019590e07-121gg-patologia-generale-e-fisiopatologia-fisi
+ opatologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270513T063000Z
+DTEND:20270513T094500Z
+SUMMARY:Patologia generale e fisiopatologia - fisiopatologia (Esercitazione
+ )
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Parisi\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metodi montecarlo nella fisica sperimentale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afacb98b06e9c0141b2dc29-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc34f207e44401e56e29b3-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba54e4dd70157f1dd72-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350082466d01b4eb462f-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba54e4dd70157f1dd74-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350182466d01b4eb4631-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba64e4dd70157f1dd76-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350182466d01b4eb4633-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba64e4dd70157f1dd78-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350182466d01b4eb4635-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba64e4dd70157f1dd7a-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350282466d01b4eb4637-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350282466d01b4eb4639-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba64e4dd70157f1dd7c-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350382466d01b4eb463b-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba74e4dd70157f1dd7e-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350382466d01b4eb463d-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba74e4dd70157f1dd80-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350482466d01b4eb463f-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba74e4dd70157f1dd82-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350482466d01b4eb4641-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba84e4dd70157f1dd84-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350482466d01b4eb4643-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba84e4dd70157f1dd86-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc350482466d01b4eb4645-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T143000Z
+DTEND:20270512T163000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacba84e4dd70157f1dd88-185bb-metodi-montecarlo-nella-fisica-speriment
+ ale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T063000Z
+DTEND:20270517T083000Z
+SUMMARY:Metodi montecarlo nella fisica sperimentale
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Matteo Rama\, Stefano Di Falco\, Elena Graverini\, Luc
+ a Baldini\n\nOrario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Pe
+ r i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,506 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Detection techniques: from lab to space
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afac59b7cbec00192ebb65b-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T073000Z
+DTEND:20270215T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6493831680137c19fb6-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T073000Z
+DTEND:20270216T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb4f4c5781001da2cc9b5-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5acff38f7012d869890-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T073000Z
+DTEND:20270222T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65d7cbec00192ebc191-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T073000Z
+DTEND:20270223T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb500b9218401f0067397-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5acff38f7012d869892-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T073000Z
+DTEND:20270301T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65d7cbec00192ebc193-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T073000Z
+DTEND:20270302T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb500b9218401f0067399-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5acff38f7012d869894-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T073000Z
+DTEND:20270308T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65d7cbec00192ebc195-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T073000Z
+DTEND:20270309T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb500b9218401f006739b-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5adff38f7012d869896-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T073000Z
+DTEND:20270315T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65d7cbec00192ebc197-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T073000Z
+DTEND:20270316T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb500b9218401f006739d-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5adff38f7012d869898-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T073000Z
+DTEND:20270322T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65d7cbec00192ebc199-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T073000Z
+DTEND:20270323T093000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb502b9218401f00673a1-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5adff38f7012d86989a-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T063000Z
+DTEND:20270405T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65e7cbec00192ebc19d-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T063000Z
+DTEND:20270406T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb502b9218401f00673a3-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5adff38f7012d86989c-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T063000Z
+DTEND:20270412T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65f7cbec00192ebc19f-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T063000Z
+DTEND:20270413T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb502b9218401f00673a5-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5aeff38f7012d86989e-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T063000Z
+DTEND:20270419T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65f7cbec00192ebc1a1-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T063000Z
+DTEND:20270420T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb502b9218401f00673a8-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5aeff38f7012d8698a0-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T063000Z
+DTEND:20270426T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65f7cbec00192ebc1a3-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T063000Z
+DTEND:20270427T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb503b9218401f00673aa-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5aeff38f7012d8698a2-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T063000Z
+DTEND:20270503T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae65f7cbec00192ebc1a5-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T063000Z
+DTEND:20270504T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb503b9218401f00673ac-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5aeff38f7012d8698a4-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T063000Z
+DTEND:20270510T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6607cbec00192ebc1a7-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270511T063000Z
+DTEND:20270511T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb503b9218401f00673ae-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T083000Z
+DTEND:20270514T103000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X2
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afac5afff38f7012d8698a6-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T063000Z
+DTEND:20270517T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae6607cbec00192ebc1a9-0009b-detection-techniques-from-lab-to-space@o
+ rario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T063000Z
+DTEND:20270518T083000Z
+SUMMARY:Detection techniques: from lab to space
+LOCATION:Fib X3
+DESCRIPTION:Docenti: Alessandro Tredicucci\, Massimiliano Razzano\, Federic
+ o Paolucci\, Silvio Donato\, Andrea Tartari\, Manuela Bischetti\n\nOrario 
+ non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orari
+ o Unipi.
+END:VEVENT
+END:VCALENDAR

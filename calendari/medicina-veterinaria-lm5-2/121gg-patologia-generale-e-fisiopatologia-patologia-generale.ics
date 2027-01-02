@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia generale e fisiopatologia - patologia generale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b30fc2c173b430014c6ecf5-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T073000Z
+DTEND:20270301T090000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313bbcffcfb0001959036e-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313bec173b430014c6ed56-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T091500Z
+DTEND:20270303T104500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313c5ad9760400adb3ddbb-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T151500Z
+DTEND:20270304T164500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3144d68ebf2200881cf230-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3147300a6da60089a7ba8b-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31495e173b430014c6ed91-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T073000Z
+DTEND:20270310T123000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327cb50a6da60089a7c2db-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T073000Z
+DTEND:20270315T090000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327cceac089b0019c5694d-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327cec8ebf2200881cfb70-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d07173b430014c6f769-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T133000Z
+DTEND:20270318T164500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327f4a98d797009320309f-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T063000Z
+DTEND:20270405T080000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327f6a98d79700932030a1-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T100000Z
+DTEND:20270406T113000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32805d8ebf2200881cfb8d-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T141500Z
+DTEND:20270406T154500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3280a698d79700932030b0-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3283db0a6da60089a7c31b-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T123000Z
+DTEND:20270407T140000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3351d7173b430014c6f937-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T063000Z
+DTEND:20270412T080000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3351f2173b430014c6f939-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T100000Z
+DTEND:20270413T113000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352b30a6da60089a7c458-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T063000Z
+DTEND:20270419T080000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352cc84feef0019b56d1c-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T100000Z
+DTEND:20270420T113000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3353ac18770200c32457db-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T081500Z
+DTEND:20270421T094500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3353fb0a6da60089a7c45f-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T123000Z
+DTEND:20270421T140000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33542a173b430014c6f945-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270422T100000Z
+DTEND:20270422T113000Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Laborator
+ io)
+LOCATION:Vet Lab_Micr_MT
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33550b84feef0019b56d26-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T081500Z
+DTEND:20270427T094500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3374480a6da60089a7c5ee-121gg-patologia-generale-e-fisiopatologia-pato
+ logia-generale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T123000Z
+DTEND:20270503T131500Z
+SUMMARY:Patologia generale e fisiopatologia - patologia generale (Esercitaz
+ ione)
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesca Millanta\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

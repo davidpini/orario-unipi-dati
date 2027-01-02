@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nutrizione e alimentazione animale e tecnica mangimistica - te
+ cnica mangimistica
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3376a098d7970093203484-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T081500Z
+DTEND:20270504T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3376bd98d7970093203486-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T123000Z
+DTEND:20270505T140000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3376df8ebf2200881cff65-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270506T100000Z
+DTEND:20270506T113000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3376fd0a6da60089a7c613-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T081500Z
+DTEND:20270507T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337729ffcfb00019590de4-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T063000Z
+DTEND:20270510T080000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33773b8ebf2200881cff6b-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270511T081500Z
+DTEND:20270511T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3377528ebf2200881cff6d-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T063000Z
+DTEND:20270512T080000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33776b84feef0019b57133-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270513T100000Z
+DTEND:20270513T113000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337c688ebf2200881cff95-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T063000Z
+DTEND:20270517T080000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337fecffcfb00019590e2f-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T100000Z
+DTEND:20270518T113000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica (Lezione fuori sede)
+LOCATION:Vet Lab APFS 1
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338019ac089b0019c56df6-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T123000Z
+DTEND:20270518T140000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica (Lezione fuori sede)
+LOCATION:Vet Lab APFS 1
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337f4098d79700932034cd-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-tecnica-mangimistica@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T141500Z
+DTEND:20270518T154500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - tecnica
+  mangimistica
+LOCATION:Vet A
+DESCRIPTION:Docenti: Iolanda Altomonte\n\nOrario non ufficiale\, aggiornato
+  il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

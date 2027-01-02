@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade: riabilitazione delle paralisi cerebrali infantili.
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b114dc57ab0300019974627-259ff-ade-riabilitazione-delle-paralisi-cerebr
+ ali-infantili@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270107T133000Z
+DTEND:20270107T165000Z
+SUMMARY:Ade: riabilitazione delle paralisi cerebrali infantili.
+LOCATION:PN 6
+DESCRIPTION:Docenti: Giuseppina Sgandurra\n\nOrario non ufficiale\, aggiorn
+ ato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b114c79f586280014c003fd-259ff-ade-riabilitazione-delle-paralisi-cerebr
+ ali-infantili@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270122T073000Z
+DTEND:20270122T105000Z
+SUMMARY:Ade: riabilitazione delle paralisi cerebrali infantili.
+LOCATION:PN 4
+DESCRIPTION:Docenti: Giuseppina Sgandurra\n\nOrario non ufficiale\, aggiorn
+ ato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisiologia e endocrinologia - endocrinologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2f8539173b430014c6e745-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T110000Z
+DTEND:20270215T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2f852dffcfb0001958ffc5-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T110000Z
+DTEND:20270217T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa816eca33e0019b9be19-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T110000Z
+DTEND:20270222T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa831ac089b0019c55b14-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T110000Z
+DTEND:20270224T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30faf3173b430014c6eced-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b313c2984feef0019b56374-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T110000Z
+DTEND:20270303T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b314770ac089b0019c56083-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31479198d79700932028b0-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T151500Z
+DTEND:20270309T164500Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d5d8ebf2200881cfb75-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T110000Z
+DTEND:20270315T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d6cffcfb00019590b0b-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T110000Z
+DTEND:20270317T123000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327f8fffcfb00019590b23-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327fda0a6da60089a7c2f4-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352108ebf2200881cfd08-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T100000Z
+DTEND:20270412T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352e8173b430014c6f93f-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T100000Z
+DTEND:20270419T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33533a84feef0019b56d1e-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T100000Z
+DTEND:20270421T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3358d88ebf2200881cfd1a-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T100000Z
+DTEND:20270426T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33590c98d7970093203226-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T123000Z
+DTEND:20270427T140000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3374040a6da60089a7c5e8-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T100000Z
+DTEND:20270503T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3374ae84feef0019b57120-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T100000Z
+DTEND:20270505T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3378938ebf2200881cff7e-110gg-fisiologia-e-endocrinologia-endocrinolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T100000Z
+DTEND:20270510T113000Z
+SUMMARY:Fisiologia e endocrinologia - endocrinologia
+LOCATION:Vet A
+DESCRIPTION:Docenti: Chiara Mariti\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

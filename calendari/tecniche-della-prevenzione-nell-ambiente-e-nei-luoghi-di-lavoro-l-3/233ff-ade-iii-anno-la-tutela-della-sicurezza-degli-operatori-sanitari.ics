@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ade III anno: la tutela della sicurezza degli operatori sanita
+ ri
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b33830a173b430014c6fbb7-233ff-ade-iii-anno-la-tutela-della-sicurezza-d
+ egli-operatori-sanitari@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270111T082000Z
+DTEND:20270111T114000Z
+SUMMARY:Ade III anno: la tutela della sicurezza degli operatori sanitari
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Federico Sgado'\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338364ac089b0019c56e1e-233ff-ade-iii-anno-la-tutela-della-sicurezza-d
+ egli-operatori-sanitari@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270125T082000Z
+DTEND:20270125T114000Z
+SUMMARY:Ade III anno: la tutela della sicurezza degli operatori sanitari
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Federico Sgado'\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33836c0a6da60089a7c6a3-233ff-ade-iii-anno-la-tutela-della-sicurezza-d
+ egli-operatori-sanitari@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270126T082000Z
+DTEND:20270126T114000Z
+SUMMARY:Ade III anno: la tutela della sicurezza degli operatori sanitari
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Federico Sgado'\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33837c173b430014c6fbba-233ff-ade-iii-anno-la-tutela-della-sicurezza-d
+ egli-operatori-sanitari@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270129T082000Z
+DTEND:20270129T114000Z
+SUMMARY:Ade III anno: la tutela della sicurezza degli operatori sanitari
+LOCATION:SanZeno
+DESCRIPTION:Docenti: Federico Sgado'\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

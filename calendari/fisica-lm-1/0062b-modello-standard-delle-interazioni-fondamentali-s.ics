@@ -1,0 +1,287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Modello standard delle interazioni fondamentali S
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afacbd801804c016184e916-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201191b4062f01310e70e5-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe47cbec00192ebb81d-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T133000Z
+DTEND:20270222T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119d20f71d00c30fb6ba-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe47cbec00192ebb81f-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119e20f71d00c30fb6bc-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe47cbec00192ebb821-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119e20f71d00c30fb6be-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe47cbec00192ebb823-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119e20f71d00c30fb6c0-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb825-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6c4-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb827-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T123000Z
+DTEND:20270405T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6c6-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb829-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T123000Z
+DTEND:20270412T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6c8-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb82b-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T123000Z
+DTEND:20270419T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6ca-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb82d-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T123000Z
+DTEND:20270426T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6cc-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb82f-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T123000Z
+DTEND:20270503T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20119f20f71d00c30fb6ce-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb831-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T123000Z
+DTEND:20270510T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2011a020f71d00c30fb6d0-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T123000Z
+DTEND:20270514T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afacbe57cbec00192ebb833-0062b-modello-standard-delle-interazioni-fonda
+ mentali-s@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T123000Z
+DTEND:20270517T143000Z
+SUMMARY:Modello standard delle interazioni fondamentali S
+LOCATION:Fib F1
+DESCRIPTION:Docenti: Alessandro Strumia\, Paolo Panci\n\nOrario non ufficia
+ le\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze cliniche interdisciplinari - gastroenterologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3263a084feef0019b56b24-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T133000Z
+DTEND:20270301T160000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3263c718770200c32455cc-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T133000Z
+DTEND:20270308T160000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3263cf0a6da60089a7c248-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T133000Z
+DTEND:20270315T151000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3263d498d7970093202ffe-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T133000Z
+DTEND:20270322T151000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3263f98ebf2200881cfa31-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T123000Z
+DTEND:20270331T150000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3264c08ebf2200881cfa35-395ff-scienze-cliniche-interdisciplinari-gastr
+ oenterologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T123000Z
+DTEND:20270405T150000Z
+SUMMARY:Scienze cliniche interdisciplinari - gastroenterologia
+LOCATION:Cis 3_2
+DESCRIPTION:Docenti: Massimo Bellini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

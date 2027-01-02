@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scienze cliniche interdisciplinari - dermatologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b326522173b430014c6f6a5-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T100000Z
+DTEND:20270302T123000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b326542ffcfb00019590a77-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T100000Z
+DTEND:20270305T123000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32655084feef0019b56b3e-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T100000Z
+DTEND:20270309T114000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32655598d7970093203003-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T100000Z
+DTEND:20270312T114000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b326598173b430014c6f6a7-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T100000Z
+DTEND:20270316T123000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32659f173b430014c6f6a9-395ff-scienze-cliniche-interdisciplinari-derma
+ tologia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T100000Z
+DTEND:20270323T123000Z
+SUMMARY:Scienze cliniche interdisciplinari - dermatologia
+LOCATION:SMed Ve
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

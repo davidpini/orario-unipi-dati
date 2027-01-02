@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malattie infettive e epidemiologia veterinaria - epidemiologia
+  veterinaria
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3397fcac089b0019c56fc2-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T091500Z
+DTEND:20270215T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33981e84feef0019b572cc-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T110000Z
+DTEND:20270216T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bc6bac089b0019c5718c-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T091500Z
+DTEND:20270222T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bc93173b430014c6ff46-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T073000Z
+DTEND:20270225T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a3518ebf2200881d04f2-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a44518770200c3245e86-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T133000Z
+DTEND:20270301T150000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a46684feef0019b57724-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b4e618770200c3245ece-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b506ffcfb0001959133a-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T110000Z
+DTEND:20270309T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b52498d7970093203a79-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T110000Z
+DTEND:20270316T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b553173b430014c701f8-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T073000Z
+DTEND:20270318T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d24bac089b0019c57598-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d26e18770200c3245f72-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-epidemiologia-veterinaria@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T063000Z
+DTEND:20270407T080000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - epidemiologia vete
+ rinaria
+LOCATION:Vet B
+DESCRIPTION:Docenti: Filippo Fratini\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

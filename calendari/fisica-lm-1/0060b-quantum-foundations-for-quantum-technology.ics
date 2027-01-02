@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantum foundations for quantum technology
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afadc9f82466d01b4eb22fb-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaebdff38f7012d8702f1-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T073000Z
+DTEND:20270218T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcadb06e9c0141b2e17c-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecc82466d01b4eb7ec0-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T073000Z
+DTEND:20270225T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcadb06e9c0141b2e17e-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecc82466d01b4eb7ec2-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T073000Z
+DTEND:20270304T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcaeb06e9c0141b2e180-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecc82466d01b4eb7ec4-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T073000Z
+DTEND:20270311T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcaeb06e9c0141b2e182-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecd82466d01b4eb7ec6-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T073000Z
+DTEND:20270318T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcaeb06e9c0141b2e184-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecd82466d01b4eb7ec8-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270325T073000Z
+DTEND:20270325T093000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecd82466d01b4eb7eca-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270401T063000Z
+DTEND:20270401T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcaeb06e9c0141b2e186-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaece82466d01b4eb7ecc-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270408T063000Z
+DTEND:20270408T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcafb06e9c0141b2e188-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaece82466d01b4eb7ece-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270415T063000Z
+DTEND:20270415T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcafb06e9c0141b2e18a-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaece82466d01b4eb7ed0-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270422T063000Z
+DTEND:20270422T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcafb06e9c0141b2e18c-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaece82466d01b4eb7ed2-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270429T063000Z
+DTEND:20270429T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcafb06e9c0141b2e18e-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecf82466d01b4eb7ed4-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270506T063000Z
+DTEND:20270506T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcb0b06e9c0141b2e190-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeaecf82466d01b4eb7ed6-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270513T063000Z
+DTEND:20270513T083000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib S1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afadcb0b06e9c0141b2e192-0060b-quantum-foundations-for-quantum-technolo
+ gy@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T083000Z
+DTEND:20270517T103000Z
+SUMMARY:Quantum foundations for quantum technology
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Costantino Budroni\, Damiano Marian\n\nOrario non uffi
+ ciale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

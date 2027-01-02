@@ -1,0 +1,430 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astroparticle physics / astroparticelle
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2011f423129400b5e18494-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T093000Z
+DTEND:20270215T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3117793e580177f22d5a-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T153000Z
+DTEND:20270217T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb357adb679023371482e-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201201d17f8a00ad96dd86-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T093000Z
+DTEND:20270222T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc312e793e580177f22d65-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T153000Z
+DTEND:20270224T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb365ff38f7012d870427-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201201d17f8a00ad96dd88-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T093000Z
+DTEND:20270301T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc312f793e580177f22d67-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb365ff38f7012d870429-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201201d17f8a00ad96dd8a-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T093000Z
+DTEND:20270308T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc312f793e580177f22d69-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T153000Z
+DTEND:20270310T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb365ff38f7012d87042b-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201201d17f8a00ad96dd8c-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T093000Z
+DTEND:20270315T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc312f793e580177f22d6b-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T153000Z
+DTEND:20270317T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb365ff38f7012d87042d-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201202d17f8a00ad96dd8e-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T093000Z
+DTEND:20270322T113000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3130793e580177f22d6d-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T153000Z
+DTEND:20270324T173000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3130793e580177f22d6f-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb369ff38f7012d870432-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201202d17f8a00ad96dd90-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T083000Z
+DTEND:20270405T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3130793e580177f22d71-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T143000Z
+DTEND:20270407T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb369ff38f7012d870434-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201202d17f8a00ad96dd92-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T083000Z
+DTEND:20270412T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3130793e580177f22d73-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T143000Z
+DTEND:20270414T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb369ff38f7012d870436-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201203d17f8a00ad96dd94-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T083000Z
+DTEND:20270419T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3131793e580177f22d75-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T143000Z
+DTEND:20270421T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb369ff38f7012d870438-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201203d17f8a00ad96dd96-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T083000Z
+DTEND:20270426T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3131793e580177f22d77-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270428T143000Z
+DTEND:20270428T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb36aff38f7012d87043a-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T063000Z
+DTEND:20270430T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201203d17f8a00ad96dd98-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T083000Z
+DTEND:20270503T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3131793e580177f22d79-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T143000Z
+DTEND:20270505T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb36aff38f7012d87043c-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T063000Z
+DTEND:20270507T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201203d17f8a00ad96dd9a-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T083000Z
+DTEND:20270510T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3131793e580177f22d7b-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T143000Z
+DTEND:20270512T163000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib B
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb36aff38f7012d87043e-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T063000Z
+DTEND:20270514T083000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib V1
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b201204d17f8a00ad96dd9c-192bb-astroparticle-physics-astroparticelle@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T083000Z
+DTEND:20270517T103000Z
+SUMMARY:Astroparticle physics / astroparticelle
+LOCATION:Fib O
+DESCRIPTION:Docenti: Giancarlo Cella\, Luca Baldini\n\nOrario non ufficiale
+ \, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

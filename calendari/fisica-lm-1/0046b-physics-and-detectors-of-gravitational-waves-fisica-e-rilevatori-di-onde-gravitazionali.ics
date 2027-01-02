@@ -1,0 +1,545 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Physics and detectors of gravitational waves / fisica e rileva
+ tori di onde gravitazionali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b20024dd17f8a00ad96d9f6-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T153000Z
+DTEND:20270215T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc37409163c801abc226bd-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T103000Z
+DTEND:20270217T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb81cff38f7012d8705fe-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T093000Z
+DTEND:20270219T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025923129400b5e180bc-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T153000Z
+DTEND:20270222T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3755793e580177f22f93-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T103000Z
+DTEND:20270224T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82a60e46e0249e35dfd-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T093000Z
+DTEND:20270226T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025923129400b5e180be-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T153000Z
+DTEND:20270301T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3755793e580177f22f9a-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T103000Z
+DTEND:20270303T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82a60e46e0249e35dff-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T093000Z
+DTEND:20270305T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025923129400b5e180c0-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T153000Z
+DTEND:20270308T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3756793e580177f22f9e-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T103000Z
+DTEND:20270310T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82a60e46e0249e35e01-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T093000Z
+DTEND:20270312T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025923129400b5e180c2-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T153000Z
+DTEND:20270315T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3756793e580177f22fa4-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T103000Z
+DTEND:20270317T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82a60e46e0249e35e03-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T093000Z
+DTEND:20270319T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025a23129400b5e180c4-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T153000Z
+DTEND:20270322T173000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3756793e580177f22faa-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T103000Z
+DTEND:20270324T123000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3757793e580177f22fb0-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T093000Z
+DTEND:20270331T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82b60e46e0249e35e07-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T083000Z
+DTEND:20270402T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025a23129400b5e180c6-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T143000Z
+DTEND:20270405T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3757793e580177f22fb6-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T093000Z
+DTEND:20270407T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82b60e46e0249e35e09-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T083000Z
+DTEND:20270409T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025a23129400b5e180c8-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T143000Z
+DTEND:20270412T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3757793e580177f22fba-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T093000Z
+DTEND:20270414T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82b60e46e0249e35e0b-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T083000Z
+DTEND:20270416T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025a23129400b5e180ca-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T143000Z
+DTEND:20270419T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3758793e580177f22fbc-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T093000Z
+DTEND:20270421T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82b60e46e0249e35e0d-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T083000Z
+DTEND:20270423T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025b23129400b5e180cc-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T143000Z
+DTEND:20270426T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3758793e580177f22fbe-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270428T093000Z
+DTEND:20270428T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82c60e46e0249e35e0f-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T083000Z
+DTEND:20270430T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025b23129400b5e180ce-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T143000Z
+DTEND:20270503T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3758793e580177f22fc0-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T093000Z
+DTEND:20270505T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82c60e46e0249e35e11-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T083000Z
+DTEND:20270507T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025b23129400b5e180d0-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T143000Z
+DTEND:20270510T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3759793e580177f22fc2-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270512T093000Z
+DTEND:20270512T113000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib R1
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb82c60e46e0249e35e13-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T083000Z
+DTEND:20270514T103000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib O
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20025b23129400b5e180d2-0046b-physics-and-detectors-of-gravitational-w
+ aves-fisica-e-rilevatori-di-onde-gravitazionali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270517T143000Z
+DTEND:20270517T163000Z
+SUMMARY:Physics and detectors of gravitational waves / fisica e rilevatori 
+ di onde gravitazionali
+LOCATION:Fib B
+DESCRIPTION:Docenti: Valerio Boschi\, Francesco Fidecaro\, Massimiliano Raz
+ zano\, Giancarlo Cella\, Alberto Gennai\, Franco Frasconi\n\nOrario non uf
+ ficiale\, aggiornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unip
+ i.
+END:VEVENT
+END:VCALENDAR

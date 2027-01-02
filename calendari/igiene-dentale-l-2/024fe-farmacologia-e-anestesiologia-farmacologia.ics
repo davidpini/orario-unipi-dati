@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farmacologia e anestesiologia - farmacologia
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b32627d98d7970093202fee-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T133000Z
+DTEND:20270302T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3262400a6da60089a7c232-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T133000Z
+DTEND:20270304T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b326283ac089b0019c56835-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T133000Z
+DTEND:20270309T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32628818770200c32455b5-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T133000Z
+DTEND:20270311T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32628e0a6da60089a7c238-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T133000Z
+DTEND:20270316T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32629318770200c32455b7-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T133000Z
+DTEND:20270318T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32629918770200c32455b9-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T133000Z
+DTEND:20270323T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b32629e173b430014c6f676-024fe-farmacologia-e-anestesiologia-farmacolog
+ ia@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270325T133000Z
+DTEND:20270325T160000Z
+SUMMARY:Farmacologia e anestesiologia - farmacologia
+LOCATION:PN 4
+DESCRIPTION:Docenti: Biancamaria Longoni\n\nOrario non ufficiale\, aggiorna
+ to il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nutrizione e alimentazione animale e tecnica mangimistica - nu
+ trizione e alimentazione animale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2f847deca33e0019b9bdd5-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T091500Z
+DTEND:20270215T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2f84b6ac089b0019c55ac4-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T091500Z
+DTEND:20270218T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa7b90a6da60089a7b732-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T091500Z
+DTEND:20270222T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa7ddeca33e0019b9be17-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T091500Z
+DTEND:20270225T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fab5ac089b0019c56006-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T091500Z
+DTEND:20270301T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fac984feef0019b5631d-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T091500Z
+DTEND:20270304T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31474b98d79700932028a9-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T091500Z
+DTEND:20270308T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31475d173b430014c6ed87-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d1b84feef0019b56bb0-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T091500Z
+DTEND:20270315T104500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327e3798d797009320309b-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T133000Z
+DTEND:20270315T164500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale (Esercitazione)
+LOCATION:Vet A
+DESCRIPTION:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per 
+ i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327e72173b430014c6f7af-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T133000Z
+DTEND:20270317T164500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale (Esercitazione)
+LOCATION:Vet A
+DESCRIPTION:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per 
+ i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327f800a6da60089a7c2ea-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T081500Z
+DTEND:20270405T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b335200ac089b0019c56b52-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270412T081500Z
+DTEND:20270412T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352dcac089b0019c56b58-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270419T081500Z
+DTEND:20270419T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3354b58ebf2200881cfd13-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270422T063000Z
+DTEND:20270422T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale (Esercitazione)
+LOCATION:Vet A
+DESCRIPTION:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per 
+ i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3358cc0a6da60089a7c46a-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T081500Z
+DTEND:20270426T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33593298d7970093203228-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T100000Z
+DTEND:20270427T113000Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3373f5ffcfb00019590dd0-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T081500Z
+DTEND:20270503T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3380d298d79700932034dc-118gg-nutrizione-e-alimentazione-animale-e-tec
+ nica-mangimistica-nutrizione-e-alimentazione-animale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T063000Z
+DTEND:20270518T094500Z
+SUMMARY:Nutrizione e alimentazione animale e tecnica mangimistica - nutrizi
+ one e alimentazione animale (Lezione fuori sede)
+LOCATION:Vet Lab APFS 1
+DESCRIPTION:Docenti: Lucia Casini\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

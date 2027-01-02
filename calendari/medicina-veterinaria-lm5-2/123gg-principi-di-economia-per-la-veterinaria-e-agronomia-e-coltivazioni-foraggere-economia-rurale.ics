@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di economia per la veterinaria e agronomia e coltivaz
+ ioni foraggere - economia rurale
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2f876d84feef0019b55fc0-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T091500Z
+DTEND:20270217T104500Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2f879deca33e0019b9bddc-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T110000Z
+DTEND:20270218T123000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa954ffcfb00019590005-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T091500Z
+DTEND:20270224T104500Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa97deca33e0019b9be23-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T110000Z
+DTEND:20270225T123000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fb91ac089b0019c56009-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T133000Z
+DTEND:20270302T150000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fbb0173b430014c6ecf2-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T110000Z
+DTEND:20270304T123000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b31486184feef0019b563b0-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T133000Z
+DTEND:20270309T150000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b314874ac089b0019c56088-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T110000Z
+DTEND:20270311T123000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327dbb84feef0019b56bb3-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T133000Z
+DTEND:20270316T150000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b328001173b430014c6f7bc-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T123000Z
+DTEND:20270406T140000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352798ebf2200881cfd0b-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T081500Z
+DTEND:20270414T094500Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b335321ac089b0019c56b5c-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T123000Z
+DTEND:20270420T140000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3358b998d7970093203222-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270426T063000Z
+DTEND:20270426T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3374650a6da60089a7c5f0-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270503T131500Z
+DTEND:20270503T150000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337921ffcfb00019590df8-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T081500Z
+DTEND:20270510T094500Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3378820a6da60089a7c626-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-economia-rurale@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270510T131500Z
+DTEND:20270510T150000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - economia rurale
+LOCATION:Vet A
+DESCRIPTION:Docenti: Francesco Riccioli\n\nOrario non ufficiale\, aggiornat
+ o il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

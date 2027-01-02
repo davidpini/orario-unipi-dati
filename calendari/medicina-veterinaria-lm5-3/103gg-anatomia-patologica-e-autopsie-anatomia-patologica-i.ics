@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anatomia patologica e autopsie - anatomia patologica I
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b33983c18770200c3245ac7-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270215T110000Z
+DTEND:20270215T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33984f98d79700932036b6-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T110000Z
+DTEND:20270217T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bcabac089b0019c57192-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T110000Z
+DTEND:20270222T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bcec18770200c3245c39-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T110000Z
+DTEND:20270225T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a35f8ebf2200881d04f4-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T110000Z
+DTEND:20270301T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a4e70a6da60089a7cb0c-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T133000Z
+DTEND:20270302T150000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I (Laboratorio
+ )
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a6f884feef0019b57729-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T133000Z
+DTEND:20270304T150000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I (Laboratorio
+ )
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b56518770200c3245ed2-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T110000Z
+DTEND:20270308T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bb8584feef0019b5778f-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T151500Z
+DTEND:20270311T164500Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I (Laboratorio
+ )
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b58e84feef0019b57769-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T110000Z
+DTEND:20270317T114500Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b5a798d7970093203a7b-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T114500Z
+DTEND:20270318T123000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34c01d84feef0019b577a5-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T133000Z
+DTEND:20270318T150000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I (Laboratorio
+ )
+LOCATION:Vet Sala_autopsie_necro
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d2dd173b430014c702de-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270405T100000Z
+DTEND:20270405T113000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d38e84feef0019b57855-103gg-anatomia-patologica-e-autopsie-anatomia-
+ patologica-i@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T100000Z
+DTEND:20270407T113000Z
+SUMMARY:Anatomia patologica e autopsie - anatomia patologica I
+LOCATION:Vet B
+DESCRIPTION:Docenti: Carlo Cantile\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

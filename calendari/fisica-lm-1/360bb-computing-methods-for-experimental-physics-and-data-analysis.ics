@@ -1,0 +1,337 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Computing methods for experimental physics and data analysis
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6afae3d63831680137c19f39-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T073000Z
+DTEND:20270216T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3d5adb6790233714847-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f2b06e9c0141b2e3b0-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T073000Z
+DTEND:20270223T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e4b9218401f0067319-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f2b06e9c0141b2e3b2-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T073000Z
+DTEND:20270302T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e5b9218401f006731b-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f3b06e9c0141b2e3b4-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T073000Z
+DTEND:20270309T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e5b9218401f006731d-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f3b06e9c0141b2e3b6-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T073000Z
+DTEND:20270316T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e5b9218401f006731f-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f4b06e9c0141b2e3b8-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T073000Z
+DTEND:20270323T103000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e7b9218401f0067323-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f5b06e9c0141b2e3bd-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T063000Z
+DTEND:20270406T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e7b9218401f0067325-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f6b06e9c0141b2e3c1-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T063000Z
+DTEND:20270413T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e8b9218401f0067327-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f6b06e9c0141b2e3c3-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T063000Z
+DTEND:20270420T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e8b9218401f0067329-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f7b06e9c0141b2e3c5-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T063000Z
+DTEND:20270427T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e9b9218401f006732b-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270430T123000Z
+DTEND:20270430T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f7b06e9c0141b2e3c7-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T063000Z
+DTEND:20270504T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e9b9218401f006732d-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270507T123000Z
+DTEND:20270507T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f7b06e9c0141b2e3c9-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270511T063000Z
+DTEND:20270511T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afeb3e9b9218401f006732f-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270514T123000Z
+DTEND:20270514T143000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib I-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afae3f8b06e9c0141b2e3cb-360bb-computing-methods-for-experimental-physi
+ cs-and-data-analysis@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270518T063000Z
+DTEND:20270518T093000Z
+SUMMARY:Computing methods for experimental physics and data analysis
+LOCATION:Fib M-Lab
+DESCRIPTION:Docenti: Lorenzo Bianchini\, Alessandra Retico\, Andrea Rizzi\,
+  Gianluca Lamanna\, Luca Baldini\, Alberto Manfreda\, Francesca Lizzi\, Fr
+ ancesco Armando Di Bello\n\nOrario non ufficiale\, aggiornato il 2 gennaio
+  alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

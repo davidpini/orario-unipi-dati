@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microbiologia e igiene - igiene generale e applicata
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2922eaffcfb0001958c526-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270301T133000Z
+DTEND:20270301T151000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b29232aac089b0019c51be3-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T133000Z
+DTEND:20270303T160000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b29232fffcfb0001958c52a-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T133000Z
+DTEND:20270305T151000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2923668ebf2200881cae87-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T151000Z
+DTEND:20270308T165000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2923840a6da60089a77cdc-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T160000Z
+DTEND:20270310T183000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b29238aac089b0019c51bf3-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T151000Z
+DTEND:20270312T165000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b292393173b430014c6a9c0-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T133000Z
+DTEND:20270315T151000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b29239e84feef0019b51b15-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T133000Z
+DTEND:20270317T151000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2923aa173b430014c6a9c3-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T133000Z
+DTEND:20270319T151000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2923bc8ebf2200881cae93-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270322T151000Z
+DTEND:20270322T165000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2923c7ffcfb0001958c54b-094ff-microbiologia-e-igiene-igiene-generale-e
+ -applicata@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T151000Z
+DTEND:20270324T165000Z
+SUMMARY:Microbiologia e igiene - igiene generale e applicata
+LOCATION:PN 4
+DESCRIPTION:Docenti: Erica De Vita\n\nOrario non ufficiale\, aggiornato il 
+ 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

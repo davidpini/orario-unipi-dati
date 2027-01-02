@@ -1,0 +1,991 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisica 1 (Corso A)
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6af199fd41b184007db95cf9-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270108T073000Z
+DTEND:20270108T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a3541b184007db95d02-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270108T073000Z
+DTEND:20270108T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199ba54af2400144d4c59-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270108T133000Z
+DTEND:20270108T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19d9da7ff4f007cca17d8-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270112T093000Z
+DTEND:20270112T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19e87a7ff4f007cca17fd-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270113T093000Z
+DTEND:20270113T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19eb1bef95b00e2b09f12-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270113T093000Z
+DTEND:20270113T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1b1d60330014ae9b63-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270115T073000Z
+DTEND:20270115T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a52250a53001460ce0e-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270115T073000Z
+DTEND:20270115T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d054af2400144d4c5d-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270115T133000Z
+DTEND:20270115T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dacbef95b00e2b09eca-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270119T093000Z
+DTEND:20270119T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2ca0993300dbac77fa-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270120T093000Z
+DTEND:20270120T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5344054100192abb50-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270120T093000Z
+DTEND:20270120T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1b1d60330014ae9b65-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270122T073000Z
+DTEND:20270122T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a53250a53001460ce10-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270122T073000Z
+DTEND:20270122T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d054af2400144d4c5f-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270122T133000Z
+DTEND:20270122T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dacbef95b00e2b09ecc-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270126T093000Z
+DTEND:20270126T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2ca0993300dbac77fc-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270127T093000Z
+DTEND:20270127T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5444054100192abb52-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270127T093000Z
+DTEND:20270127T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1b1d60330014ae9b67-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270129T073000Z
+DTEND:20270129T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a53250a53001460ce12-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270129T073000Z
+DTEND:20270129T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d054af2400144d4c61-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270129T133000Z
+DTEND:20270129T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dadbef95b00e2b09ece-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270202T093000Z
+DTEND:20270202T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2ca0993300dbac77fe-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270203T093000Z
+DTEND:20270203T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5444054100192abb57-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270203T093000Z
+DTEND:20270203T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1c1d60330014ae9b6a-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270205T073000Z
+DTEND:20270205T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a54250a53001460ce14-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270205T073000Z
+DTEND:20270205T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d154af2400144d4c63-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270205T133000Z
+DTEND:20270205T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dadbef95b00e2b09ed0-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270209T093000Z
+DTEND:20270209T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2da0993300dbac7801-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270210T093000Z
+DTEND:20270210T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5544054100192abb59-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270210T093000Z
+DTEND:20270210T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1c1d60330014ae9b6c-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270212T073000Z
+DTEND:20270212T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a54250a53001460ce16-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270212T073000Z
+DTEND:20270212T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d154af2400144d4c65-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270212T133000Z
+DTEND:20270212T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dadbef95b00e2b09ed2-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T093000Z
+DTEND:20270216T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2da0993300dbac7803-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5644054100192abb5b-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T093000Z
+DTEND:20270217T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1c1d60330014ae9b6e-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a55250a53001460ce18-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T073000Z
+DTEND:20270219T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d154af2400144d4c67-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dadbef95b00e2b09ed4-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T093000Z
+DTEND:20270223T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2da0993300dbac7805-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5644054100192abb5d-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T093000Z
+DTEND:20270224T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1c1d60330014ae9b70-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a55250a53001460ce1a-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T073000Z
+DTEND:20270226T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d154af2400144d4c69-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270226T133000Z
+DTEND:20270226T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19dadbef95b00e2b09ed6-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T093000Z
+DTEND:20270302T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2da0993300dbac7807-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5744054100192abb5f-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T093000Z
+DTEND:20270303T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1d1d60330014ae9b72-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a56250a53001460ce1c-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T073000Z
+DTEND:20270305T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d154af2400144d4c6b-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19daebef95b00e2b09ed8-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T093000Z
+DTEND:20270309T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2ea0993300dbac7809-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5844054100192abb61-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T093000Z
+DTEND:20270310T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1d1d60330014ae9b74-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a56250a53001460ce1e-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T073000Z
+DTEND:20270312T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d354af2400144d4c6d-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270312T133000Z
+DTEND:20270312T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19daebef95b00e2b09eda-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T093000Z
+DTEND:20270316T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2ea0993300dbac780b-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5844054100192abb63-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T093000Z
+DTEND:20270317T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1d1d60330014ae9b76-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a57250a53001460ce20-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T073000Z
+DTEND:20270319T093000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d354af2400144d4c6f-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19daebef95b00e2b09edc-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270323T093000Z
+DTEND:20270323T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2fa0993300dbac780d-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5944054100192abb65-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270324T093000Z
+DTEND:20270324T113000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f2fa0993300dbac780f-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5a44054100192abb67-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270331T083000Z
+DTEND:20270331T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1f1d60330014ae9b7a-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a59250a53001460ce24-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T063000Z
+DTEND:20270402T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d454af2400144d4c73-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270402T123000Z
+DTEND:20270402T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19db0bef95b00e2b09ee0-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T083000Z
+DTEND:20270406T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f30a0993300dbac7811-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5a44054100192abb69-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T083000Z
+DTEND:20270407T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a1f1d60330014ae9b7c-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a59250a53001460ce26-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T063000Z
+DTEND:20270409T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d454af2400144d4c75-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270409T123000Z
+DTEND:20270409T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19db0bef95b00e2b09ee2-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T083000Z
+DTEND:20270413T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f30a0993300dbac7813-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5b44054100192abb6b-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270414T083000Z
+DTEND:20270414T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a201d60330014ae9b7e-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a5a250a53001460ce28-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T063000Z
+DTEND:20270416T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d554af2400144d4c77-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270416T123000Z
+DTEND:20270416T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19db0bef95b00e2b09ee4-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T083000Z
+DTEND:20270420T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f30a0993300dbac7815-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19f5b44054100192abb6d-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270421T083000Z
+DTEND:20270421T103000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a201d60330014ae9b80-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af19a5a250a53001460ce2a-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T063000Z
+DTEND:20270423T083000Z
+SUMMARY:Fisica 1
+LOCATION:Fib G1
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6af199d554af2400144d4c79-028bb-fisica-1-corso-a@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270423T123000Z
+DTEND:20270423T143000Z
+SUMMARY:Fisica 1
+LOCATION:Fib B
+DESCRIPTION:Docenti: Paolo Panci\, Fabrizio Cei\, Leonardo Gualtieri\, Mich
+ ele Burrello\, Manuela Bischetti\n\nOrario non ufficiale\, aggiornato il 2
+  gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

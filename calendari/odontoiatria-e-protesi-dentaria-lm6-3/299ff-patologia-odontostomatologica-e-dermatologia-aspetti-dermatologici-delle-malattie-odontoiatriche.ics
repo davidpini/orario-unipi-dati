@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Patologia odontostomatologica e dermatologia - aspetti dermato
+ logici delle malattie odontoiatriche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b338df0ac089b0019c56f64-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T133000Z
+DTEND:20270302T160000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338e1384feef0019b57242-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T133000Z
+DTEND:20270304T160000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338e1384feef0019b57244-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T133000Z
+DTEND:20270309T160000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338e1384feef0019b57246-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T133000Z
+DTEND:20270311T160000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338e1384feef0019b5724a-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T133000Z
+DTEND:20270318T151000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b338e1384feef0019b57248-299ff-patologia-odontostomatologica-e-dermatol
+ ogia-aspetti-dermatologici-delle-malattie-odontoiatriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T151000Z
+DTEND:20270318T165000Z
+SUMMARY:Patologia odontostomatologica e dermatologia - aspetti dermatologic
+ i delle malattie odontoiatriche
+LOCATION:SCh Od1
+DESCRIPTION:Docenti: Agata Janowska\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

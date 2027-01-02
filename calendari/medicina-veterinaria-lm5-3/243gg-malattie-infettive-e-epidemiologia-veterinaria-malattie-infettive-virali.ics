@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malattie infettive e epidemiologia veterinaria - malattie infe
+ ttive virali
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b33994b84feef0019b572d9-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T073000Z
+DTEND:20270217T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33c6300a6da60089a7c981-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T091500Z
+DTEND:20270223T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341da384feef0019b57686-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T133000Z
+DTEND:20270225T150000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a3970a6da60089a7cb06-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T110000Z
+DTEND:20270302T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a587173b430014c70190-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T133000Z
+DTEND:20270302T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a3cd8ebf2200881d04f8-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270303T091500Z
+DTEND:20270303T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b5f00a6da60089a7cb84-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T133000Z
+DTEND:20270308T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b691ffcfb0001959133e-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T091500Z
+DTEND:20270309T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b6af18770200c3245eda-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T091500Z
+DTEND:20270316T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34be508ebf2200881d05a7-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T133000Z
+DTEND:20270316T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b6be84feef0019b57772-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T091500Z
+DTEND:20270317T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali
+LOCATION:Vet B
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34c0c3ac089b0019c57518-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-virali@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T133000Z
+DTEND:20270318T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  virali (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Maurizio Mazzei\n\nOrario non ufficiale\, aggiornato i
+ l 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

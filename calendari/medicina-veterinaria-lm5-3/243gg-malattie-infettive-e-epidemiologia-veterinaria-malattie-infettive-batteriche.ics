@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malattie infettive e epidemiologia veterinaria - malattie infe
+ ttive batteriche
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b3399858ebf2200881d00ba-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270217T091500Z
+DTEND:20270217T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3399a484feef0019b572dc-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T073000Z
+DTEND:20270218T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33c67a173b430014c6ff6e-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270222T133000Z
+DTEND:20270222T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33c6af0a6da60089a7c989-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T133000Z
+DTEND:20270223T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b341cedac089b0019c573cb-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270224T133000Z
+DTEND:20270224T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a4a3ac089b0019c57469-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T091500Z
+DTEND:20270302T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34a4c18ebf2200881d04ff-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b45284feef0019b5775c-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270308T073000Z
+DTEND:20270308T090000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b75dac089b0019c574a1-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T133000Z
+DTEND:20270309T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b475ac089b0019c57494-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270310T091500Z
+DTEND:20270310T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b48b8ebf2200881d0539-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T091500Z
+DTEND:20270311T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bd6398d7970093203aa9-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270315T073000Z
+DTEND:20270315T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34beac173b430014c70237-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T114500Z
+DTEND:20270317T123000Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Lezione fuori sede)
+LOCATION:Vet B
+DESCRIPTION:Docenti: Aurora Paganelli\n\nOrario non ufficiale\, aggiornato 
+ il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34bf9b173b430014c7023c-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270317T133000Z
+DTEND:20270317T164500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche (Laboratorio)
+LOCATION:Vet Lab Chim
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34b4a8ffcfb00019591335-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270318T091500Z
+DTEND:20270318T104500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b34d41a98d7970093203b58-243gg-malattie-infettive-e-epidemiologia-veter
+ inaria-malattie-infettive-batteriche@orario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270407T081500Z
+DTEND:20270407T094500Z
+SUMMARY:Malattie infettive e epidemiologia veterinaria - malattie infettive
+  batteriche
+LOCATION:Vet B
+DESCRIPTION:Docenti: Valentina Virginia Ebani\n\nOrario non ufficiale\, agg
+ iornato il 2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR

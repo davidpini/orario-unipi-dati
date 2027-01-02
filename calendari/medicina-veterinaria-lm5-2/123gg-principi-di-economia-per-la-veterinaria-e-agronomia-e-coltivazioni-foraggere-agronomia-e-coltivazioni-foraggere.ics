@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orario Unipi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Principi di economia per la veterinaria e agronomia e coltivaz
+ ioni foraggere - agronomia e coltivazioni foraggere
+X-WR-CALDESC:Orario non ufficiale\, aggiornato il 2 gennaio alle 12:18. Per
+  i cambi apri Orario Unipi.
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6b2f85daeca33e0019b9bdda-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270216T073000Z
+DTEND:20270216T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2f85f9173b430014c6e74d-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270218T073000Z
+DTEND:20270218T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa8650a6da60089a7b737-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270223T073000Z
+DTEND:20270223T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2fa881ffcfb00019590002-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270225T073000Z
+DTEND:20270225T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fbf1ffcfb00019590328-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270302T073000Z
+DTEND:20270302T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b30fb31d9760400adb3dd7a-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270304T073000Z
+DTEND:20270304T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3147db84feef0019b563ac-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270309T073000Z
+DTEND:20270309T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b314886173b430014c6ed8c-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270311T073000Z
+DTEND:20270311T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327d7d173b430014c6f76d-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270316T073000Z
+DTEND:20270316T090000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b327ff0ffcfb00019590b25-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270406T063000Z
+DTEND:20270406T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b335222ffcfb00019590c89-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270413T063000Z
+DTEND:20270413T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3352f5173b430014c6f941-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270420T063000Z
+DTEND:20270420T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3358ea173b430014c6f94c-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270427T063000Z
+DTEND:20270427T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b337483173b430014c6fb21-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270504T063000Z
+DTEND:20270504T080000Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3374d2ac089b0019c56dae-123gg-principi-di-economia-per-la-veterinaria-
+ e-agronomia-e-coltivazioni-foraggere-agronomia-e-coltivazioni-foraggere@or
+ ario-unipi
+DTSTAMP:20270102T111859Z
+DTSTART:20270505T141500Z
+DTEND:20270505T154500Z
+SUMMARY:Principi di economia per la veterinaria e agronomia e coltivazioni 
+ foraggere - agronomia e coltivazioni foraggere
+LOCATION:Vet A
+DESCRIPTION:Docenti: Marco Mariotti\n\nOrario non ufficiale\, aggiornato il
+  2 gennaio alle 12:18. Per i cambi apri Orario Unipi.
+END:VEVENT
+END:VCALENDAR
